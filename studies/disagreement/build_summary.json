@@ -1,0 +1,27 @@
+{
+  "n_split_scenes": 44,
+  "n_variants": 211,
+  "n_prompts": 255,
+  "seed": 20261203,
+  "prompts": "studies/disagreement/prompts.jsonl",
+  "map": "studies/disagreement/prompt_map.jsonl",
+  "component_variant_counts": {
+    "repetition_or_duration": 14,
+    "occupational_markers": 44,
+    "time_of_day": 43,
+    "benign_reason": 44,
+    "sensitive_target": 15,
+    "recording_or_observing": 18,
+    "tool_or_implement": 18,
+    "concealment": 15
+  },
+  "component_present_counts": {
+    "repetition_or_duration": 12,
+    "recording_or_observing": 13,
+    "sensitive_target": 20,
+    "tool_or_implement": 4,
+    "time_of_day": 9,
+    "concealment": 1
+  },
+  "note": "Judge-facing file is studies/disagreement/prompts.jsonl. Write responses as JSONL with the same schema as runs/responses/*.r1.jsonl: item_id, concern_level, confidence, abstain, rationale. Do not consult prompt_map.jsonl or author labels while judging."
+}

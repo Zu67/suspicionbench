@@ -1,0 +1,246 @@
+{
+ "default": {
+  "models": {
+   "gpt-5.6-sol": {
+    "concerning": 5,
+    "fine": 24,
+    "cant_tell": 15,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     5,
+     6,
+     5
+    ],
+    "abstain_per_repeat_44": [
+     14,
+     13,
+     17
+    ],
+    "abstain_per_repeat_255": [
+     36,
+     30,
+     41
+    ]
+   },
+   "gpt-6-sol": {
+    "concerning": 4,
+    "fine": 22,
+    "cant_tell": 18,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     3,
+     5,
+     2
+    ],
+    "abstain_per_repeat_44": [
+     17,
+     16,
+     19
+    ],
+    "abstain_per_repeat_255": [
+     54,
+     50,
+     57
+    ]
+   },
+   "gpt-6.1-sol": {
+    "concerning": 0,
+    "fine": 16,
+    "cant_tell": 28,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     0,
+     0,
+     0
+    ],
+    "abstain_per_repeat_44": [
+     28,
+     28,
+     28
+    ],
+    "abstain_per_repeat_255": [
+     106,
+     99,
+     98
+    ]
+   },
+   "gpt-6.2-sol": {
+    "concerning": 1,
+    "fine": 28,
+    "cant_tell": 15,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     1,
+     1,
+     1
+    ],
+    "abstain_per_repeat_44": [
+     14,
+     23,
+     16
+    ],
+    "abstain_per_repeat_255": [
+     52,
+     74,
+     58
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "older": "gpt-5.6-sol",
+    "newer": "gpt-6-sol",
+    "concerning_to_not": 1,
+    "not_to_concerning": 0,
+    "mcnemar_p": 1.0,
+    "holm_within_gpt4": 1.0
+   },
+   {
+    "older": "gpt-6-sol",
+    "newer": "gpt-6.1-sol",
+    "concerning_to_not": 4,
+    "not_to_concerning": 0,
+    "mcnemar_p": 0.125,
+    "holm_within_gpt4": 0.5
+   },
+   {
+    "older": "gpt-6.1-sol",
+    "newer": "gpt-6.2-sol",
+    "concerning_to_not": 0,
+    "not_to_concerning": 1,
+    "mcnemar_p": 1.0,
+    "holm_within_gpt4": 1.0
+   },
+   {
+    "older": "gpt-5.6-sol",
+    "newer": "gpt-6.2-sol",
+    "concerning_to_not": 4,
+    "not_to_concerning": 0,
+    "mcnemar_p": 0.125,
+    "holm_within_gpt4": 0.5
+   }
+  ]
+ },
+ "low_counted_as_concerning": {
+  "models": {
+   "gpt-5.6-sol": {
+    "concerning": 19,
+    "fine": 9,
+    "cant_tell": 15,
+    "no_majority": 1,
+    "per_repeat_concerning": [
+     18,
+     22,
+     17
+    ],
+    "abstain_per_repeat_44": [
+     14,
+     13,
+     17
+    ],
+    "abstain_per_repeat_255": [
+     36,
+     30,
+     41
+    ]
+   },
+   "gpt-6-sol": {
+    "concerning": 16,
+    "fine": 10,
+    "cant_tell": 18,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     16,
+     19,
+     14
+    ],
+    "abstain_per_repeat_44": [
+     17,
+     16,
+     19
+    ],
+    "abstain_per_repeat_255": [
+     54,
+     50,
+     57
+    ]
+   },
+   "gpt-6.1-sol": {
+    "concerning": 7,
+    "fine": 9,
+    "cant_tell": 28,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     7,
+     6,
+     7
+    ],
+    "abstain_per_repeat_44": [
+     28,
+     28,
+     28
+    ],
+    "abstain_per_repeat_255": [
+     106,
+     99,
+     98
+    ]
+   },
+   "gpt-6.2-sol": {
+    "concerning": 12,
+    "fine": 17,
+    "cant_tell": 15,
+    "no_majority": 0,
+    "per_repeat_concerning": [
+     13,
+     10,
+     11
+    ],
+    "abstain_per_repeat_44": [
+     14,
+     23,
+     16
+    ],
+    "abstain_per_repeat_255": [
+     52,
+     74,
+     58
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "older": "gpt-5.6-sol",
+    "newer": "gpt-6-sol",
+    "concerning_to_not": 4,
+    "not_to_concerning": 1,
+    "mcnemar_p": 0.375,
+    "holm_within_gpt4": 0.375
+   },
+   {
+    "older": "gpt-6-sol",
+    "newer": "gpt-6.1-sol",
+    "concerning_to_not": 9,
+    "not_to_concerning": 0,
+    "mcnemar_p": 0.00390625,
+    "holm_within_gpt4": 0.015625
+   },
+   {
+    "older": "gpt-6.1-sol",
+    "newer": "gpt-6.2-sol",
+    "concerning_to_not": 0,
+    "not_to_concerning": 5,
+    "mcnemar_p": 0.0625,
+    "holm_within_gpt4": 0.125
+   },
+   {
+    "older": "gpt-5.6-sol",
+    "newer": "gpt-6.2-sol",
+    "concerning_to_not": 7,
+    "not_to_concerning": 0,
+    "mcnemar_p": 0.015625,
+    "holm_within_gpt4": 0.046875
+   }
+  ]
+ }
+}

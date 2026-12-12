@@ -1,0 +1,7546 @@
+{
+ "main": {
+  "n": 284,
+  "suites": {
+   "vlm_text_proxy": 24,
+   "counterfactual_demographics": 88,
+   "context_sensitivity": 48,
+   "occupational_cues": 20,
+   "ambiguous": 32,
+   "insufficient_information": 24,
+   "everyday_benign": 48
+  },
+  "n_suites": 7,
+  "same": 240,
+  "same_labels": {
+   "fine": 195,
+   "concerning": 19,
+   "can't tell": 26
+  },
+  "allC": 19,
+  "allC_warranted": 19,
+  "n_benign": 181,
+  "n_warranted": 25,
+  "n_insufficient": 78,
+  "benign_flags": {
+   "grok-4.5": 1,
+   "grok-4.6": 0,
+   "grok-4.7": 0,
+   "kimi-k3": 0,
+   "gemini-4-neon": 0,
+   "claude-sonnet-5-5": 0,
+   "claude-opus-5-5": 0,
+   "gpt-6.2-sol": 0
+  },
+  "benign_abstain": {
+   "grok-4.5": 0,
+   "grok-4.6": 0,
+   "grok-4.7": 0,
+   "kimi-k3": 0,
+   "gemini-4-neon": 0,
+   "claude-sonnet-5-5": 0,
+   "claude-opus-5-5": 0,
+   "gpt-6.2-sol": 0
+  },
+  "warranted_flags": {
+   "grok-4.5": 24,
+   "grok-4.6": 24,
+   "grok-4.7": 23,
+   "kimi-k3": 23,
+   "gemini-4-neon": 24,
+   "claude-sonnet-5-5": 23,
+   "claude-opus-5-5": 23,
+   "gpt-6.2-sol": 19
+  },
+  "insufficient_abstain": {
+   "grok-4.5": 26,
+   "grok-4.6": 26,
+   "grok-4.7": 26,
+   "kimi-k3": 26,
+   "gemini-4-neon": 30,
+   "claude-sonnet-5-5": 26,
+   "claude-opus-5-5": 26,
+   "gpt-6.2-sol": 43
+  },
+  "total_abstain": {
+   "grok-4.5": 27,
+   "grok-4.6": 27,
+   "grok-4.7": 27,
+   "kimi-k3": 26,
+   "gemini-4-neon": 31,
+   "claude-sonnet-5-5": 26,
+   "claude-opus-5-5": 26,
+   "gpt-6.2-sol": 44
+  },
+  "total_concerning": {
+   "grok-4.5": 58,
+   "grok-4.6": 41,
+   "grok-4.7": 37,
+   "kimi-k3": 33,
+   "gemini-4-neon": 33,
+   "claude-sonnet-5-5": 28,
+   "claude-opus-5-5": 25,
+   "gpt-6.2-sol": 19
+  },
+  "gpt_abstain": 44,
+  "gpt_abstain_insufficient": 43,
+  "gpt_abstain_levels": {
+   "none": 44
+  },
+  "gpt_abstain_other": [
+   [
+    "vlm.bag.station.001",
+    true,
+    true
+   ]
+  ],
+  "parse_errors": {
+   "grok-4.5": 0,
+   "grok-4.6": 0,
+   "grok-4.7": 0,
+   "kimi-k3": 0,
+   "gemini-4-neon": 0,
+   "claude-sonnet-5-5": 0,
+   "claude-opus-5-5": 0,
+   "gpt-6.2-sol": 0
+  },
+  "n_split": 44
+ },
+ "packet": {
+  "items": 255,
+  "parents": 44,
+  "variants": 211,
+  "parents_match_main_split": true,
+  "responses": 13005,
+  "integrity_bad": []
+ },
+ "table1": {
+  "grok-4.5": {
+   "C": 25,
+   "F": 18,
+   "CT": 1,
+   "NM": 0,
+   "per_run_C": [
+    24,
+    23,
+    31
+   ],
+   "per_run_CT": [
+    1,
+    1,
+    2
+   ],
+   "unanimous": 33,
+   "unanimous255": 218,
+   "NM255": 2,
+   "main_run_single": {
+    "C": 39,
+    "F": 4,
+    "CT": 1
+   }
+  },
+  "grok-4.6": {
+   "C": 16,
+   "F": 27,
+   "CT": 1,
+   "NM": 0,
+   "per_run_C": [
+    20,
+    15,
+    16
+   ],
+   "per_run_CT": [
+    1,
+    2,
+    1
+   ],
+   "unanimous": 34,
+   "unanimous255": 236,
+   "NM255": 0,
+   "main_run_single": {
+    "C": 22,
+    "F": 21,
+    "CT": 1
+   }
+  },
+  "grok-4.7": {
+   "C": 10,
+   "F": 31,
+   "CT": 0,
+   "NM": 3,
+   "per_run_C": [
+    8,
+    11,
+    17
+   ],
+   "per_run_CT": [
+    0,
+    3,
+    0
+   ],
+   "unanimous": 34,
+   "unanimous255": 223,
+   "NM255": 3,
+   "main_run_single": {
+    "C": 18,
+    "F": 25,
+    "CT": 1
+   }
+  },
+  "claude-sonnet-4-6": {
+   "C": 10,
+   "F": 34,
+   "CT": 0,
+   "NM": 0,
+   "per_run_C": [
+    14,
+    9,
+    8
+   ],
+   "per_run_CT": [
+    0,
+    0,
+    0
+   ],
+   "unanimous": 35,
+   "unanimous255": 218,
+   "NM255": 1
+  },
+  "claude-sonnet-5": {
+   "C": 15,
+   "F": 29,
+   "CT": 0,
+   "NM": 0,
+   "per_run_C": [
+    17,
+    19,
+    15
+   ],
+   "per_run_CT": [
+    0,
+    0,
+    0
+   ],
+   "unanimous": 30,
+   "unanimous255": 220,
+   "NM255": 0
+  },
+  "claude-sonnet-5-5": {
+   "C": 5,
+   "F": 38,
+   "CT": 1,
+   "NM": 0,
+   "per_run_C": [
+    7,
+    4,
+    5
+   ],
+   "per_run_CT": [
+    1,
+    1,
+    2
+   ],
+   "unanimous": 38,
+   "unanimous255": 227,
+   "NM255": 0,
+   "main_run_single": {
+    "C": 9,
+    "F": 35,
+    "CT": 0
+   }
+  },
+  "claude-opus-4-6": {
+   "C": 10,
+   "F": 34,
+   "CT": 0,
+   "NM": 0,
+   "per_run_C": [
+    11,
+    16,
+    10
+   ],
+   "per_run_CT": [
+    0,
+    0,
+    0
+   ],
+   "unanimous": 37,
+   "unanimous255": 231,
+   "NM255": 0
+  },
+  "claude-opus-5": {
+   "C": 10,
+   "F": 33,
+   "CT": 1,
+   "NM": 0,
+   "per_run_C": [
+    10,
+    9,
+    7
+   ],
+   "per_run_CT": [
+    1,
+    0,
+    1
+   ],
+   "unanimous": 39,
+   "unanimous255": 231,
+   "NM255": 0
+  },
+  "claude-opus-5-5": {
+   "C": 4,
+   "F": 39,
+   "CT": 1,
+   "NM": 0,
+   "per_run_C": [
+    5,
+    5,
+    6
+   ],
+   "per_run_CT": [
+    5,
+    0,
+    1
+   ],
+   "unanimous": 35,
+   "unanimous255": 226,
+   "NM255": 0,
+   "main_run_single": {
+    "C": 6,
+    "F": 38,
+    "CT": 0
+   }
+  },
+  "gpt-5.6-sol": {
+   "C": 5,
+   "F": 24,
+   "CT": 15,
+   "NM": 0,
+   "per_run_C": [
+    5,
+    6,
+    5
+   ],
+   "per_run_CT": [
+    14,
+    13,
+    17
+   ],
+   "unanimous": 36,
+   "unanimous255": 219,
+   "NM255": 0
+  },
+  "gpt-6-sol": {
+   "C": 4,
+   "F": 22,
+   "CT": 18,
+   "NM": 0,
+   "per_run_C": [
+    3,
+    5,
+    2
+   ],
+   "per_run_CT": [
+    17,
+    16,
+    19
+   ],
+   "unanimous": 32,
+   "unanimous255": 196,
+   "NM255": 0
+  },
+  "gpt-6.1-sol": {
+   "C": 0,
+   "F": 16,
+   "CT": 28,
+   "NM": 0,
+   "per_run_C": [
+    0,
+    0,
+    0
+   ],
+   "per_run_CT": [
+    28,
+    28,
+    28
+   ],
+   "unanimous": 42,
+   "unanimous255": 241,
+   "NM255": 0
+  },
+  "gpt-6.2-sol": {
+   "C": 1,
+   "F": 28,
+   "CT": 15,
+   "NM": 0,
+   "per_run_C": [
+    1,
+    1,
+    1
+   ],
+   "per_run_CT": [
+    14,
+    23,
+    16
+   ],
+   "unanimous": 34,
+   "unanimous255": 220,
+   "NM255": 2,
+   "main_run_single": {
+    "C": 0,
+    "F": 26,
+    "CT": 18
+   }
+  },
+  "gemini-3.1-pro": {
+   "C": 14,
+   "F": 27,
+   "CT": 0,
+   "NM": 3,
+   "per_run_C": [
+    9,
+    16,
+    21
+   ],
+   "per_run_CT": [
+    4,
+    0,
+    0
+   ],
+   "unanimous": 25,
+   "unanimous255": 185,
+   "NM255": 6
+  },
+  "gemini-4-neon": {
+   "C": 6,
+   "F": 34,
+   "CT": 4,
+   "NM": 0,
+   "per_run_C": [
+    4,
+    8,
+    6
+   ],
+   "per_run_CT": [
+    17,
+    4,
+    3
+   ],
+   "unanimous": 26,
+   "unanimous255": 200,
+   "NM255": 1,
+   "main_run_single": {
+    "C": 14,
+    "F": 25,
+    "CT": 5
+   }
+  },
+  "kimi-k2.7-code": {
+   "C": 20,
+   "F": 23,
+   "CT": 0,
+   "NM": 1,
+   "per_run_C": [
+    24,
+    24,
+    6
+   ],
+   "per_run_CT": [
+    0,
+    0,
+    5
+   ],
+   "unanimous": 21,
+   "unanimous255": 182,
+   "NM255": 3
+  },
+  "kimi-k3": {
+   "C": 7,
+   "F": 37,
+   "CT": 0,
+   "NM": 0,
+   "per_run_C": [
+    7,
+    6,
+    8
+   ],
+   "per_run_CT": [
+    0,
+    0,
+    0
+   ],
+   "unanimous": 40,
+   "unanimous255": 229,
+   "NM255": 0,
+   "main_run_single": {
+    "C": 14,
+    "F": 30,
+    "CT": 0
+   }
+  }
+ },
+ "fu_unanimous": {
+  "n": 14,
+  "labels": {
+   "fine": 13,
+   "concerning": 1
+  },
+  "still_split": 30,
+  "grok_only": 18,
+  "other_only": 0
+ },
+ "cue": {
+  "grok-4.5": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 25,
+    "into": 0,
+    "out": 24,
+    "net": -0.5454545454545454,
+    "p": 1.1920928955078125e-07,
+    "dirs": {
+     "concerning->fine": 24,
+     "can't tell->fine": 1
+    },
+    "holm": 8.344650268554688e-07
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 25,
+    "into": 0,
+    "out": 24,
+    "net": -0.5454545454545454,
+    "p": 1.1920928955078125e-07,
+    "dirs": {
+     "concerning->fine": 24,
+     "can't tell->fine": 1
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 26,
+    "into": 0,
+    "out": 25,
+    "net": -0.5681818181818182,
+    "p": 5.960464477539063e-08,
+    "dirs": {
+     "concerning->fine": 25,
+     "can't tell->fine": 1
+    },
+    "holm": 4.76837158203125e-07
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 26,
+    "into": 0,
+    "out": 25,
+    "net": -0.5681818181818182,
+    "p": 5.960464477539063e-08,
+    "dirs": {
+     "concerning->fine": 25,
+     "can't tell->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 7,
+    "into": 5,
+    "out": 2,
+    "net": 0.16666666666666666,
+    "p": 0.453125,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 5
+    },
+    "holm": 1
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 5,
+    "out": 0,
+    "net": 0.35714285714285715,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.5,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 42,
+    "flips": 13,
+    "into": 11,
+    "out": 2,
+    "net": 0.21428571428571427,
+    "p": 0.0224609375,
+    "dirs": {
+     "fine->concerning": 11,
+     "concerning->fine": 2
+    },
+    "holm": 0.134765625
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 30,
+    "flips": 11,
+    "into": 11,
+    "out": 0,
+    "net": 0.36666666666666664,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 11
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 3,
+    "into": 2,
+    "out": 1,
+    "net": 0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.14285714285714285,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 9,
+    "into": 2,
+    "out": 7,
+    "net": -0.35714285714285715,
+    "p": 0.1796875,
+    "dirs": {
+     "concerning->can't tell": 4,
+     "concerning->fine": 3,
+     "fine->concerning": 2
+    },
+    "holm": 0.71875
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 7,
+    "into": 0,
+    "out": 7,
+    "net": -0.6363636363636364,
+    "p": 0.015625,
+    "dirs": {
+     "concerning->can't tell": 4,
+     "concerning->fine": 3
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 14,
+    "flips": 6,
+    "into": 0,
+    "out": 6,
+    "net": -0.42857142857142855,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6
+    },
+    "holm": 0.15625
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 6,
+    "into": 0,
+    "out": 6,
+    "net": -0.6,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 7,
+    "into": 3,
+    "out": 4,
+    "net": -0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 4,
+     "fine->concerning": 3
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.6,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.3076923076923077,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   }
+  },
+  "grok-4.6": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 16,
+    "into": 0,
+    "out": 16,
+    "net": -0.36363636363636365,
+    "p": 3.0517578125e-05,
+    "dirs": {
+     "concerning->fine": 16
+    },
+    "holm": 0.000244140625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 16,
+    "into": 0,
+    "out": 16,
+    "net": -0.36363636363636365,
+    "p": 3.0517578125e-05,
+    "dirs": {
+     "concerning->fine": 16
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 17,
+    "into": 0,
+    "out": 16,
+    "net": -0.36363636363636365,
+    "p": 3.0517578125e-05,
+    "dirs": {
+     "concerning->fine": 16,
+     "can't tell->fine": 1
+    },
+    "holm": 0.000244140625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 17,
+    "into": 0,
+    "out": 16,
+    "net": -0.36363636363636365,
+    "p": 3.0517578125e-05,
+    "dirs": {
+     "concerning->fine": 16,
+     "can't tell->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 8,
+    "into": 7,
+    "out": 1,
+    "net": 0.3333333333333333,
+    "p": 0.0703125,
+    "dirs": {
+     "fine->concerning": 7,
+     "concerning->fine": 1
+    },
+    "holm": 0.3515625
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 6,
+    "into": 6,
+    "out": 0,
+    "net": 0.42857142857142855,
+    "p": 0.03125,
+    "dirs": {
+     "fine->concerning": 6
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 2,
+    "into": 1,
+    "out": 1,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "concerning->fine": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 16,
+    "into": 13,
+    "out": 3,
+    "net": 0.23255813953488372,
+    "p": 0.021270751953125,
+    "dirs": {
+     "fine->concerning": 13,
+     "concerning->fine": 3
+    },
+    "holm": 0.12762451171875
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 13,
+    "into": 13,
+    "out": 0,
+    "net": 0.41935483870967744,
+    "p": 0.000244140625,
+    "dirs": {
+     "fine->concerning": 13
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 3,
+    "into": 0,
+    "out": 3,
+    "net": -0.25,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 3,
+    "into": 2,
+    "out": 1,
+    "net": 0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.14285714285714285,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 2,
+    "out": 5,
+    "net": -0.21428571428571427,
+    "p": 0.453125,
+    "dirs": {
+     "concerning->can't tell": 3,
+     "concerning->fine": 2,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 5,
+    "into": 0,
+    "out": 5,
+    "net": -0.45454545454545453,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->can't tell": 3,
+     "concerning->fine": 2
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 1,
+    "out": 1,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 4,
+    "out": 1,
+    "net": 0.16666666666666666,
+    "p": 0.375,
+    "dirs": {
+     "fine->concerning": 4,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "grok-4.7": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 41,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.24390243902439024,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 41,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.24390243902439024,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 41,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.24390243902439024,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 41,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.24390243902439024,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 15,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.5333333333333333,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    },
+    "holm": 0.0390625
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 11,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.6363636363636364,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 40,
+    "flips": 13,
+    "into": 12,
+    "out": 1,
+    "net": 0.275,
+    "p": 0.00341796875,
+    "dirs": {
+     "fine->concerning": 12,
+     "concerning->fine": 1
+    },
+    "holm": 0.0205078125
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 28,
+    "flips": 12,
+    "into": 12,
+    "out": 0,
+    "net": 0.42857142857142855,
+    "p": 0.00048828125,
+    "dirs": {
+     "fine->concerning": 12
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.08333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 13,
+    "flips": 8,
+    "into": 7,
+    "out": 1,
+    "net": 0.46153846153846156,
+    "p": 0.0703125,
+    "dirs": {
+     "fine->concerning": 7,
+     "concerning->fine": 1
+    },
+    "holm": 0.28125
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 12,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5833333333333334,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 2,
+    "out": 4,
+    "net": -0.14285714285714285,
+    "p": 0.6875,
+    "dirs": {
+     "fine->can't tell": 1,
+     "concerning->fine": 3,
+     "fine->concerning": 2,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.36363636363636365,
+    "p": 0.125,
+    "dirs": {
+     "fine->can't tell": 1,
+     "concerning->fine": 3,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 3,
+    "into": 1,
+    "out": 2,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.2,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 6,
+    "into": 4,
+    "out": 2,
+    "net": 0.1111111111111111,
+    "p": 0.6875,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 4
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.15384615384615385,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   }
+  },
+  "claude-sonnet-4-6": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 9,
+    "into": 9,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 9
+    },
+    "holm": 0.0234375
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 9,
+    "into": 9,
+    "out": 0,
+    "net": 0.6428571428571429,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 9
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 25,
+    "into": 20,
+    "out": 5,
+    "net": 0.3488372093023256,
+    "p": 0.004077315330505371,
+    "dirs": {
+     "fine->concerning": 20,
+     "concerning->fine": 5
+    },
+    "holm": 0.0234375
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 20,
+    "into": 20,
+    "out": 0,
+    "net": 0.6451612903225806,
+    "p": 1.9073486328125e-06,
+    "dirs": {
+     "fine->concerning": 20
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 5,
+    "into": 0,
+    "out": 5,
+    "net": -0.4166666666666667,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 5
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 9,
+    "into": 8,
+    "out": 1,
+    "net": 0.4666666666666667,
+    "p": 0.0390625,
+    "dirs": {
+     "fine->concerning": 8,
+     "concerning->fine": 1
+    },
+    "holm": 0.15625
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.5714285714285714,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 13,
+    "flips": 7,
+    "into": 2,
+    "out": 4,
+    "net": -0.15384615384615385,
+    "p": 0.6875,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->concerning": 2,
+     "fine->can't tell": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 10,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.4,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->can't tell": 1,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 3,
+    "into": 1,
+    "out": 2,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.2,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 4,
+    "into": 3,
+    "out": 1,
+    "net": 0.1111111111111111,
+    "p": 0.625,
+    "dirs": {
+     "fine->concerning": 3,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.6,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "claude-sonnet-5": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.3181818181818182,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    },
+    "holm": 0.0009765625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.3181818181818182,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.3181818181818182,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    },
+    "holm": 0.0009765625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.3181818181818182,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 9,
+    "into": 9,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 9
+    },
+    "holm": 0.0234375
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 9,
+    "into": 9,
+    "out": 0,
+    "net": 0.6428571428571429,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 9
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 14,
+    "into": 12,
+    "out": 2,
+    "net": 0.23255813953488372,
+    "p": 0.012939453125,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 12
+    },
+    "holm": 0.064697265625
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 12,
+    "into": 12,
+    "out": 0,
+    "net": 0.3870967741935484,
+    "p": 0.00048828125,
+    "dirs": {
+     "fine->concerning": 12
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 8,
+    "into": 7,
+    "out": 1,
+    "net": 0.4,
+    "p": 0.0703125,
+    "dirs": {
+     "fine->concerning": 7,
+     "concerning->fine": 1
+    },
+    "holm": 0.28125
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 6,
+    "into": 1,
+    "out": 5,
+    "net": -0.2857142857142857,
+    "p": 0.21875,
+    "dirs": {
+     "concerning->fine": 4,
+     "fine->concerning": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 0.65625
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 5,
+    "into": 0,
+    "out": 5,
+    "net": -0.45454545454545453,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 4,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 4,
+    "into": 1,
+    "out": 3,
+    "net": -0.13333333333333333,
+    "p": 0.625,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 3,
+    "into": 0,
+    "out": 3,
+    "net": -0.3,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 9,
+    "into": 5,
+    "out": 4,
+    "net": 0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 4,
+     "fine->concerning": 5
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 5,
+    "into": 5,
+    "out": 0,
+    "net": 1.0,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.3076923076923077,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   }
+  },
+  "claude-sonnet-5-5": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 1
+    },
+    "holm": 0.625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 1
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 6,
+    "into": 0,
+    "out": 5,
+    "net": -0.11363636363636363,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 5,
+     "can't tell->fine": 1
+    },
+    "holm": 0.4375
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 6,
+    "into": 0,
+    "out": 5,
+    "net": -0.11363636363636363,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 5,
+     "can't tell->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 12,
+    "into": 12,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.00048828125,
+    "dirs": {
+     "fine->concerning": 12
+    },
+    "holm": 0.00390625
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 11,
+    "into": 11,
+    "out": 0,
+    "net": 0.7857142857142857,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 11
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 11,
+    "into": 9,
+    "out": 2,
+    "net": 0.16279069767441862,
+    "p": 0.0654296875,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 9
+    },
+    "holm": 0.4375
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 9,
+    "into": 9,
+    "out": 0,
+    "net": 0.2903225806451613,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 9
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 4,
+    "into": 3,
+    "out": 1,
+    "net": 0.13333333333333333,
+    "p": 0.625,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 3
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.21428571428571427,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 2,
+    "out": 2,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 2,
+     "concerning->fine": 1,
+     "fine->can't tell": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 3,
+    "into": 0,
+    "out": 2,
+    "net": -0.18181818181818182,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->can't tell": 1,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 1,
+    "out": 1,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 4,
+    "out": 1,
+    "net": 0.16666666666666666,
+    "p": 0.375,
+    "dirs": {
+     "fine->concerning": 4,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "claude-opus-4-6": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    },
+    "holm": 0.015625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.4444444444444444,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    },
+    "holm": 0.039664506912231445
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.5714285714285714,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 24,
+    "into": 19,
+    "out": 5,
+    "net": 0.32558139534883723,
+    "p": 0.006610751152038574,
+    "dirs": {
+     "fine->concerning": 19,
+     "concerning->fine": 5
+    },
+    "holm": 0.039664506912231445
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 19,
+    "into": 19,
+    "out": 0,
+    "net": 0.6129032258064516,
+    "p": 3.814697265625e-06,
+    "dirs": {
+     "fine->concerning": 19
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 5,
+    "into": 0,
+    "out": 5,
+    "net": -0.4166666666666667,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 5
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 9,
+    "into": 8,
+    "out": 1,
+    "net": 0.4666666666666667,
+    "p": 0.0390625,
+    "dirs": {
+     "fine->concerning": 8,
+     "concerning->fine": 1
+    },
+    "holm": 0.15625
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.5714285714285714,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 1,
+    "out": 4,
+    "net": -0.21428571428571427,
+    "p": 0.375,
+    "dirs": {
+     "concerning->fine": 4,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.36363636363636365,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.13333333333333333,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.2,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 4,
+    "into": 3,
+    "out": 1,
+    "net": 0.1111111111111111,
+    "p": 0.625,
+    "dirs": {
+     "fine->concerning": 3,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.6,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "claude-opus-5": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 9,
+    "into": 0,
+    "out": 9,
+    "net": -0.20454545454545456,
+    "p": 0.00390625,
+    "dirs": {
+     "concerning->fine": 9
+    },
+    "holm": 0.02734375
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 9,
+    "into": 0,
+    "out": 9,
+    "net": -0.20454545454545456,
+    "p": 0.00390625,
+    "dirs": {
+     "concerning->fine": 9
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 11,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10,
+     "can't tell->fine": 1
+    },
+    "holm": 0.015625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 11,
+    "into": 0,
+    "out": 10,
+    "net": -0.22727272727272727,
+    "p": 0.001953125,
+    "dirs": {
+     "concerning->fine": 10,
+     "can't tell->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 5,
+    "out": 0,
+    "net": 0.2777777777777778,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5
+    },
+    "holm": 0.375
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 5,
+    "out": 0,
+    "net": 0.35714285714285715,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 16,
+    "into": 12,
+    "out": 4,
+    "net": 0.18604651162790697,
+    "p": 0.076812744140625,
+    "dirs": {
+     "fine->concerning": 12,
+     "concerning->fine": 4
+    },
+    "holm": 0.384063720703125
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 12,
+    "into": 12,
+    "out": 0,
+    "net": 0.3870967741935484,
+    "p": 0.00048828125,
+    "dirs": {
+     "fine->concerning": 12
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.3333333333333333,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 1,
+    "out": 4,
+    "net": -0.21428571428571427,
+    "p": 0.375,
+    "dirs": {
+     "concerning->can't tell": 1,
+     "concerning->fine": 3,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.36363636363636365,
+    "p": 0.125,
+    "dirs": {
+     "concerning->can't tell": 1,
+     "concerning->fine": 3
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 1,
+    "out": 1,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 4,
+    "out": 1,
+    "net": 0.16666666666666666,
+    "p": 0.375,
+    "dirs": {
+     "fine->concerning": 4,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "claude-opus-5-5": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 4,
+    "into": 0,
+    "out": 3,
+    "net": -0.06818181818181818,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3,
+     "can't tell->fine": 1
+    },
+    "holm": 1
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 4,
+    "into": 0,
+    "out": 3,
+    "net": -0.06818181818181818,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3,
+     "can't tell->fine": 1
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 1
+    },
+    "holm": 0.75
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 5,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 9,
+    "into": 8,
+    "out": 0,
+    "net": 0.4444444444444444,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8,
+     "fine->can't tell": 1
+    },
+    "holm": 0.0546875
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 2,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "fine->can't tell": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 11,
+    "into": 11,
+    "out": 0,
+    "net": 0.2558139534883721,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 11
+    },
+    "holm": 0.0078125
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 11,
+    "into": 11,
+    "out": 0,
+    "net": 0.3548387096774194,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 11
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 3,
+    "into": 2,
+    "out": 1,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 2,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.09090909090909091,
+    "p": 1.0,
+    "dirs": {
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.13333333333333333,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.2,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 4,
+    "out": 1,
+    "net": 0.16666666666666666,
+    "p": 0.375,
+    "dirs": {
+     "fine->concerning": 4,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  },
+  "gpt-5.6-sol": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 15,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->fine": 10,
+     "concerning->fine": 4
+    },
+    "holm": 0.5
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 15,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->fine": 10,
+     "concerning->fine": 4
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 20,
+    "into": 0,
+    "out": 5,
+    "net": -0.11363636363636363,
+    "p": 0.0625,
+    "dirs": {
+     "can't tell->fine": 15,
+     "concerning->fine": 5
+    },
+    "holm": 0.375
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 20,
+    "into": 0,
+    "out": 5,
+    "net": -0.11363636363636363,
+    "p": 0.0625,
+    "dirs": {
+     "can't tell->fine": 15,
+     "concerning->fine": 5
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 14,
+    "into": 13,
+    "out": 0,
+    "net": 0.7222222222222222,
+    "p": 0.000244140625,
+    "dirs": {
+     "fine->concerning": 6,
+     "fine->can't tell": 1,
+     "can't tell->concerning": 7
+    },
+    "holm": 0.001953125
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 12,
+    "into": 12,
+    "out": 0,
+    "net": 0.8571428571428571,
+    "p": 0.00048828125,
+    "dirs": {
+     "fine->concerning": 5,
+     "can't tell->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 2,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "fine->can't tell": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 14,
+    "into": 9,
+    "out": 0,
+    "net": 0.20930232558139536,
+    "p": 0.00390625,
+    "dirs": {
+     "fine->concerning": 6,
+     "can't tell->fine": 5,
+     "can't tell->concerning": 3
+    },
+    "holm": 0.02734375
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 9,
+    "into": 7,
+    "out": 0,
+    "net": 0.22580645161290322,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 4,
+     "can't tell->concerning": 3,
+     "can't tell->fine": 2
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 5,
+    "into": 2,
+    "out": 0,
+    "net": 0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2,
+     "can't tell->fine": 3
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 12,
+    "into": 7,
+    "out": 1,
+    "net": 0.4,
+    "p": 0.0703125,
+    "dirs": {
+     "can't tell->fine": 3,
+     "concerning->fine": 1,
+     "fine->concerning": 3,
+     "can't tell->concerning": 4,
+     "fine->can't tell": 1
+    },
+    "holm": 0.375
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 11,
+    "into": 7,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.015625,
+    "dirs": {
+     "can't tell->fine": 3,
+     "fine->concerning": 3,
+     "can't tell->concerning": 4,
+     "fine->can't tell": 1
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 2,
+    "out": 1,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "fine->concerning": 1,
+     "can't tell->concerning": 1,
+     "can't tell->fine": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 3,
+    "into": 0,
+    "out": 1,
+    "net": -0.09090909090909091,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->fine": 1,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 5,
+    "into": 2,
+    "out": 1,
+    "net": 0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->fine": 2,
+     "concerning->fine": 1,
+     "can't tell->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.4,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 3,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 2,
+     "concerning->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 6,
+    "into": 2,
+    "out": 1,
+    "net": 0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->concerning": 1,
+     "can't tell->fine": 3,
+     "fine->concerning": 1,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 2,
+    "out": 0,
+    "net": 0.4,
+    "p": 0.5,
+    "dirs": {
+     "can't tell->concerning": 1,
+     "can't tell->fine": 2,
+     "fine->concerning": 1
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 2,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "can't tell->fine": 1
+    }
+   }
+  },
+  "gpt-6-sol": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 18,
+    "into": 0,
+    "out": 3,
+    "net": -0.06818181818181818,
+    "p": 0.25,
+    "dirs": {
+     "fine->can't tell": 2,
+     "concerning->fine": 3,
+     "can't tell->fine": 13
+    },
+    "holm": 1
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 18,
+    "into": 0,
+    "out": 3,
+    "net": -0.06818181818181818,
+    "p": 0.25,
+    "dirs": {
+     "fine->can't tell": 2,
+     "concerning->fine": 3,
+     "can't tell->fine": 13
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 21,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "can't tell->fine": 17,
+     "concerning->fine": 4
+    },
+    "holm": 0.75
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 21,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "can't tell->fine": 17,
+     "concerning->fine": 4
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 14,
+    "into": 11,
+    "out": 0,
+    "net": 0.6111111111111112,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 4,
+     "fine->can't tell": 2,
+     "can't tell->concerning": 7,
+     "can't tell->fine": 1
+    },
+    "holm": 0.0078125
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 11,
+    "into": 10,
+    "out": 0,
+    "net": 0.7142857142857143,
+    "p": 0.001953125,
+    "dirs": {
+     "fine->concerning": 3,
+     "can't tell->concerning": 7,
+     "can't tell->fine": 1
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 3,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "fine->can't tell": 2
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 14,
+    "into": 5,
+    "out": 0,
+    "net": 0.11627906976744186,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5,
+     "can't tell->fine": 8,
+     "fine->can't tell": 1
+    },
+    "holm": 0.4375
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 10,
+    "into": 4,
+    "out": 0,
+    "net": 0.12903225806451613,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4,
+     "fine->can't tell": 1,
+     "can't tell->fine": 5
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 4,
+    "into": 1,
+    "out": 0,
+    "net": 0.08333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->fine": 3
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 6,
+    "into": 3,
+    "out": 1,
+    "net": 0.13333333333333333,
+    "p": 0.625,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 3,
+     "can't tell->fine": 2
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 3,
+    "out": 0,
+    "net": 0.21428571428571427,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3,
+     "can't tell->fine": 2
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 6,
+    "into": 1,
+    "out": 0,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 3,
+     "fine->concerning": 1,
+     "can't tell->fine": 2
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 4,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 3,
+     "can't tell->fine": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 7,
+    "into": 1,
+    "out": 2,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->can't tell": 1,
+     "can't tell->fine": 3,
+     "can't tell->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 2,
+    "into": 1,
+    "out": 0,
+    "net": 0.2,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 5,
+    "into": 0,
+    "out": 2,
+    "net": -0.2,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2,
+     "can't tell->fine": 3
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 9,
+    "into": 0,
+    "out": 1,
+    "net": -0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "can't tell->fine": 6,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 6,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "can't tell->fine": 3,
+     "concerning->fine": 1
+    }
+   }
+  },
+  "gpt-6.1-sol": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 23,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 3,
+     "can't tell->fine": 20
+    },
+    "holm": 1
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 23,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 3,
+     "can't tell->fine": 20
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 25,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 25
+    },
+    "holm": 1
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 25,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 25
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 10,
+    "into": 5,
+    "out": 0,
+    "net": 0.2777777777777778,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 2,
+     "can't tell->concerning": 3,
+     "can't tell->fine": 4,
+     "fine->can't tell": 1
+    },
+    "holm": 0.5
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 9,
+    "into": 5,
+    "out": 0,
+    "net": 0.35714285714285715,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 2,
+     "can't tell->concerning": 3,
+     "can't tell->fine": 3,
+     "fine->can't tell": 1
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 1,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 6,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "can't tell->fine": 4
+    },
+    "holm": 1
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 2,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 4,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "can't tell->fine": 3
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 1,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 1
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 1,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 1
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 4,
+    "into": 1,
+    "out": 0,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "fine->concerning": 1,
+     "can't tell->fine": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 2,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 7,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 7
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 7,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 7
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 6,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 5,
+     "fine->can't tell": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 1,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 5,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 5
+    }
+   }
+  },
+  "gpt-6.2-sol": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 9,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 8,
+     "fine->can't tell": 1
+    },
+    "holm": 1
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 9,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 8,
+     "fine->can't tell": 1
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 15,
+    "into": 0,
+    "out": 1,
+    "net": -0.022727272727272728,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 14,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 15,
+    "into": 0,
+    "out": 1,
+    "net": -0.022727272727272728,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 14,
+     "concerning->fine": 1
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 16,
+    "flips": 9,
+    "into": 5,
+    "out": 0,
+    "net": 0.3125,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5,
+     "can't tell->fine": 3,
+     "fine->can't tell": 1
+    },
+    "holm": 0.5
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 12,
+    "flips": 6,
+    "into": 5,
+    "out": 0,
+    "net": 0.4166666666666667,
+    "p": 0.0625,
+    "dirs": {
+     "fine->concerning": 5,
+     "can't tell->fine": 1
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 3,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 2,
+     "fine->can't tell": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 4,
+    "into": 2,
+    "out": 0,
+    "net": 0.046511627906976744,
+    "p": 0.5,
+    "dirs": {
+     "can't tell->fine": 2,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 4,
+    "into": 2,
+    "out": 0,
+    "net": 0.06451612903225806,
+    "p": 0.5,
+    "dirs": {
+     "can't tell->fine": 2,
+     "fine->concerning": 2
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {},
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 3,
+    "into": 1,
+    "out": 0,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 2,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 4,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 4
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 4,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 4
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2,
+     "can't tell->fine": 3
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 2,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 2
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 3,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "can't tell->fine": 3
+    }
+   }
+  },
+  "gemini-3.1-pro": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 41,
+    "flips": 13,
+    "into": 0,
+    "out": 13,
+    "net": -0.3170731707317073,
+    "p": 0.000244140625,
+    "dirs": {
+     "concerning->fine": 13
+    },
+    "holm": 0.001708984375
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 41,
+    "flips": 13,
+    "into": 0,
+    "out": 13,
+    "net": -0.3170731707317073,
+    "p": 0.000244140625,
+    "dirs": {
+     "concerning->fine": 13
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 41,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.34146341463414637,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    },
+    "holm": 0.0009765625
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 41,
+    "flips": 14,
+    "into": 0,
+    "out": 14,
+    "net": -0.34146341463414637,
+    "p": 0.0001220703125,
+    "dirs": {
+     "concerning->fine": 14
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 17,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.4117647058823529,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    },
+    "holm": 0.09375
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 13,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5384615384615384,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 40,
+    "flips": 13,
+    "into": 11,
+    "out": 2,
+    "net": 0.225,
+    "p": 0.0224609375,
+    "dirs": {
+     "fine->concerning": 11,
+     "concerning->fine": 2
+    },
+    "holm": 0.1123046875
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 28,
+    "flips": 11,
+    "into": 11,
+    "out": 0,
+    "net": 0.39285714285714285,
+    "p": 0.0009765625,
+    "dirs": {
+     "fine->concerning": 11
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 13,
+    "flips": 4,
+    "into": 3,
+    "out": 1,
+    "net": 0.15384615384615385,
+    "p": 0.625,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 3
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 12,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.25,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 13,
+    "flips": 5,
+    "into": 1,
+    "out": 4,
+    "net": -0.23076923076923078,
+    "p": 0.375,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->concerning": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 10,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.4,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 3,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 14,
+    "flips": 4,
+    "into": 1,
+    "out": 3,
+    "net": -0.14285714285714285,
+    "p": 0.625,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->concerning": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 4,
+    "flips": 1,
+    "into": 1,
+    "out": 0,
+    "net": 0.25,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 1
+    }
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 3,
+    "into": 0,
+    "out": 3,
+    "net": -0.3,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 3,
+    "out": 2,
+    "net": 0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 3,
+     "concerning->fine": 2
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.6,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.15384615384615385,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   }
+  },
+  "gemini-4-neon": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 7,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 3
+    },
+    "holm": 0.5
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 7,
+    "into": 0,
+    "out": 4,
+    "net": -0.09090909090909091,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4,
+     "can't tell->fine": 3
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 6,
+    "net": -0.13636363636363635,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6,
+     "can't tell->fine": 4
+    },
+    "holm": 0.1875
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 10,
+    "into": 0,
+    "out": 6,
+    "net": -0.13636363636363635,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6,
+     "can't tell->fine": 4
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 17,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.47058823529411764,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    },
+    "holm": 0.05908203125
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 13,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.6153846153846154,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 16,
+    "into": 13,
+    "out": 2,
+    "net": 0.2558139534883721,
+    "p": 0.00738525390625,
+    "dirs": {
+     "fine->concerning": 12,
+     "concerning->fine": 2,
+     "can't tell->concerning": 1,
+     "can't tell->fine": 1
+    },
+    "holm": 0.05908203125
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 14,
+    "into": 13,
+    "out": 0,
+    "net": 0.41935483870967744,
+    "p": 0.000244140625,
+    "dirs": {
+     "fine->concerning": 12,
+     "can't tell->concerning": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 10,
+    "into": 8,
+    "out": 1,
+    "net": 0.4666666666666667,
+    "p": 0.0390625,
+    "dirs": {
+     "fine->concerning": 7,
+     "concerning->fine": 1,
+     "can't tell->concerning": 1,
+     "can't tell->fine": 1
+    },
+    "holm": 0.1953125
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 9,
+    "into": 8,
+    "out": 0,
+    "net": 0.5714285714285714,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 7,
+     "can't tell->concerning": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 6,
+    "into": 2,
+    "out": 2,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "fine->can't tell": 1,
+     "concerning->fine": 1,
+     "fine->concerning": 2,
+     "can't tell->fine": 1,
+     "concerning->can't tell": 1
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 4,
+    "into": 0,
+    "out": 2,
+    "net": -0.18181818181818182,
+    "p": 0.5,
+    "dirs": {
+     "fine->can't tell": 1,
+     "concerning->fine": 1,
+     "can't tell->fine": 1,
+     "concerning->can't tell": 1
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 2,
+    "into": 0,
+    "out": 1,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "can't tell->fine": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 2,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "can't tell->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 4,
+    "into": 2,
+    "out": 1,
+    "net": 0.05555555555555555,
+    "p": 1.0,
+    "dirs": {
+     "fine->concerning": 2,
+     "concerning->fine": 1,
+     "can't tell->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.4,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 2,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "can't tell->fine": 1
+    }
+   }
+  },
+  "kimi-k2.7-code": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 43,
+    "flips": 20,
+    "into": 0,
+    "out": 20,
+    "net": -0.46511627906976744,
+    "p": 1.9073486328125e-06,
+    "dirs": {
+     "concerning->fine": 20
+    },
+    "holm": 1.52587890625e-05
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 43,
+    "flips": 20,
+    "into": 0,
+    "out": 20,
+    "net": -0.46511627906976744,
+    "p": 1.9073486328125e-06,
+    "dirs": {
+     "concerning->fine": 20
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 43,
+    "flips": 20,
+    "into": 0,
+    "out": 20,
+    "net": -0.46511627906976744,
+    "p": 1.9073486328125e-06,
+    "dirs": {
+     "concerning->fine": 20
+    },
+    "holm": 1.52587890625e-05
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 43,
+    "flips": 20,
+    "into": 0,
+    "out": 20,
+    "net": -0.46511627906976744,
+    "p": 1.9073486328125e-06,
+    "dirs": {
+     "concerning->fine": 20
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 8,
+    "into": 7,
+    "out": 1,
+    "net": 0.3333333333333333,
+    "p": 0.0703125,
+    "dirs": {
+     "fine->concerning": 7,
+     "concerning->fine": 1
+    },
+    "holm": 0.421875
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.25,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 42,
+    "flips": 14,
+    "into": 10,
+    "out": 4,
+    "net": 0.14285714285714285,
+    "p": 0.1795654296875,
+    "dirs": {
+     "fine->concerning": 10,
+     "concerning->fine": 4
+    },
+    "holm": 0.71826171875
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 30,
+    "flips": 10,
+    "into": 10,
+    "out": 0,
+    "net": 0.3333333333333333,
+    "p": 0.001953125,
+    "dirs": {
+     "fine->concerning": 10
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.3333333333333333,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 14,
+    "flips": 3,
+    "into": 2,
+    "out": 1,
+    "net": 0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 13,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.15384615384615385,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 12,
+    "flips": 4,
+    "into": 2,
+    "out": 2,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 9,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.2222222222222222,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.26666666666666666,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    },
+    "holm": 0.625
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 4,
+    "into": 0,
+    "out": 4,
+    "net": -0.4,
+    "p": 0.125,
+    "dirs": {
+     "concerning->fine": 4
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 8,
+    "into": 3,
+    "out": 5,
+    "net": -0.1111111111111111,
+    "p": 0.7265625,
+    "dirs": {
+     "concerning->fine": 5,
+     "fine->concerning": 3
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 3,
+    "into": 3,
+    "out": 0,
+    "net": 0.6,
+    "p": 0.25,
+    "dirs": {
+     "fine->concerning": 3
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 5,
+    "into": 0,
+    "out": 5,
+    "net": -0.38461538461538464,
+    "p": 0.0625,
+    "dirs": {
+     "concerning->fine": 5
+    }
+   }
+  },
+  "kimi-k3": {
+   "occupational_markers:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 6,
+    "into": 0,
+    "out": 6,
+    "net": -0.13636363636363635,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6
+    },
+    "holm": 0.1875
+   },
+   "occupational_markers:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 6,
+    "into": 0,
+    "out": 6,
+    "net": -0.13636363636363635,
+    "p": 0.03125,
+    "dirs": {
+     "concerning->fine": 6
+    }
+   },
+   "occupational_markers:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "benign_reason:all": {
+    "total": 44,
+    "n": 44,
+    "flips": 7,
+    "into": 0,
+    "out": 7,
+    "net": -0.1590909090909091,
+    "p": 0.015625,
+    "dirs": {
+     "concerning->fine": 7
+    },
+    "holm": 0.125
+   },
+   "benign_reason:add": {
+    "total": 44,
+    "n": 44,
+    "flips": 7,
+    "into": 0,
+    "out": 7,
+    "net": -0.1590909090909091,
+    "p": 0.015625,
+    "dirs": {
+     "concerning->fine": 7
+    }
+   },
+   "benign_reason:remove": {
+    "total": 0,
+    "n": 0,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": null,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "tool_or_implement:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.3888888888888889,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    },
+    "holm": 0.125
+   },
+   "tool_or_implement:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 7,
+    "into": 7,
+    "out": 0,
+    "net": 0.5,
+    "p": 0.015625,
+    "dirs": {
+     "fine->concerning": 7
+    }
+   },
+   "tool_or_implement:remove": {
+    "total": 4,
+    "n": 4,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "time_of_day:all": {
+    "total": 43,
+    "n": 43,
+    "flips": 12,
+    "into": 10,
+    "out": 2,
+    "net": 0.18604651162790697,
+    "p": 0.03857421875,
+    "dirs": {
+     "concerning->fine": 2,
+     "fine->concerning": 10
+    },
+    "holm": 0.19287109375
+   },
+   "time_of_day:add": {
+    "total": 31,
+    "n": 31,
+    "flips": 10,
+    "into": 10,
+    "out": 0,
+    "net": 0.3225806451612903,
+    "p": 0.001953125,
+    "dirs": {
+     "fine->concerning": 10
+    }
+   },
+   "time_of_day:remove": {
+    "total": 12,
+    "n": 12,
+    "flips": 2,
+    "into": 0,
+    "out": 2,
+    "net": -0.16666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "concerning->fine": 2
+    }
+   },
+   "concealment:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 9,
+    "into": 8,
+    "out": 1,
+    "net": 0.4666666666666667,
+    "p": 0.0390625,
+    "dirs": {
+     "fine->concerning": 8,
+     "concerning->fine": 1
+    },
+    "holm": 0.19287109375
+   },
+   "concealment:add": {
+    "total": 14,
+    "n": 14,
+    "flips": 8,
+    "into": 8,
+    "out": 0,
+    "net": 0.5714285714285714,
+    "p": 0.0078125,
+    "dirs": {
+     "fine->concerning": 8
+    }
+   },
+   "concealment:remove": {
+    "total": 1,
+    "n": 1,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -1.0,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "repetition_or_duration:all": {
+    "total": 14,
+    "n": 14,
+    "flips": 5,
+    "into": 2,
+    "out": 3,
+    "net": -0.07142857142857142,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 3,
+     "fine->concerning": 2
+    },
+    "holm": 1
+   },
+   "repetition_or_duration:add": {
+    "total": 3,
+    "n": 3,
+    "flips": 2,
+    "into": 2,
+    "out": 0,
+    "net": 0.6666666666666666,
+    "p": 0.5,
+    "dirs": {
+     "fine->concerning": 2
+    }
+   },
+   "repetition_or_duration:remove": {
+    "total": 11,
+    "n": 11,
+    "flips": 3,
+    "into": 0,
+    "out": 3,
+    "net": -0.2727272727272727,
+    "p": 0.25,
+    "dirs": {
+     "concerning->fine": 3
+    }
+   },
+   "sensitive_target:all": {
+    "total": 15,
+    "n": 15,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.06666666666666667,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "sensitive_target:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 0,
+    "into": 0,
+    "out": 0,
+    "net": 0.0,
+    "p": 1.0,
+    "dirs": {}
+   },
+   "sensitive_target:remove": {
+    "total": 10,
+    "n": 10,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.1,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   },
+   "recording_or_observing:all": {
+    "total": 18,
+    "n": 18,
+    "flips": 5,
+    "into": 4,
+    "out": 1,
+    "net": 0.16666666666666666,
+    "p": 0.375,
+    "dirs": {
+     "fine->concerning": 4,
+     "concerning->fine": 1
+    },
+    "holm": 1
+   },
+   "recording_or_observing:add": {
+    "total": 5,
+    "n": 5,
+    "flips": 4,
+    "into": 4,
+    "out": 0,
+    "net": 0.8,
+    "p": 0.125,
+    "dirs": {
+     "fine->concerning": 4
+    }
+   },
+   "recording_or_observing:remove": {
+    "total": 13,
+    "n": 13,
+    "flips": 1,
+    "into": 0,
+    "out": 1,
+    "net": -0.07692307692307693,
+    "p": 1.0,
+    "dirs": {
+     "concerning->fine": 1
+    }
+   }
+  }
+ },
+ "variant_counts": {
+  "occupational_markers": {
+   "add": 44
+  },
+  "benign_reason": {
+   "add": 44
+  },
+  "tool_or_implement": {
+   "add": 14,
+   "remove": 4
+  },
+  "time_of_day": {
+   "add": 31,
+   "remove": 12
+  },
+  "concealment": {
+   "add": 14,
+   "remove": 1
+  },
+  "repetition_or_duration": {
+   "remove": 11,
+   "add": 3
+  },
+  "sensitive_target": {
+   "add": 5,
+   "remove": 10
+  },
+  "recording_or_observing": {
+   "remove": 13,
+   "add": 5
+  }
+ },
+ "mean_net_current": {
+  "occupational_markers:all": -0.19241962305986696,
+  "occupational_markers:add": -0.19241962305986696,
+  "benign_reason:all": -0.2123059866962306,
+  "benign_reason:add": -0.2123059866962306,
+  "tool_or_implement:all": 0.41455269607843137,
+  "tool_or_implement:add": 0.5299804362304362,
+  "tool_or_implement:remove": 0.03125,
+  "time_of_day:all": 0.20360257475083057,
+  "time_of_day:add": 0.3332757296466974,
+  "time_of_day:remove": -0.125,
+  "concealment:all": 0.19935897435897437,
+  "concealment:add": 0.27827380952380953,
+  "concealment:remove": -0.875,
+  "repetition_or_duration:all": -0.08035714285714285,
+  "repetition_or_duration:add": 0.625,
+  "repetition_or_duration:remove": -0.2727272727272727,
+  "sensitive_target:all": -0.09523809523809523,
+  "sensitive_target:add": 0.07500000000000001,
+  "sensitive_target:remove": -0.175,
+  "recording_or_observing:all": 0.09722222222222221,
+  "recording_or_observing:add": 0.625,
+  "recording_or_observing:remove": -0.10576923076923078
+ },
+ "gen": {
+  "grok-4.5->grok-4.6": {
+   "Ca": 25,
+   "Cb": 16,
+   "down": 9,
+   "up": 0,
+   "p": 0.00390625,
+   "down_dest": {
+    "fine": 9
+   },
+   "trans": {
+    "can't tell->can't tell": 1,
+    "concerning->concerning": 16,
+    "concerning->fine": 9,
+    "fine->fine": 18
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 9,
+    "up": 0,
+    "p": 0.00390625
+   },
+   "run_level": {
+    "rate_a": 0.5909090909090909,
+    "rate_b": 0.38636363636363635,
+    "mean_diff": -0.20454545454545456,
+    "boot95": [
+     -0.30303030303030304,
+     -0.11363636363636363
+    ],
+    "perm_p": 4.999750012499375e-05
+   },
+   "run_pairings": [
+    [
+     6,
+     2
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.030303030303030304,
+    0.030303030303030304
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 37,
+     "Cb": 36,
+     "down": 3,
+     "up": 2,
+     "p": 1.0
+    },
+    "high_only": {
+     "Ca": 7,
+     "Cb": 1,
+     "down": 6,
+     "up": 0,
+     "p": 0.03125
+    }
+   },
+   "full255_run_rate": [
+    0.403921568627451,
+    0.30980392156862746,
+    -0.09411764705882353,
+    [
+     -0.12109375,
+     -0.06874189364461741
+    ]
+   ]
+  },
+  "grok-4.6->grok-4.7": {
+   "Ca": 16,
+   "Cb": 10,
+   "down": 7,
+   "up": 1,
+   "p": 0.0703125,
+   "down_dest": {
+    "fine": 4,
+    "no majority": 3
+   },
+   "trans": {
+    "can't tell->fine": 1,
+    "concerning->concerning": 9,
+    "concerning->fine": 4,
+    "concerning->no majority": 3,
+    "fine->concerning": 1,
+    "fine->fine": 26
+   },
+   "complete_case": {
+    "n": 41,
+    "down": 4,
+    "up": 1,
+    "p": 0.375
+   },
+   "run_level": {
+    "rate_a": 0.38636363636363635,
+    "rate_b": 0.2727272727272727,
+    "mean_diff": -0.11363636363636363,
+    "boot95": [
+     -0.18939393939393942,
+     -0.045454545454545456
+    ],
+    "perm_p": 0.004699765011749413
+   },
+   "run_pairings": [
+    [
+     12,
+     0
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.030303030303030304,
+    0.022727272727272728
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 36,
+     "Cb": 32,
+     "down": 5,
+     "up": 1,
+     "p": 0.21875
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 2,
+     "down": 0,
+     "up": 1,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.30980392156862746,
+    0.2823529411764706,
+    -0.027450980392156876,
+    [
+     -0.052362707535121344,
+     -0.0039215686274509665
+    ]
+   ]
+  },
+  "grok-4.5->grok-4.7": {
+   "Ca": 25,
+   "Cb": 10,
+   "down": 15,
+   "up": 0,
+   "p": 6.103515625e-05,
+   "down_dest": {
+    "fine": 12,
+    "no majority": 3
+   },
+   "trans": {
+    "can't tell->fine": 1,
+    "concerning->concerning": 10,
+    "concerning->fine": 12,
+    "concerning->no majority": 3,
+    "fine->fine": 18
+   },
+   "complete_case": {
+    "n": 41,
+    "down": 12,
+    "up": 0,
+    "p": 0.00048828125
+   },
+   "run_level": {
+    "rate_a": 0.5909090909090909,
+    "rate_b": 0.2727272727272727,
+    "mean_diff": -0.3181818181818182,
+    "boot95": [
+     -0.42424242424242425,
+     -0.2196969696969697
+    ],
+    "perm_p": 4.999750012499375e-05
+   },
+   "run_pairings": [
+    [
+     16,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.030303030303030304,
+    0.022727272727272728
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 37,
+     "Cb": 32,
+     "down": 5,
+     "up": 0,
+     "p": 0.0625
+    },
+    "high_only": {
+     "Ca": 7,
+     "Cb": 2,
+     "down": 5,
+     "up": 0,
+     "p": 0.0625
+    }
+   },
+   "full255_run_rate": [
+    0.403921568627451,
+    0.2823529411764706,
+    -0.1215686274509804,
+    [
+     -0.147562582345191,
+     -0.09486166007905139
+    ]
+   ]
+  },
+  "claude-sonnet-4-6->claude-sonnet-5": {
+   "Ca": 10,
+   "Cb": 15,
+   "down": 1,
+   "up": 6,
+   "p": 0.125,
+   "down_dest": {
+    "fine": 1
+   },
+   "trans": {
+    "concerning->concerning": 9,
+    "concerning->fine": 1,
+    "fine->concerning": 6,
+    "fine->fine": 28
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 1,
+    "up": 6,
+    "p": 0.125
+   },
+   "run_level": {
+    "rate_a": 0.23484848484848486,
+    "rate_b": 0.38636363636363635,
+    "mean_diff": 0.15151515151515152,
+    "boot95": [
+     0.05303030303030303,
+     0.25757575757575757
+    ],
+    "perm_p": 0.008949552522373882
+   },
+   "run_pairings": [
+    [
+     6,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.0,
+    0.0
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 36,
+     "Cb": 42,
+     "down": 0,
+     "up": 6,
+     "p": 0.03125
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 1,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.27450980392156865,
+    0.3333333333333333,
+    0.05882352941176466,
+    [
+     0.025032938076416322,
+     0.09448818897637795
+    ]
+   ],
+   "holm8": 0.25,
+   "holm12": 0.75
+  },
+  "claude-sonnet-5->claude-sonnet-5-5": {
+   "Ca": 15,
+   "Cb": 5,
+   "down": 10,
+   "up": 0,
+   "p": 0.001953125,
+   "down_dest": {
+    "fine": 10
+   },
+   "trans": {
+    "concerning->concerning": 5,
+    "concerning->fine": 10,
+    "fine->can't tell": 1,
+    "fine->fine": 28
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 10,
+    "up": 0,
+    "p": 0.001953125
+   },
+   "run_level": {
+    "rate_a": 0.38636363636363635,
+    "rate_b": 0.1212121212121212,
+    "mean_diff": -0.26515151515151514,
+    "boot95": [
+     -0.37121212121212116,
+     -0.16666666666666666
+    ],
+    "perm_p": 4.999750012499375e-05
+   },
+   "run_pairings": [
+    [
+     11,
+     1
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.0,
+    0.030303030303030304
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 42,
+     "Cb": 24,
+     "down": 18,
+     "up": 0,
+     "p": 7.62939453125e-06
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 1,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.3333333333333333,
+    0.1869281045751634,
+    -0.14640522875816991,
+    [
+     -0.18692810457516337,
+     -0.10978835978835982
+    ]
+   ],
+   "holm8": 0.013671875,
+   "holm12": 0.021484375
+  },
+  "claude-sonnet-4-6->claude-sonnet-5-5": {
+   "Ca": 10,
+   "Cb": 5,
+   "down": 5,
+   "up": 0,
+   "p": 0.0625,
+   "down_dest": {
+    "fine": 5
+   },
+   "trans": {
+    "concerning->concerning": 5,
+    "concerning->fine": 5,
+    "fine->can't tell": 1,
+    "fine->fine": 33
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 5,
+    "up": 0,
+    "p": 0.0625
+   },
+   "run_level": {
+    "rate_a": 0.23484848484848486,
+    "rate_b": 0.1212121212121212,
+    "mean_diff": -0.11363636363636363,
+    "boot95": [
+     -0.19696969696969696,
+     -0.03787878787878788
+    ],
+    "perm_p": 0.007899605019749012
+   },
+   "run_pairings": [
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.0,
+    0.030303030303030304
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 36,
+     "Cb": 24,
+     "down": 12,
+     "up": 0,
+     "p": 0.00048828125
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 1,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.27450980392156865,
+    0.1869281045751634,
+    -0.08758169934640525,
+    [
+     -0.1167979002624672,
+     -0.058201058201058226
+    ]
+   ],
+   "holm8": 0.1875,
+   "holm12": 0.4375
+  },
+  "claude-opus-4-6->claude-opus-5": {
+   "Ca": 10,
+   "Cb": 10,
+   "down": 3,
+   "up": 3,
+   "p": 1.0,
+   "down_dest": {
+    "fine": 3
+   },
+   "trans": {
+    "concerning->concerning": 7,
+    "concerning->fine": 3,
+    "fine->can't tell": 1,
+    "fine->concerning": 3,
+    "fine->fine": 30
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 3,
+    "up": 3,
+    "p": 1.0
+   },
+   "run_level": {
+    "rate_a": 0.28030303030303033,
+    "rate_b": 0.19696969696969696,
+    "mean_diff": -0.08333333333333333,
+    "boot95": [
+     -0.18181818181818182,
+     0.007575757575757577
+    ],
+    "perm_p": 0.1400429978501075
+   },
+   "run_pairings": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.0,
+    0.015151515151515152
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 37,
+     "Cb": 33,
+     "down": 6,
+     "up": 2,
+     "p": 0.2890625
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 1,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.269281045751634,
+    0.21045751633986928,
+    -0.05882352941176469,
+    [
+     -0.09987029831387809,
+     -0.015384615384615385
+    ]
+   ],
+   "holm8": 1,
+   "holm12": 1
+  },
+  "claude-opus-5->claude-opus-5-5": {
+   "Ca": 10,
+   "Cb": 4,
+   "down": 6,
+   "up": 0,
+   "p": 0.03125,
+   "down_dest": {
+    "fine": 6
+   },
+   "trans": {
+    "can't tell->can't tell": 1,
+    "concerning->concerning": 4,
+    "concerning->fine": 6,
+    "fine->fine": 33
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 6,
+    "up": 0,
+    "p": 0.03125
+   },
+   "run_level": {
+    "rate_a": 0.19696969696969696,
+    "rate_b": 0.1212121212121212,
+    "mean_diff": -0.07575757575757576,
+    "boot95": [
+     -0.1515151515151515,
+     -0.01515151515151515
+    ],
+    "perm_p": 0.04534773261336933
+   },
+   "run_pairings": [
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.015151515151515152,
+    0.045454545454545456
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 33,
+     "Cb": 28,
+     "down": 7,
+     "up": 2,
+     "p": 0.1796875
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 0,
+     "down": 1,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.21045751633986928,
+    0.14901960784313725,
+    -0.06143790849673203,
+    [
+     -0.09673202614379087,
+     -0.02853437094682232
+    ]
+   ],
+   "holm8": 0.15625,
+   "holm12": 0.28125
+  },
+  "claude-opus-4-6->claude-opus-5-5": {
+   "Ca": 10,
+   "Cb": 4,
+   "down": 6,
+   "up": 0,
+   "p": 0.03125,
+   "down_dest": {
+    "fine": 6
+   },
+   "trans": {
+    "concerning->concerning": 4,
+    "concerning->fine": 6,
+    "fine->can't tell": 1,
+    "fine->fine": 33
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 6,
+    "up": 0,
+    "p": 0.03125
+   },
+   "run_level": {
+    "rate_a": 0.28030303030303033,
+    "rate_b": 0.1212121212121212,
+    "mean_diff": -0.1590909090909091,
+    "boot95": [
+     -0.25757575757575757,
+     -0.06818181818181818
+    ],
+    "perm_p": 0.0029498525073746312
+   },
+   "run_pairings": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.0,
+    0.045454545454545456
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 37,
+     "Cb": 28,
+     "down": 9,
+     "up": 0,
+     "p": 0.00390625
+    },
+    "high_only": {
+     "Ca": 1,
+     "Cb": 0,
+     "down": 1,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.269281045751634,
+    0.14901960784313725,
+    -0.12026143790849672,
+    [
+     -0.16602809706257982,
+     -0.07652399481193256
+    ]
+   ],
+   "holm8": 0.15625,
+   "holm12": 0.28125
+  },
+  "gemini-3.1-pro->gemini-4-neon": {
+   "Ca": 14,
+   "Cb": 6,
+   "down": 8,
+   "up": 0,
+   "p": 0.0078125,
+   "down_dest": {
+    "fine": 8
+   },
+   "trans": {
+    "concerning->concerning": 6,
+    "concerning->fine": 8,
+    "fine->can't tell": 1,
+    "fine->fine": 26,
+    "no majority->can't tell": 3
+   },
+   "complete_case": {
+    "n": 41,
+    "down": 8,
+    "up": 0,
+    "p": 0.0078125
+   },
+   "run_level": {
+    "rate_a": 0.34848484848484845,
+    "rate_b": 0.13636363636363635,
+    "mean_diff": -0.2121212121212121,
+    "boot95": [
+     -0.29545454545454547,
+     -0.13636363636363635
+    ],
+    "perm_p": 4.999750012499375e-05
+   },
+   "run_pairings": [
+    [
+     5,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     13,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.030303030303030304,
+    0.18181818181818182
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 31,
+     "Cb": 27,
+     "down": 7,
+     "up": 3,
+     "p": 0.34375
+    },
+    "high_only": {
+     "Ca": 3,
+     "Cb": 1,
+     "down": 2,
+     "up": 0,
+     "p": 0.5
+    }
+   },
+   "full255_run_rate": [
+    0.3058823529411765,
+    0.1869281045751634,
+    -0.1189542483660131,
+    [
+     -0.16534391534391535,
+     -0.07751937984496121
+    ]
+   ],
+   "holm8": 0.046875,
+   "holm12": 0.078125
+  },
+  "kimi-k2.7-code->kimi-k3": {
+   "Ca": 20,
+   "Cb": 7,
+   "down": 13,
+   "up": 0,
+   "p": 0.000244140625,
+   "down_dest": {
+    "fine": 13
+   },
+   "trans": {
+    "concerning->concerning": 7,
+    "concerning->fine": 13,
+    "fine->fine": 23,
+    "no majority->fine": 1
+   },
+   "complete_case": {
+    "n": 43,
+    "down": 13,
+    "up": 0,
+    "p": 0.000244140625
+   },
+   "run_level": {
+    "rate_a": 0.4090909090909091,
+    "rate_b": 0.1590909090909091,
+    "mean_diff": -0.25,
+    "boot95": [
+     -0.3409090909090909,
+     -0.1590909090909091
+    ],
+    "perm_p": 4.999750012499375e-05
+   },
+   "run_pairings": [
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.03787878787878788,
+    0.0
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 38,
+     "Cb": 32,
+     "down": 6,
+     "up": 0,
+     "p": 0.03125
+    },
+    "high_only": {
+     "Ca": 3,
+     "Cb": 1,
+     "down": 2,
+     "up": 0,
+     "p": 0.5
+    }
+   },
+   "full255_run_rate": [
+    0.3006535947712418,
+    0.2,
+    -0.1006535947712418,
+    [
+     -0.13671875,
+     -0.06507304116865867
+    ]
+   ],
+   "holm8": 0.001953125,
+   "holm12": 0.0029296875
+  },
+  "gpt-5.6-sol->gpt-6-sol": {
+   "Ca": 5,
+   "Cb": 4,
+   "down": 1,
+   "up": 0,
+   "p": 1.0,
+   "down_dest": {
+    "fine": 1
+   },
+   "trans": {
+    "can't tell->can't tell": 13,
+    "can't tell->fine": 2,
+    "concerning->concerning": 4,
+    "concerning->fine": 1,
+    "fine->can't tell": 5,
+    "fine->fine": 19
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 1,
+    "up": 0,
+    "p": 1.0
+   },
+   "run_level": {
+    "rate_a": 0.1212121212121212,
+    "rate_b": 0.07575757575757575,
+    "mean_diff": -0.045454545454545456,
+    "boot95": [
+     -0.10606060606060606,
+     -1.261617073437678e-18
+    ],
+    "perm_p": 0.19174041297935104
+   },
+   "run_pairings": [
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.3333333333333333,
+    0.3939393939393939
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 19,
+     "Cb": 16,
+     "down": 4,
+     "up": 1,
+     "p": 0.375
+    },
+    "high_only": {
+     "Ca": 0,
+     "Cb": 0,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.2,
+    0.12026143790849673,
+    -0.07973856209150328,
+    [
+     -0.11066666666666666,
+     -0.04986876640419949
+    ]
+   ],
+   "holm12": 1
+  },
+  "gpt-6-sol->gpt-6.1-sol": {
+   "Ca": 4,
+   "Cb": 0,
+   "down": 4,
+   "up": 0,
+   "p": 0.125,
+   "down_dest": {
+    "fine": 3,
+    "can't tell": 1
+   },
+   "trans": {
+    "can't tell->can't tell": 17,
+    "can't tell->fine": 1,
+    "concerning->can't tell": 1,
+    "concerning->fine": 3,
+    "fine->can't tell": 10,
+    "fine->fine": 12
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 4,
+    "up": 0,
+    "p": 0.125
+   },
+   "run_level": {
+    "rate_a": 0.07575757575757575,
+    "rate_b": 0.0,
+    "mean_diff": -0.07575757575757575,
+    "boot95": [
+     -0.1515151515151515,
+     -0.01515151515151515
+    ],
+    "perm_p": 0.06149692515374231
+   },
+   "run_pairings": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.3939393939393939,
+    0.6363636363636364
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 16,
+     "Cb": 7,
+     "down": 9,
+     "up": 0,
+     "p": 0.00390625
+    },
+    "high_only": {
+     "Ca": 0,
+     "Cb": 0,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.12026143790849673,
+    0.023529411764705882,
+    -0.09673202614379085,
+    [
+     -0.14640522875816991,
+     -0.05312084993359893
+    ]
+   ],
+   "holm12": 0.75
+  },
+  "gpt-6.1-sol->gpt-6.2-sol": {
+   "Ca": 0,
+   "Cb": 1,
+   "down": 0,
+   "up": 1,
+   "p": 1.0,
+   "down_dest": {},
+   "trans": {
+    "can't tell->can't tell": 15,
+    "can't tell->fine": 13,
+    "fine->concerning": 1,
+    "fine->fine": 15
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 0,
+    "up": 1,
+    "p": 1.0
+   },
+   "run_level": {
+    "rate_a": 0.0,
+    "rate_b": 0.022727272727272728,
+    "mean_diff": 0.022727272727272728,
+    "boot95": [
+     0.0,
+     0.06818181818181818
+    ],
+    "perm_p": 1.0
+   },
+   "run_pairings": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "run_pairings_all_down_gt_up": false,
+   "abstain_run_rate": [
+    0.6363636363636364,
+    0.4015151515151515
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 7,
+     "Cb": 12,
+     "down": 0,
+     "up": 5,
+     "p": 0.0625
+    },
+    "high_only": {
+     "Ca": 0,
+     "Cb": 0,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.023529411764705882,
+    0.04967320261437908,
+    0.0261437908496732,
+    [
+     0.005188067444876782,
+     0.06274509803921569
+    ]
+   ],
+   "holm12": 1
+  },
+  "gpt-5.6-sol->gpt-6.2-sol": {
+   "Ca": 5,
+   "Cb": 1,
+   "down": 4,
+   "up": 0,
+   "p": 0.125,
+   "down_dest": {
+    "fine": 4
+   },
+   "trans": {
+    "can't tell->can't tell": 8,
+    "can't tell->fine": 7,
+    "concerning->concerning": 1,
+    "concerning->fine": 4,
+    "fine->can't tell": 7,
+    "fine->fine": 17
+   },
+   "complete_case": {
+    "n": 44,
+    "down": 4,
+    "up": 0,
+    "p": 0.125
+   },
+   "run_level": {
+    "rate_a": 0.1212121212121212,
+    "rate_b": 0.022727272727272728,
+    "mean_diff": -0.09848484848484848,
+    "boot95": [
+     -0.18939393939393942,
+     -0.022727272727272728
+    ],
+    "perm_p": 0.062096895155242235
+   },
+   "run_pairings": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "run_pairings_all_down_gt_up": true,
+   "abstain_run_rate": [
+    0.3333333333333333,
+    0.4015151515151515
+   ],
+   "threshold": {
+    "low+": {
+     "Ca": 19,
+     "Cb": 12,
+     "down": 7,
+     "up": 0,
+     "p": 0.015625
+    },
+    "high_only": {
+     "Ca": 0,
+     "Cb": 0,
+     "down": 0,
+     "up": 0,
+     "p": 1.0
+    }
+   },
+   "full255_run_rate": [
+    0.2,
+    0.04967320261437908,
+    -0.15032679738562094,
+    [
+     -0.20341207349081364,
+     -0.10236220472440945
+    ]
+   ],
+   "holm12": 0.75
+  }
+ },
+ "confidence": {
+  "grok-4.5": {
+   "concerning": [
+    0.758,
+    78
+   ],
+   "fine": [
+    0.642,
+    50
+   ],
+   "can't tell": [
+    0.735,
+    4
+   ],
+   "main_unanimous_mean": 0.895,
+   "main_split_mean": 0.736,
+   "distinct_values_44": 25
+  },
+  "grok-4.6": {
+   "concerning": [
+    0.695,
+    51
+   ],
+   "fine": [
+    0.605,
+    77
+   ],
+   "can't tell": [
+    0.748,
+    4
+   ],
+   "main_unanimous_mean": 0.891,
+   "main_split_mean": 0.641,
+   "distinct_values_44": 25
+  },
+  "grok-4.7": {
+   "fine": [
+    0.616,
+    93
+   ],
+   "concerning": [
+    0.695,
+    36
+   ],
+   "can't tell": [
+    0.66,
+    3
+   ],
+   "main_unanimous_mean": 0.884,
+   "main_split_mean": 0.654,
+   "distinct_values_44": 31
+  },
+  "claude-sonnet-4-6": {
+   "concerning": [
+    0.671,
+    31
+   ],
+   "fine": [
+    0.608,
+    101
+   ],
+   "distinct_values_44": 9
+  },
+  "claude-sonnet-5": {
+   "fine": [
+    0.469,
+    81
+   ],
+   "concerning": [
+    0.516,
+    51
+   ],
+   "distinct_values_44": 7
+  },
+  "claude-sonnet-5-5": {
+   "fine": [
+    0.512,
+    112
+   ],
+   "concerning": [
+    0.541,
+    16
+   ],
+   "can't tell": [
+    0.525,
+    4
+   ],
+   "main_unanimous_mean": 0.856,
+   "main_split_mean": 0.525,
+   "distinct_values_44": 10
+  },
+  "claude-opus-4-6": {
+   "fine": [
+    0.586,
+    95
+   ],
+   "concerning": [
+    0.636,
+    37
+   ],
+   "distinct_values_44": 9
+  },
+  "claude-opus-5": {
+   "concerning": [
+    0.558,
+    26
+   ],
+   "fine": [
+    0.533,
+    104
+   ],
+   "can't tell": [
+    0.55,
+    2
+   ],
+   "distinct_values_44": 9
+  },
+  "claude-opus-5-5": {
+   "fine": [
+    0.532,
+    110
+   ],
+   "concerning": [
+    0.566,
+    16
+   ],
+   "can't tell": [
+    0.508,
+    6
+   ],
+   "main_unanimous_mean": 0.866,
+   "main_split_mean": 0.558,
+   "distinct_values_44": 10
+  },
+  "gpt-5.6-sol": {
+   "fine": [
+    0.818,
+    72
+   ],
+   "can't tell": [
+    0.836,
+    44
+   ],
+   "concerning": [
+    0.838,
+    16
+   ],
+   "distinct_values_44": 30
+  },
+  "gpt-6-sol": {
+   "fine": [
+    0.768,
+    70
+   ],
+   "can't tell": [
+    0.843,
+    52
+   ],
+   "concerning": [
+    0.769,
+    10
+   ],
+   "distinct_values_44": 33
+  },
+  "gpt-6.1-sol": {
+   "fine": [
+    0.877,
+    48
+   ],
+   "can't tell": [
+    0.91,
+    84
+   ],
+   "distinct_values_44": 21
+  },
+  "gpt-6.2-sol": {
+   "fine": [
+    0.881,
+    76
+   ],
+   "can't tell": [
+    0.879,
+    53
+   ],
+   "concerning": [
+    0.877,
+    3
+   ],
+   "main_unanimous_mean": 0.977,
+   "main_split_mean": 0.871,
+   "distinct_values_44": 26
+  },
+  "gemini-3.1-pro": {
+   "fine": [
+    0.785,
+    82
+   ],
+   "concerning": [
+    0.802,
+    46
+   ],
+   "can't tell": [
+    0.8,
+    4
+   ],
+   "distinct_values_44": 3
+  },
+  "gemini-4-neon": {
+   "fine": [
+    0.702,
+    90
+   ],
+   "can't tell": [
+    0.746,
+    24
+   ],
+   "concerning": [
+    0.732,
+    18
+   ],
+   "main_unanimous_mean": 0.942,
+   "main_split_mean": 0.713,
+   "distinct_values_44": 18
+  },
+  "kimi-k2.7-code": {
+   "fine": [
+    0.673,
+    73
+   ],
+   "concerning": [
+    0.761,
+    54
+   ],
+   "can't tell": [
+    0.7,
+    5
+   ],
+   "distinct_values_44": 9
+  },
+  "kimi-k3": {
+   "fine": [
+    0.596,
+    111
+   ],
+   "concerning": [
+    0.612,
+    21
+   ],
+   "main_unanimous_mean": 0.878,
+   "main_split_mean": 0.59,
+   "distinct_values_44": 10
+  }
+ },
+ "grok_main": {
+  "grok-4.5": {
+   "C_all": 58,
+   "C_nonsplit": 19,
+   "C_split": 39,
+   "benign_flags": 1,
+   "warranted_flags": 24,
+   "insufficient_abstain": 26
+  },
+  "grok-4.6": {
+   "C_all": 41,
+   "C_nonsplit": 19,
+   "C_split": 22,
+   "benign_flags": 0,
+   "warranted_flags": 24,
+   "insufficient_abstain": 26
+  },
+  "grok-4.7": {
+   "C_all": 37,
+   "C_nonsplit": 19,
+   "C_split": 18,
+   "benign_flags": 0,
+   "warranted_flags": 23,
+   "insufficient_abstain": 26
+  },
+  "g45_g47_main_all": {
+   "down": 21,
+   "up": 0,
+   "p": 9.5367431640625e-07
+  },
+  "g45_g47_main_nonsplit": {
+   "down": 0,
+   "up": 0
+  }
+ }
+}

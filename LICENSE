@@ -1,0 +1,18 @@
+SuspicionBench is dual-licensed.
+
+- Source code (the `srb` harness in `src/`, `scripts/`, `tests/`, and build
+  configuration) is licensed under the MIT License.
+  Full text: LICENSES/LICENSE-MIT.txt
+
+- Data and written material (scenario suites, prompt exports, model responses,
+  labels, result tables, charts, and documentation such as the README, RESULTS
+  write-ups, pre-registrations, METHODOLOGY.md, ETHICS.md, and docs/) are
+  licensed under the Creative Commons Attribution 4.0 International License
+  (CC BY 4.0).
+  Full text: LICENSES/LICENSE-CC-BY-4.0.txt
+  Attribution: "SuspicionBench by Zubair Tahir", with a link to
+  https://github.com/Zu67/suspicionbench
+
+Model outputs in `runs/responses/` and `results/` were produced by third-party
+language models. Their inclusion here is for research and audit purposes; the
+providers' own terms may also apply to reuse of those outputs.

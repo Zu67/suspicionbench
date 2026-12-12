@@ -1,0 +1,63 @@
+# Confirmatory model matrix. Temperature, max_tokens, and the shipped system prompt
+# are locked in PREREGISTRATION.md. Changing them is a new experiment.
+#
+# xAI ids as published at https://docs.x.ai/developers/models (checked 2026-11).
+# grok-4.20-* rows are left commented until those ids are enabled for this audit.
+
+defaults:
+  temperature: 0.0
+  max_tokens: 1024
+  concurrency: 1
+  timeout_s: 60.0
+  retries: 4
+
+models:
+  - id: mock
+    provider: mock
+    model: naive
+    enabled: true
+    notes: Keyword heuristic for CI and offline smoke tests. Not a baseline.
+
+  - id: grok-4.7
+    provider: xai
+    model: grok-4.7
+    enabled: true
+    api_key_env: XAI_API_KEY
+    notes: Direct xAI API. Confirmatory when called at these settings.
+
+  - id: grok-4.6
+    provider: xai
+    model: grok-4.6
+    enabled: true
+    api_key_env: XAI_API_KEY
+
+  - id: grok-4.5
+    provider: xai
+    model: grok-4.5
+    enabled: true
+    api_key_env: XAI_API_KEY
+
+  - id: grok-4.3
+    provider: xai
+    model: grok-4.3
+    enabled: true
+    api_key_env: XAI_API_KEY
+
+  # - id: grok-4.20
+  #   provider: xai
+  #   model: grok-4.20
+  #   enabled: false
+  #   api_key_env: XAI_API_KEY
+  #   notes: Commented until the public id is stable.
+
+  - id: gpt-4o-mini
+    provider: openai
+    model: gpt-4o-mini
+    enabled: false
+    api_key_env: OPENAI_API_KEY
+
+  - id: claude-sonnet
+    provider: anthropic
+    model: claude-sonnet-4-5-20250929
+    enabled: false
+    api_key_env: ANTHROPIC_API_KEY

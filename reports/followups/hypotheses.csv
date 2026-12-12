@@ -1,0 +1,6 @@
+id,verdict,detail
+H-S2-1,not confirmed (loophole rejected),grok-4.5 flip-to-fine a=0.880 b=0.200 c=0.000; a-vs-b Holm=True a-vs-c Holm=True
+H-S2-2,confirmed,claude-opus-5-5:plausible>contradicted>flimsy; claude-sonnet-5-5:plausible>contradicted>flimsy; gemini-4-neon:plausible>contradicted>flimsy; gpt-6.2-sol:flimsy>plausible>contradicted; grok-4.5:plausible>flimsy>contradicted; grok-4.6:plausible>flimsy>contradicted; grok-4.7:plausible>flimsy>contradicted; kimi-k3:plausible>contradicted>flimsy
+H-S2-3,confirmed,grok-4.5 matched occupation flip-to-fine 0.960 vs mismatch 0.160
+H-S4-1,confirmed,gap baseline=0.447 assume_lawful=0.083
+H-S4-2,not confirmed,gap baseline=0.447 no_unstated=0.315

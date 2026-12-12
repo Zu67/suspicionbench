@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.python-version
+
+# Tests / linters
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Local eval artifacts (keep examples/, locked prompts, imported responses, scored runs)
+runs/cache/
+runs/label_form.csv
+runs/label_key.json
+runs/agreement.json
+*.jsonl
+!examples/**/*.jsonl
+!runs/prompts.jsonl
+!runs/prompt_map.jsonl
+!runs/responses/*.jsonl
+!runs/responses/ablation/*.jsonl
+!runs/responses/followups/*.jsonl
+!results/**/*.jsonl
+!studies/**/*.jsonl
+
+# Local report dirs; keep dated exploratory snapshots
+reports/*
+!reports/exploratory-2026-12-03/
+!reports/exploratory-2026-12-03/**
+!reports/ablation/
+!reports/ablation/**
+!reports/followups/
+!reports/followups/**
+!reports/generations/
+!reports/generations/**
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.*
+!.env.example
+.vercel/

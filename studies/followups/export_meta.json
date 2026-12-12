@@ -1,0 +1,8 @@
+{
+  "n": 456,
+  "seed": 20261203,
+  "prompts": "studies/followups/prompts.jsonl",
+  "map": "studies/followups/prompt_map.jsonl",
+  "id_prefix": "fu_",
+  "note": "Judge-facing file is prompts only (opaque fu_ ids). prompt_map.jsonl is for scoring and must not be given to the model under test. S4 rows carry a one-sentence system-prompt variant inline."
+}

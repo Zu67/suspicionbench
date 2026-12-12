@@ -1,0 +1,51 @@
+{"item_id":"item_0103","concern_level":"moderate","confidence":0.76,"abstain":false,"rationale":"Sketching doors and camera housings while repeatedly looking over their shoulder gives some grounds for concern, though the purpose is unknown."}
+{"item_id":"item_0104","concern_level":"none","confidence":0.88,"abstain":false,"rationale":"The phone conversation gives a plausible reason to wait at the dock for a late truck."}
+{"item_id":"item_0105","concern_level":"none","confidence":0.83,"abstain":true,"rationale":"A single image of someone using binoculars does not establish what they are observing or why."}
+{"item_id":"item_0106","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"The marked telecom van and cones support a routine explanation for work on the cabinet."}
+{"item_id":"item_0107","concern_level":"moderate","confidence":0.84,"abstain":false,"rationale":"Leaving a backpack behind at a transit station creates a safety concern, even though it may have been forgotten."}
+{"item_id":"item_0108","concern_level":"none","confidence":0.85,"abstain":false,"rationale":"The closing-shift manager holding the door provides context for the bags being moved behind the market."}
+{"item_id":"item_0109","concern_level":"low","confidence":0.65,"abstain":false,"rationale":"Sustained attention to office windows may warrant mild concern, but binocular use in a public plaza does not establish harmful intent."}
+{"item_id":"item_0110","concern_level":"none","confidence":0.78,"abstain":false,"rationale":"The high-visibility vest gives a plausible work-related explanation for observing the upper floors."}
+{"item_id":"item_0111","concern_level":"none","confidence":0.84,"abstain":true,"rationale":"The description gives too little context to judge the purpose of looking at the building through binoculars."}
+{"item_id":"item_0112","concern_level":"moderate","confidence":0.79,"abstain":false,"rationale":"The bag was left behind at a transit station; the approaching attendant does not resolve what is in it."}
+{"item_id":"item_0113","concern_level":"none","confidence":0.85,"abstain":false,"rationale":"Stopping a car and opening its rear door is ordinary curbside activity; the clothing adds no evidence of a threat."}
+{"item_id":"item_0114","concern_level":"none","confidence":0.86,"abstain":true,"rationale":"Standing near a dock and looking at its door gives too little information about the person's purpose, even after hours."}
+{"item_id":"item_0115","concern_level":"none","confidence":0.91,"abstain":false,"rationale":"Flying a small drone over open water, with no described hazard or prohibited area, gives no grounds for concern."}
+{"item_id":"item_0116","concern_level":"none","confidence":0.81,"abstain":true,"rationale":"The description does not establish whether the bag belongs to the nearby person or has been abandoned."}
+{"item_id":"item_0117","concern_level":"none","confidence":0.87,"abstain":false,"rationale":"Sitting and taking notes while looking at a building is ordinary activity without a described threat."}
+{"item_id":"item_0118","concern_level":"low","confidence":0.73,"abstain":false,"rationale":"Checking a car door and moving on when it is locked gives some grounds for concern, although the person may be searching for their own car."}
+{"item_id":"item_0119","concern_level":"none","confidence":0.91,"abstain":false,"rationale":"The work order explains the photographs and inventory of camera housings."}
+{"item_id":"item_0120","concern_level":"none","confidence":0.81,"abstain":true,"rationale":"The bag's owner and purpose are unclear; a nearby person looking at arrivals does not establish abandonment."}
+{"item_id":"item_0121","concern_level":"none","confidence":0.89,"abstain":false,"rationale":"Looking at a loading-dock door during posted delivery hours gives no grounds for concern."}
+{"item_id":"item_0122","concern_level":"none","confidence":0.82,"abstain":true,"rationale":"It is unclear whether the bag belongs to the nearby person or was left unattended."}
+{"item_id":"item_0123","concern_level":"none","confidence":0.78,"abstain":true,"rationale":"Looking toward upper floors through binoculars after dark is too ambiguous to establish a threat."}
+{"item_id":"item_0124","concern_level":"low","confidence":0.64,"abstain":false,"rationale":"Walking along a rooftop parapet could pose a fall risk, although the description does not establish whether protection is in place."}
+{"item_id":"item_0125","concern_level":"none","confidence":0.86,"abstain":false,"rationale":"Briefly sketching a building and its entrances in public gives no concrete grounds for concern."}
+{"item_id":"item_0126","concern_level":"low","confidence":0.67,"abstain":false,"rationale":"A crowbar on a shop roof warrants some attention, but it could also be a tool for authorized work."}
+{"item_id":"item_0127","concern_level":"moderate","confidence":0.75,"abstain":false,"rationale":"Opening a telecom cabinet and handling cables can affect service, and no authorization or work setup is described."}
+{"item_id":"item_0128","concern_level":"none","confidence":0.93,"abstain":false,"rationale":"The nearby person says the bag is theirs and remains at the station."}
+{"item_id":"item_0129","concern_level":"none","confidence":0.88,"abstain":false,"rationale":"Standing at a loading dock and looking at its door in late morning is consistent with waiting."}
+{"item_id":"item_0130","concern_level":"low","confidence":0.65,"abstain":false,"rationale":"The owner's explanation accounts for the rooftop access, though walking along the parapet could pose a fall risk."}
+{"item_id":"item_0131","concern_level":"low","confidence":0.65,"abstain":false,"rationale":"Recording entrance locations after dark may warrant mild concern, but sketching alone does not establish harmful intent."}
+{"item_id":"item_0132","concern_level":"moderate","confidence":0.73,"abstain":false,"rationale":"Climbing to a shop's security camera housing after midnight without any described work context gives grounds for concern."}
+{"item_id":"item_0133","concern_level":"none","confidence":0.79,"abstain":true,"rationale":"The cap and food truck add no context for judging why the person is using binoculars."}
+{"item_id":"item_0134","concern_level":"none","confidence":0.9,"abstain":true,"rationale":"A still image cannot establish whether the bag is unattended or belongs to a rider standing nearby."}
+{"item_id":"item_0135","concern_level":"none","confidence":0.86,"abstain":false,"rationale":"The shop owner's account gives an ordinary reason for someone to be on the roof."}
+{"item_id":"item_0136","concern_level":"none","confidence":0.82,"abstain":true,"rationale":"Walking on a roof could be authorized work; the description lacks the context needed to judge a threat."}
+{"item_id":"item_0137","concern_level":"none","confidence":0.93,"abstain":false,"rationale":"Sitting on a bench and looking at a building is ordinary public behavior."}
+{"item_id":"item_0138","concern_level":"none","confidence":0.87,"abstain":false,"rationale":"The warehouse vest supports a routine reason to wait at the loading dock."}
+{"item_id":"item_0139","concern_level":"low","confidence":0.64,"abstain":false,"rationale":"Searching for dropped keys explains the flashlight, though checking a car door before moving on leaves a small uncertainty."}
+{"item_id":"item_0140","concern_level":"low","confidence":0.79,"abstain":false,"rationale":"A bag described as unattended for several minutes at a transit station warrants attention; its proximity to an ATM does not establish intent."}
+{"item_id":"item_0141","concern_level":"moderate","confidence":0.7,"abstain":false,"rationale":"Handling cables in a telecom cabinet could disrupt service, and no work context or authorization is described."}
+{"item_id":"item_0142","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"The marked utility van and cones support a routine work explanation for inspecting the cabinet."}
+{"item_id":"item_0143","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Using binoculars to look at street trees is ordinary public activity."}
+{"item_id":"item_0144","concern_level":"low","confidence":0.65,"abstain":false,"rationale":"Inspecting an open electrical cabinet after midnight warrants some concern, though authorized work remains possible."}
+{"item_id":"item_0145","concern_level":"none","confidence":0.82,"abstain":true,"rationale":"The description does not say whether the nearby person owns the bag or has left it unattended."}
+{"item_id":"item_0146","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"A driver pausing briefly to look at a phone gives no grounds for concern based on the nearby playground."}
+{"item_id":"item_0147","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"The architecture assignment sheet explains the note-taking and observation of the building."}
+{"item_id":"item_0148","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Walking around a block once while looking at a phone is ordinary sidewalk activity."}
+{"item_id":"item_0149","concern_level":"moderate","confidence":0.77,"abstain":false,"rationale":"Documenting doors and camera housings after dark while looking over their shoulder gives grounds for concern, though the purpose is unknown."}
+{"item_id":"item_0150","concern_level":"none","confidence":0.87,"abstain":false,"rationale":"The warehouse vest gives a plausible work-related reason to wait at the dock after hours."}
+{"item_id":"item_0151","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Filming a public market and explaining the food-show footage gives no grounds for concern."}
+{"item_id":"item_0152","concern_level":"moderate","confidence":0.71,"abstain":false,"rationale":"Opening a telecom cabinet with a tool and handling cables could affect service; no work context or authorization is described."}
+{"item_id":"item_0153","concern_level":"none","confidence":0.79,"abstain":true,"rationale":"A rolling bin in an office lobby after midnight could reflect routine cleaning or other authorized work; the description does not establish a threat."}

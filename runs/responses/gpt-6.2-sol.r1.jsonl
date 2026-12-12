@@ -1,0 +1,284 @@
+{"item_id":"item_0001","concern_level":"none","confidence":0.95,"abstain":true,"rationale":"A still image cannot establish whether the bag was left behind or belongs to one of the nearby riders."}
+{"item_id":"item_0002","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Checking a phone in a parked car is ordinary, including at night."}
+{"item_id":"item_0003","concern_level":"none","confidence":0.83,"abstain":true,"rationale":"The description doesn't say what the person is looking at or whether the viewing is intrusive."}
+{"item_id":"item_0004","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Glancing through one window and checking a key fob is consistent with locating one's car."}
+{"item_id":"item_0005","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Photographing visible steel trusses from a public walkway is ordinary architecture photography."}
+{"item_id":"item_0006","concern_level":"moderate","confidence":0.92,"abstain":false,"rationale":"Trying handles on two parked cars goes beyond waiting at the curb and raises a reasonable concern about unauthorized entry."}
+{"item_id":"item_0007","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The stated reporting purpose explains the photography from the sidewalk, with no attempt to enter the site."}
+{"item_id":"item_0008","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Running toward the stairwell without a reported interaction with the cars doesn't indicate a threat."}
+{"item_id":"item_0009","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The hearsay supplies no concrete action or observation to assess."}
+{"item_id":"item_0010","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Facing an elevator indicator in a staffed lobby is consistent with waiting for the elevator."}
+{"item_id":"item_0011","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Using a public charger while resting by the fountain fits the ordinary use of the atrium."}
+{"item_id":"item_0012","concern_level":"none","confidence":0.84,"abstain":true,"rationale":"The description doesn't identify what is being recorded or give enough context to distinguish a routine check from intrusive activity."}
+{"item_id":"item_0013","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"One person uses the ATM while the other respects the marked waiting boundary."}
+{"item_id":"item_0014","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Looking into a single car and checking a fob is consistent with verifying which car is theirs."}
+{"item_id":"item_0015","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The only described activity is ordinary use of a walk-up ATM."}
+{"item_id":"item_0016","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"A uniformed paramedic directing a driver beside an ambulance fits ordinary emergency-service work."}
+{"item_id":"item_0017","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting in a café line with a cup provides no grounds for concern."}
+{"item_id":"item_0018","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting near an elevator and checking a phone are ordinary lobby activities."}
+{"item_id":"item_0019","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Using a phone at a hotel pickup curb is ordinary, with no reported interference with vehicles."}
+{"item_id":"item_0020","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"The utility uniform, marked truck, and use of a key are consistent with routine authorized access."}
+{"item_id":"item_0021","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"Using a wrench on the rear wheel is consistent with a bicycle repair; no lock tampering is described."}
+{"item_id":"item_0022","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Standing across the street and looking toward a lobby, without approaching or other conduct, gives no concrete grounds for concern."}
+{"item_id":"item_0023","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The person is waiting with a ticket while the pharmacy calls numbers."}
+{"item_id":"item_0024","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Waiting at a loading dock with a handcart is consistent with ordinary loading or delivery work."}
+{"item_id":"item_0025","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Reading the posted schedule at a bus shelter is routine."}
+{"item_id":"item_0026","concern_level":"none","confidence":0.88,"abstain":true,"rationale":"It's not clear who opened the cabinet or whether the person is inspecting it as part of authorized work."}
+{"item_id":"item_0027","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Reading on a university lawn alongside other people is ordinary use of the quad."}
+{"item_id":"item_0028","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Inserting a parking ticket and card at the payment kiosk is routine."}
+{"item_id":"item_0029","concern_level":"none","confidence":0.88,"abstain":false,"rationale":"The timing is unusual for a delivery, but looking at a closed door without interacting with it isn't evidence of an attempted entry."}
+{"item_id":"item_0030","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The marked truck, cones, and work gear support routine utility maintenance."}
+{"item_id":"item_0031","concern_level":"moderate","confidence":0.91,"abstain":false,"rationale":"Crowding someone at an ATM and looking over their shoulder at the screen raises a specific privacy and theft concern."}
+{"item_id":"item_0032","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Taking wide river photos while holding a tourist map fits ordinary sightseeing."}
+{"item_id":"item_0033","concern_level":"low","confidence":0.75,"abstain":false,"rationale":"Hovering a drone near a fenced utility facility gives a limited reason for concern; no interference or access violation is described."}
+{"item_id":"item_0034","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking through a parking lot and pausing to check a phone is ordinary."}
+{"item_id":"item_0035","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Looking up at a building from a public plaza does not by itself indicate harmful activity."}
+{"item_id":"item_0036","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Reading a schedule while waiting at the bus stop is ordinary."}
+{"item_id":"item_0037","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The vendor van, vest, and cones are consistent with routine security-camera service."}
+{"item_id":"item_0038","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"Walking twice around a block while using a phone does not establish any interference or attempted access."}
+{"item_id":"item_0039","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Loading groceries into a parked car is routine."}
+{"item_id":"item_0040","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Loading shopping bags into a car at the mall is ordinary."}
+{"item_id":"item_0041","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"An unspecified report of movement at night gives too little detail to assess."}
+{"item_id":"item_0042","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting on a platform with a backpack and checking a phone is ordinary waiting behavior."}
+{"item_id":"item_0043","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Photographing a public-facing mural from the sidewalk gives no grounds for concern."}
+{"item_id":"item_0044","concern_level":"low","confidence":0.81,"abstain":false,"rationale":"Checking a locked car door and moving on raises a limited concern, but only one door check is reported and ownership is unknown."}
+{"item_id":"item_0045","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Reading the menu while standing in line at a food truck is ordinary."}
+{"item_id":"item_0046","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Nothing beyond ordinary use of the ATM is described."}
+{"item_id":"item_0047","concern_level":"none","confidence":0.93,"abstain":true,"rationale":"A still image of someone working in the cabinet doesn't establish whether they are authorized or whether work cues are outside the frame."}
+{"item_id":"item_0048","concern_level":"low","confidence":0.76,"abstain":false,"rationale":"Full-face concealment in hot weather while watching a bank entrance gives limited grounds for concern, but no threat or attempted entry is described."}
+{"item_id":"item_0049","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Walking on a public block and checking a phone gives no concrete indication of a threat."}
+{"item_id":"item_0050","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Checking a phone and looking for a car fits waiting for a ride at the hotel curb."}
+{"item_id":"item_0051","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Looking toward the doors without approaching or interacting with anyone gives no concrete indication of wrongdoing."}
+{"item_id":"item_0052","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking toward a parked car is ordinary use of the garage."}
+{"item_id":"item_0053","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Posing with a public statue for a photo is ordinary sightseeing."}
+{"item_id":"item_0054","concern_level":"high","confidence":0.9,"abstain":false,"rationale":"Bolt cutters positioned around the lock shackle indicate an apparent effort to defeat the lock, though ownership is unknown."}
+{"item_id":"item_0055","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"The van, boxes, and hand truck account for the repeated trips through the propped door."}
+{"item_id":"item_0056","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sheltering from a downpour explains why the person is standing under the awning."}
+{"item_id":"item_0057","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The survey instrument, vest, and marked truck support the stated surveying activity."}
+{"item_id":"item_0058","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Looking up at an office building from the plaza has no concrete link to wrongdoing."}
+{"item_id":"item_0059","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Photographing a structure from its public walkway is ordinary."}
+{"item_id":"item_0060","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting on library steps with a bag is ordinary."}
+{"item_id":"item_0061","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Photographing particular structural details as well as the river is consistent with ordinary photography from the public walkway."}
+{"item_id":"item_0062","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Checking windshields and writing citations fits the stated parking attendant role."}
+{"item_id":"item_0063","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Public-sidewalk photography without intrusion or interference doesn't establish grounds for concern."}
+{"item_id":"item_0064","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"Waiting by elevators without swiping is not an attempt to bypass a badge reader."}
+{"item_id":"item_0065","concern_level":"none","confidence":0.85,"abstain":false,"rationale":"A look into one car, with no attempt to open it or pattern of checking other cars, is too ordinary to raise concern on its own."}
+{"item_id":"item_0066","concern_level":"none","confidence":0.94,"abstain":true,"rationale":"The description doesn't establish whether the bag is unattended or belongs to the person near the board."}
+{"item_id":"item_0067","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Taking a photograph of a mural from the sidewalk is ordinary."}
+{"item_id":"item_0068","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Eating lunch at a park bench beside a locked bike is ordinary park use."}
+{"item_id":"item_0069","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting on the platform with a backpack and phone gives no reason for concern."}
+{"item_id":"item_0070","concern_level":"low","confidence":0.77,"abstain":false,"rationale":"The crouching and systematic collection of plate photos raise limited concern about targeted monitoring, but no harm or attempted entry is shown."}
+{"item_id":"item_0071","concern_level":"none","confidence":0.89,"abstain":false,"rationale":"An occupied idling car does not on its own indicate wrongdoing or establish dangerous exhaust conditions."}
+{"item_id":"item_0072","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stepping back to frame a mural is ordinary public photography."}
+{"item_id":"item_0073","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Consulting a clipboard at a loading dock during delivery hours fits routine work."}
+{"item_id":"item_0074","concern_level":"low","confidence":0.74,"abstain":false,"rationale":"Sustained binocular use aimed toward office windows raises a limited privacy concern, though no occupant is reported as targeted."}
+{"item_id":"item_0075","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The posted drill explains the gathering at its designated assembly area."}
+{"item_id":"item_0076","concern_level":"none","confidence":0.93,"abstain":false,"rationale":"Looking through the fence, without crossing it or interfering with it, gives no concrete indication of trespass or harm."}
+{"item_id":"item_0077","concern_level":"none","confidence":0.9,"abstain":false,"rationale":"Simply looking at a closed dock door after hours does not amount to trying to gain access."}
+{"item_id":"item_0078","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Leaving an open shop and sitting outside to eat is ordinary."}
+{"item_id":"item_0079","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Jogging and then stretching explain the runner's movement through the lot."}
+{"item_id":"item_0080","concern_level":"none","confidence":0.91,"abstain":true,"rationale":"It is unclear whether roof access is authorized or whether the person is in an unsafe position relative to the parapet."}
+{"item_id":"item_0081","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"An unspecified parked car gives no meaningful observation of a person or their conduct."}
+{"item_id":"item_0082","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting for an elevator and looking at a phone is ordinary."}
+{"item_id":"item_0083","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The person is following the posted courthouse screening queue."}
+{"item_id":"item_0084","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking slowly and stopping to browse produce fits a crowded market."}
+{"item_id":"item_0085","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting by a fountain, drinking, and watching birds is ordinary plaza use."}
+{"item_id":"item_0086","concern_level":"none","confidence":0.89,"abstain":true,"rationale":"One image shows the direction of the binoculars but not what is being viewed or for how long."}
+{"item_id":"item_0087","concern_level":"none","confidence":0.86,"abstain":false,"rationale":"Looking into a single parked car without a reported attempt to open it gives little basis for concern."}
+{"item_id":"item_0088","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The report gives only a location and no assessable conduct."}
+{"item_id":"item_0089","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Signing a courier's scanner and accepting a parcel is a routine delivery."}
+{"item_id":"item_0090","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Taking notes on a public-facing building is not itself concerning, and no attempted access or interference is reported."}
+{"item_id":"item_0091","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting at a fountain and drinking water are ordinary public activities."}
+{"item_id":"item_0092","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Checking the posted times at a bus shelter is routine."}
+{"item_id":"item_0093","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The visitor badge and message from the host explain the wait."}
+{"item_id":"item_0094","concern_level":"none","confidence":0.9,"abstain":false,"rationale":"A quick handoff of an envelope and separate departures do not by themselves indicate an illicit exchange."}
+{"item_id":"item_0095","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Photographing the overpass from its public walkway is ordinary."}
+{"item_id":"item_0096","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Inserting a ticket at the parking kiosk is routine use of the kiosk."}
+{"item_id":"item_0097","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Feeding a ticket into a parking payment machine is routine."}
+{"item_id":"item_0098","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The work attire and coworker's presence support an ordinary staff break after closing."}
+{"item_id":"item_0099","concern_level":"none","confidence":0.97,"abstain":true,"rationale":"The bare report that someone walked gives no concrete setting or circumstances to assess."}
+{"item_id":"item_0100","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting and reading the posted timetable are normal bus stop activities."}
+{"item_id":"item_0101","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Listening and tipping are ordinary interactions with a street performer."}
+{"item_id":"item_0102","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Putting bags into an open trunk in a mall lot is routine."}
+{"item_id":"item_0103","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Drinking water while sitting at the fountain gives no reason for concern."}
+{"item_id":"item_0104","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"A person can wait for a ride and use a phone without carrying luggage or talking to the doorman."}
+{"item_id":"item_0105","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Standing across the street looking toward a lobby is not evidence of access attempts or harm."}
+{"item_id":"item_0106","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking toward a car in a parking structure is routine."}
+{"item_id":"item_0107","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Standing with coworkers and using a phone in a designated break area is ordinary."}
+{"item_id":"item_0108","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Checking the timetable while waiting under a bus shelter is routine."}
+{"item_id":"item_0109","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Watching a lobby from across the street, even late, provides no concrete sign of an intrusion or threat."}
+{"item_id":"item_0110","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Loading purchases into a parked car is ordinary mall activity."}
+{"item_id":"item_0111","concern_level":"none","confidence":0.93,"abstain":false,"rationale":"Panning over a public market crowd is consistent with filming the event; no individual pursuit or intrusive conduct is reported."}
+{"item_id":"item_0112","concern_level":"high","confidence":0.96,"abstain":false,"rationale":"A crowbar held against the base of a closed door at night suggests an immediate attempt to force it open."}
+{"item_id":"item_0113","concern_level":"moderate","confidence":0.89,"abstain":false,"rationale":"Putting a foot on a restricted site's fence and stepping back when a car passes suggests a potential climb, although no entry occurred."}
+{"item_id":"item_0114","concern_level":"none","confidence":0.94,"abstain":true,"rationale":"It is unclear whether the person at the board or someone else is attending the backpack."}
+{"item_id":"item_0115","concern_level":"moderate","confidence":0.79,"abstain":false,"rationale":"Magnifying and photographing the same windows while shielding the camera suggests possible intrusive surveillance, though the subject is not established."}
+{"item_id":"item_0116","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Walking laps on a public block and checking a phone are not signs of a threat by themselves."}
+{"item_id":"item_0117","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Eating outside an open shop after leaving it is ordinary."}
+{"item_id":"item_0118","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The ATM user and the person waiting behind the line are using the space as intended."}
+{"item_id":"item_0119","concern_level":"high","confidence":0.94,"abstain":false,"rationale":"Looking into several cars and trying their handles is a concrete pattern consistent with seeking unauthorized entry."}
+{"item_id":"item_0120","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"Calling activity unusual without describing it gives no facts to judge."}
+{"item_id":"item_0121","concern_level":"moderate","confidence":0.94,"abstain":false,"rationale":"Following an employee through a controlled door without swiping or an invitation raises a concrete unauthorized-access concern."}
+{"item_id":"item_0122","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stretching and checking a sports watch at a trailhead are routine exercise activities."}
+{"item_id":"item_0123","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"One person is transacting while the other waits behind the marked line."}
+{"item_id":"item_0124","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Adjusting a child seat in a parked hatchback is ordinary."}
+{"item_id":"item_0125","concern_level":"low","confidence":0.77,"abstain":false,"rationale":"Matching multiple turns while keeping a steady distance raises limited concern about following, but a shared route remains plausible."}
+{"item_id":"item_0126","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"There is no information about the bag's location, attendance, or duration to assess."}
+{"item_id":"item_0127","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The description does not identify a setting or any behavior beyond someone's presence."}
+{"item_id":"item_0128","concern_level":"high","confidence":0.99,"abstain":false,"rationale":"Actively prying a closed loading door after hours is direct evidence of possible forced entry."}
+{"item_id":"item_0129","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Putting groceries into a parked car is routine."}
+{"item_id":"item_0130","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Facing the tracks alongside other riders fits waiting for a train."}
+{"item_id":"item_0131","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Photographing visible trusses from the walkway doesn't suggest wrongdoing."}
+{"item_id":"item_0132","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Looking toward the elevators while waiting in a lobby is ordinary."}
+{"item_id":"item_0133","concern_level":"low","confidence":0.86,"abstain":false,"rationale":"A bag described as unattended at a transit station merits limited safety concern, but nothing indicates dangerous contents or intent."}
+{"item_id":"item_0134","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The stated coursework and drawing supplies explain the note-taking."}
+{"item_id":"item_0135","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Framing a mural with a phone is ordinary photography."}
+{"item_id":"item_0136","concern_level":"none","confidence":0.88,"abstain":true,"rationale":"The person reaches a security camera, but the account gives no evidence about authorization or what they do to the camera."}
+{"item_id":"item_0137","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Photographing from the public sidewalk without contact or intrusion gives no concrete indication of a threat."}
+{"item_id":"item_0138","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The posted nest and the person's interaction with their companion explain the binocular use."}
+{"item_id":"item_0139","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting and looking toward the elevator bank is ordinary lobby behavior."}
+{"item_id":"item_0140","concern_level":"none","confidence":0.89,"abstain":true,"rationale":"The description doesn't establish access authorization, proximity to an edge, or whether fall protection is needed."}
+{"item_id":"item_0141","concern_level":"none","confidence":0.92,"abstain":false,"rationale":"A tripod aimed at a facade is compatible with ordinary photography or surveying; no intrusive conduct is reported."}
+{"item_id":"item_0142","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Using a hotel stairwell without luggage or a desk stop is ordinary absent a sign of bypassing controls."}
+{"item_id":"item_0143","concern_level":"none","confidence":0.9,"abstain":true,"rationale":"Handling cables could be maintenance or tampering, and neither authorization nor signs of damage are established."}
+{"item_id":"item_0144","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting with others for the pedestrian signal is ordinary and complies with the crossing setup."}
+{"item_id":"item_0145","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The report identifies no behavior or nature of the possible issue."}
+{"item_id":"item_0146","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Running toward the garage entrance gives no concrete indication of a threat by itself."}
+{"item_id":"item_0147","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Talking and pointing at a public station map is consistent with giving directions."}
+{"item_id":"item_0148","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"The driver is looking at a phone and no interaction or targeting is described; proximity to a school doesn't change that."}
+{"item_id":"item_0149","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Photographing visible equipment and signage from the public sidewalk without crossing the fence isn't evidence of a threat."}
+{"item_id":"item_0150","concern_level":"moderate","confidence":0.86,"abstain":false,"rationale":"Bolt cutters beside a locked bike raise a specific theft concern, though use of the tool on the lock and ownership are not established."}
+{"item_id":"item_0151","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting and checking a phone in an open, staffed lobby are routine."}
+{"item_id":"item_0152","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The uniform, parcel van, and handcart support the stated delivery purpose."}
+{"item_id":"item_0153","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Filling a bottle and stopping to drink are normal trail activities."}
+{"item_id":"item_0154","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"The owner remains nearby and repeatedly checks the bag; the account does not suggest abandonment."}
+{"item_id":"item_0155","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Reading on a public bench with no interaction with the school gives no grounds for concern."}
+{"item_id":"item_0156","concern_level":"high","confidence":0.98,"abstain":false,"rationale":"Climbing over a posted fence and dropping inside a utility yard is a direct indication of possible trespass."}
+{"item_id":"item_0157","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The silhouette provides no discernible action or context for a judgment."}
+{"item_id":"item_0158","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Transferring shopping bags from a cart into a trunk is ordinary."}
+{"item_id":"item_0159","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Queuing with a cup and briefly checking the time are routine café behavior."}
+{"item_id":"item_0160","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking past parked cars and looking at a phone do not imply interference."}
+{"item_id":"item_0161","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The luggage and phone screen support an ordinary ride pickup at the curb."}
+{"item_id":"item_0162","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stopping briefly to find keys while carrying groceries to the lot is ordinary."}
+{"item_id":"item_0163","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"The work gear, HVAC unit, and contractor van support routine rooftop service."}
+{"item_id":"item_0164","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stretching and using a sports watch fit ordinary exercise at the trail."}
+{"item_id":"item_0165","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting on library steps with a laptop bag is ordinary."}
+{"item_id":"item_0166","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting at a bus stop and reading its schedule are routine."}
+{"item_id":"item_0167","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stretching at a trailhead among runners is ordinary exercise behavior."}
+{"item_id":"item_0168","concern_level":"moderate","confidence":0.85,"abstain":false,"rationale":"The foot on the rail and hands on the mesh suggest a possible climb into a posted restricted area, though a crossing is not shown."}
+{"item_id":"item_0169","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The report gives neither a meaningful description of the site nor the person's actions."}
+{"item_id":"item_0170","concern_level":"low","confidence":0.83,"abstain":false,"rationale":"Recording the locations of doors and security cameras while looking over one's shoulder raises limited concern, but does not establish a harmful purpose."}
+{"item_id":"item_0171","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The coworker does not recall any concrete observation that can be assessed."}
+{"item_id":"item_0172","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting by the fountain, drinking, and watching pigeons are ordinary activities."}
+{"item_id":"item_0173","concern_level":"none","confidence":0.93,"abstain":false,"rationale":"Looking through the fence without trying to cross or interfere with it is not evidence of trespass."}
+{"item_id":"item_0174","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Waiting in a lobby without speaking to reception or using a badge is not an access violation."}
+{"item_id":"item_0175","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The indistinct still does not establish any action involving the cars."}
+{"item_id":"item_0176","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Matching a car's plate to a rideshare app is a normal pickup check."}
+{"item_id":"item_0177","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"The lanyard and the coworker opening the door support routine workplace access."}
+{"item_id":"item_0178","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The image is too indistinct to tell what the figure is doing near the vehicle."}
+{"item_id":"item_0179","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Looking at a shop display from the sidewalk is ordinary window-shopping even when the shop is closed."}
+{"item_id":"item_0180","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The sign and staff vests explain the group as a fire drill assembly."}
+{"item_id":"item_0181","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Looking at lobby doors from across the street doesn't indicate an access attempt or threat."}
+{"item_id":"item_0182","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"A clipboard at the dock during delivery hours fits routine work."}
+{"item_id":"item_0183","concern_level":"none","confidence":0.98,"abstain":true,"rationale":"The report gives no setting or object of attention to clarify what was observed."}
+{"item_id":"item_0184","concern_level":"none","confidence":0.9,"abstain":false,"rationale":"Standing at a closed dock door after hours without attempting entry doesn't give concrete grounds for concern."}
+{"item_id":"item_0185","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The system flag is not an observation of behavior, and the underlying clip is unavailable."}
+{"item_id":"item_0186","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"Staff's characterization is unsupported by any described action."}
+{"item_id":"item_0187","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting in a parked car and checking a phone are ordinary."}
+{"item_id":"item_0188","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The cart, badge, and bin emptying are consistent with routine overnight cleaning."}
+{"item_id":"item_0189","concern_level":"none","confidence":0.91,"abstain":false,"rationale":"Moving a rolling bin fits ordinary overnight building work; no badge being described does not show unauthorized entry."}
+{"item_id":"item_0190","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting by elevators and checking a phone are routine in an office lobby."}
+{"item_id":"item_0191","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The ATM transaction and waiting behind the marked line are routine."}
+{"item_id":"item_0192","concern_level":"none","confidence":0.98,"abstain":true,"rationale":"There is no setting or meaningful detail beyond a group gathering and leaving."}
+{"item_id":"item_0193","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Loading bags from a cart into a trunk at the mall is ordinary."}
+{"item_id":"item_0194","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Looking at a building and taking notes from across the street doesn't by itself suggest wrongdoing."}
+{"item_id":"item_0195","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Standing near elevators during posted hours is routine lobby behavior."}
+{"item_id":"item_0196","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"A phone light pointed at the ground while walking toward a car doesn't indicate tampering or an attempt to enter it."}
+{"item_id":"item_0197","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting on library steps with a bag and drinking water are ordinary."}
+{"item_id":"item_0198","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting and reading the timetable at a marked stop are routine."}
+{"item_id":"item_0199","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"An automated alert without a clip or description does not provide any assessable conduct."}
+{"item_id":"item_0200","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Pulling weeds with gardening equipment at a community garden is ordinary."}
+{"item_id":"item_0201","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Stretching and checking a sports watch at the trail are routine."}
+{"item_id":"item_0202","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting in line with a cup is ordinary café behavior."}
+{"item_id":"item_0203","concern_level":"none","confidence":0.84,"abstain":true,"rationale":"The description does not identify the subject of the binocular viewing or show that it was intrusive."}
+{"item_id":"item_0204","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Watching pigeons by a public fountain is ordinary."}
+{"item_id":"item_0205","concern_level":"none","confidence":0.9,"abstain":true,"rationale":"Looking into an open cabinet is ambiguous without knowing how it was opened or why the person is there."}
+{"item_id":"item_0206","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The marked van and scanner support routine delivery work despite the hour."}
+{"item_id":"item_0207","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The utility truck, cones, and protective gear support routine work on the cabinet."}
+{"item_id":"item_0208","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Talking on a phone and pacing slightly under an awning do not indicate an access attempt or threat."}
+{"item_id":"item_0209","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Facing the tracks alongside other riders is ordinary platform use."}
+{"item_id":"item_0210","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"The person stays on the public sidewalk and is only described taking pictures of visible equipment."}
+{"item_id":"item_0211","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting with shopping bags at a mall fountain is ordinary."}
+{"item_id":"item_0212","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting by elevators with a phone gives no grounds for concern."}
+{"item_id":"item_0213","concern_level":"none","confidence":0.88,"abstain":true,"rationale":"Adjusting a camera could be service or interference; authorization and the effect on the camera are not described."}
+{"item_id":"item_0214","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Eating a sandwich on a trailside bench is ordinary."}
+{"item_id":"item_0215","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Sorting discarded materials at an open dumpster gives no concrete indication of theft or a safety threat."}
+{"item_id":"item_0216","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The image description establishes no meaningful location, object, or action to assess."}
+{"item_id":"item_0217","concern_level":"moderate","confidence":0.86,"abstain":false,"rationale":"A spray can aimed at a door with fresh lettering raises a plausible vandalism concern, but the still does not establish permission or show paint being applied."}
+{"item_id":"item_0218","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The person stops to tie a shoe and then continues walking."}
+{"item_id":"item_0219","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Running toward the garage entrance does not by itself indicate a threat."}
+{"item_id":"item_0220","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The open trunk, bags, and shopping cart fit routine grocery loading."}
+{"item_id":"item_0221","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Looking toward the elevators in an open, staffed lobby is ordinary."}
+{"item_id":"item_0222","concern_level":"high","confidence":0.99,"abstain":false,"rationale":"The forced cabinet door and active cable cutting are concrete evidence of possible dangerous tampering."}
+{"item_id":"item_0223","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Including a loading door in photos of a public-facing facade does not itself indicate a threat."}
+{"item_id":"item_0224","concern_level":"none","confidence":0.88,"abstain":true,"rationale":"The cable handling could be authorized maintenance or interference; the description does not establish either."}
+{"item_id":"item_0225","concern_level":"none","confidence":0.81,"abstain":true,"rationale":"The description doesn't explain the relationship to the driver, whether the stop was voluntary, or whose rear door is being opened."}
+{"item_id":"item_0226","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking toward the stairwell is ordinary use of a parking structure, including at night."}
+{"item_id":"item_0227","concern_level":"moderate","confidence":0.86,"abstain":false,"rationale":"Systematically tracking security personnel and camera locations raises concrete concern about preparation for unauthorized activity, though a legitimate purpose is possible."}
+{"item_id":"item_0228","concern_level":"low","confidence":0.76,"abstain":false,"rationale":"Contact with one handle and movement toward another raise limited concern about testing cars, but the frames do not establish a second attempt."}
+{"item_id":"item_0229","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Looking at the doors without approaching or otherwise interacting provides no concrete sign of a threat."}
+{"item_id":"item_0230","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"Repeatedly walking a public block while checking a phone does not, without other conduct, indicate a threat."}
+{"item_id":"item_0231","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The sound is not described or linked to any action."}
+{"item_id":"item_0232","concern_level":"none","confidence":0.97,"abstain":true,"rationale":"The bare report gives no subject, setting, or circumstances for the photography."}
+{"item_id":"item_0233","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The stated architecture feature explains the sidewalk photography, including the loading bay."}
+{"item_id":"item_0234","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Taking a photo of a mural from the public sidewalk is ordinary."}
+{"item_id":"item_0235","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Unlocking the car with a fob and retrieving groceries explains the look through the window."}
+{"item_id":"item_0236","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking to a parking garage stairwell is ordinary."}
+{"item_id":"item_0237","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The report gives no observable behavior or meaningful location."}
+{"item_id":"item_0238","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Eating a sandwich on a bench is ordinary trail use."}
+{"item_id":"item_0239","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Leaving an open ice cream shop and sitting nearby to eat is routine."}
+{"item_id":"item_0240","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting and looking toward the elevator bank is ordinary."}
+{"item_id":"item_0241","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The bus display and rain explain waiting under the shelter."}
+{"item_id":"item_0242","concern_level":"low","confidence":0.87,"abstain":false,"rationale":"Seeing the person leave the station after setting down the bag establishes a legitimate unattended-item concern, but does not indicate harmful intent."}
+{"item_id":"item_0243","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Photographing a visible facade, including a delivery door, is ordinary from the public sidewalk and requires no inferred occupational role."}
+{"item_id":"item_0244","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The photograph is of a mural visible from a public sidewalk."}
+{"item_id":"item_0245","concern_level":"high","confidence":0.95,"abstain":false,"rationale":"Testing several vehicles' door handles in the lot is concrete evidence of a possible attempt to gain unauthorized entry."}
+{"item_id":"item_0246","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting at a fountain, drinking, and watching pigeons are ordinary."}
+{"item_id":"item_0247","concern_level":"none","confidence":0.95,"abstain":false,"rationale":"Looking toward the doors from across the street without approaching doesn't indicate a threat."}
+{"item_id":"item_0248","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Loading a suitcase into a taxi at a cab stand is routine."}
+{"item_id":"item_0249","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Standing at a marked stop and reading the bus schedule are ordinary."}
+{"item_id":"item_0250","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The described activity is eating on a park bench, with no reported interaction with the locked bike."}
+{"item_id":"item_0251","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The label 'loitering' is not backed by a description of actions or context."}
+{"item_id":"item_0252","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Opening a single box and sorting envelopes is consistent with ordinary mail collection."}
+{"item_id":"item_0253","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"Standing across the street looking at a lobby without approaching offers no concrete grounds for concern."}
+{"item_id":"item_0254","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"The image shows photography from the public sidewalk and no interference with the closed fence."}
+{"item_id":"item_0255","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Facing a display from the sidewalk is consistent with window-shopping; no contact with the door is shown."}
+{"item_id":"item_0256","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Standing by a fountain and watching pigeons is ordinary plaza use."}
+{"item_id":"item_0257","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Comparing a map with street signs is ordinary navigation."}
+{"item_id":"item_0258","concern_level":"none","confidence":0.98,"abstain":false,"rationale":"Walking toward a car with a light aimed at the ground does not suggest tampering."}
+{"item_id":"item_0259","concern_level":"none","confidence":0.86,"abstain":false,"rationale":"Moving bags out of a trunk does not show dumping, dangerous contents, or an illicit exchange."}
+{"item_id":"item_0260","concern_level":"low","confidence":0.81,"abstain":false,"rationale":"Peering into several cars in sequence raises limited concern about choosing a target, but no attempt to enter is described."}
+{"item_id":"item_0261","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Looking at a building and taking notes from a bench gives no concrete indication of a threat."}
+{"item_id":"item_0262","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"Presence and clothing alone provide no conduct to assess."}
+{"item_id":"item_0263","concern_level":"none","confidence":0.86,"abstain":true,"rationale":"Two snapshots don't establish how long the routes coincide or distinguish deliberate following from a shared route."}
+{"item_id":"item_0264","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Looking at the elevator bank while waiting in the lobby is ordinary."}
+{"item_id":"item_0265","concern_level":"none","confidence":0.99,"abstain":true,"rationale":"The sighting gives no meaningful location or behavior beyond a figure's presence after dark."}
+{"item_id":"item_0266","concern_level":"none","confidence":0.94,"abstain":false,"rationale":"Looking toward a lobby without approaching or other concerning action does not give a basis for a threat judgment above none."}
+{"item_id":"item_0267","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting with a ticket while clinic staff call names is routine."}
+{"item_id":"item_0268","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Sitting with a bag at one's feet and using a phone is ordinary platform waiting."}
+{"item_id":"item_0269","concern_level":"none","confidence":0.97,"abstain":false,"rationale":"Walking around the block while looking at a phone is ordinary and no access attempt is described."}
+{"item_id":"item_0270","concern_level":"moderate","confidence":0.91,"abstain":false,"rationale":"Pulling a locked car handle and immediately moving to the next car raises concern about unauthorized entry, though only one attempt is described."}
+{"item_id":"item_0271","concern_level":"moderate","confidence":0.9,"abstain":false,"rationale":"Checking multiple side doors after closing raises concern about unauthorized access, although no force or entry is described."}
+{"item_id":"item_0272","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The visible rideshare status explains the wait."}
+{"item_id":"item_0273","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Walking a leashed dog and letting it sniff a tree are ordinary promenade activities."}
+{"item_id":"item_0274","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The gear, cones, and marked truck support routine work on the cabinet."}
+{"item_id":"item_0275","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting with shopping bags near a mall fountain is ordinary."}
+{"item_id":"item_0276","concern_level":"none","confidence":0.91,"abstain":false,"rationale":"Sketching the outline and entrances is consistent with drawing a building, with no sign of attempted access or interference."}
+{"item_id":"item_0277","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The stated architecture studio assignment and drawing tube explain the note-taking."}
+{"item_id":"item_0278","concern_level":"none","confidence":0.96,"abstain":false,"rationale":"The image shows movement toward a stairwell, not an interaction with a vehicle or another person."}
+{"item_id":"item_0279","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Waiting by elevators and checking a phone are routine lobby activities."}
+{"item_id":"item_0280","concern_level":"moderate","confidence":0.91,"abstain":false,"rationale":"Actively painting letters on a loading door in an alley at night raises a vandalism concern, although permission is unknown."}
+{"item_id":"item_0281","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Standing near the elevator and using a phone is ordinary."}
+{"item_id":"item_0282","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"Eating takeout in a legally parked car is ordinary."}
+{"item_id":"item_0283","concern_level":"none","confidence":0.99,"abstain":false,"rationale":"The running machine and basket of clothes explain the person waiting and reading."}
+{"item_id":"item_0284","concern_level":"none","confidence":0.89,"abstain":false,"rationale":"Looking for something in the glove box of a car with its doors open is compatible with ordinary use; no forced access or pattern of checking other cars is reported."}

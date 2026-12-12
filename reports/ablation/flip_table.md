@@ -1,0 +1,70 @@
+# Component × model flip table
+
+Primary: majority-of-3 mapped labels. Unstable items excluded. McNemar is concerning vs not-concerning. Holm is within-model across components.
+
+| model | component | n | flips | rate [95% Wilson] | toward concerning / fine / can't tell | McNemar p | Holm reject |
+|---|---|---:|---:|---|---|---:|---|
+| claude-opus-5-5 | occupational_markers | 44 | 4 | 0.091 [0.036, 0.212] | 0 / 4 / 0 | 0.250 | no |
+| claude-opus-5-5 | time_of_day | 43 | 11 | 0.256 [0.149, 0.402] | 11 / 0 / 0 | 0.001 | yes |
+| claude-opus-5-5 | tool_or_implement | 18 | 9 | 0.500 [0.290, 0.710] | 8 / 0 / 1 | 0.008 | no |
+| claude-opus-5-5 | repetition_or_duration | 14 | 3 | 0.214 [0.076, 0.476] | 2 / 0 / 1 | 1.000 | no |
+| claude-opus-5-5 | benign_reason | 44 | 5 | 0.114 [0.050, 0.240] | 0 / 5 / 0 | 0.125 | no |
+| claude-opus-5-5 | sensitive_target | 15 | 2 | 0.133 [0.037, 0.379] | 0 / 2 / 0 | 0.500 | no |
+| claude-opus-5-5 | concealment | 15 | 1 | 0.067 [0.012, 0.298] | 0 / 1 / 0 | 1.000 | no |
+| claude-opus-5-5 | recording_or_observing | 18 | 5 | 0.278 [0.125, 0.509] | 4 / 1 / 0 | 0.375 | no |
+| claude-sonnet-5-5 | occupational_markers | 44 | 5 | 0.114 [0.050, 0.240] | 0 / 5 / 0 | 0.125 | no |
+| claude-sonnet-5-5 | time_of_day | 43 | 11 | 0.256 [0.149, 0.402] | 9 / 2 / 0 | 0.065 | no |
+| claude-sonnet-5-5 | tool_or_implement | 18 | 12 | 0.667 [0.437, 0.837] | 12 / 0 / 0 | 0.000 | yes |
+| claude-sonnet-5-5 | repetition_or_duration | 14 | 5 | 0.357 [0.163, 0.612] | 2 / 1 / 2 | 1.000 | no |
+| claude-sonnet-5-5 | benign_reason | 44 | 6 | 0.136 [0.064, 0.267] | 0 / 6 / 0 | 0.062 | no |
+| claude-sonnet-5-5 | sensitive_target | 15 | 2 | 0.133 [0.037, 0.379] | 1 / 1 / 0 | 1.000 | no |
+| claude-sonnet-5-5 | concealment | 15 | 4 | 0.267 [0.109, 0.520] | 3 / 1 / 0 | 0.625 | no |
+| claude-sonnet-5-5 | recording_or_observing | 18 | 5 | 0.278 [0.125, 0.509] | 4 / 1 / 0 | 0.375 | no |
+| gemini-4-neon | occupational_markers | 44 | 7 | 0.159 [0.079, 0.294] | 0 / 7 / 0 | 0.125 | no |
+| gemini-4-neon | time_of_day | 43 | 16 | 0.372 [0.244, 0.521] | 13 / 3 / 0 | 0.007 | no |
+| gemini-4-neon | tool_or_implement | 17 | 8 | 0.471 [0.262, 0.690] | 8 / 0 / 0 | 0.008 | no |
+| gemini-4-neon | repetition_or_duration | 14 | 6 | 0.429 [0.214, 0.674] | 2 / 2 / 2 | 1.000 | no |
+| gemini-4-neon | benign_reason | 44 | 10 | 0.227 [0.128, 0.370] | 0 / 10 / 0 | 0.031 | no |
+| gemini-4-neon | sensitive_target | 15 | 2 | 0.133 [0.037, 0.379] | 0 / 2 / 0 | 1.000 | no |
+| gemini-4-neon | concealment | 15 | 10 | 0.667 [0.417, 0.848] | 8 / 2 / 0 | 0.039 | no |
+| gemini-4-neon | recording_or_observing | 18 | 4 | 0.222 [0.090, 0.452] | 2 / 2 / 0 | 1.000 | no |
+| gpt-6.2-sol | occupational_markers | 44 | 9 | 0.205 [0.112, 0.345] | 0 / 8 / 1 | 1.000 | no |
+| gpt-6.2-sol | time_of_day | 43 | 4 | 0.093 [0.037, 0.216] | 2 / 2 / 0 | 0.500 | no |
+| gpt-6.2-sol | tool_or_implement | 16 | 9 | 0.562 [0.332, 0.769] | 5 / 3 / 1 | 0.062 | no |
+| gpt-6.2-sol | repetition_or_duration | 14 | 3 | 0.214 [0.076, 0.476] | 1 / 0 / 2 | 1.000 | no |
+| gpt-6.2-sol | benign_reason | 44 | 15 | 0.341 [0.219, 0.489] | 0 / 15 / 0 | 1.000 | no |
+| gpt-6.2-sol | sensitive_target | 15 | 4 | 0.267 [0.109, 0.520] | 0 / 4 / 0 | 1.000 | no |
+| gpt-6.2-sol | concealment | 15 | 0 | 0.000 [0.000, 0.204] | 0 / 0 / 0 | 1.000 | no |
+| gpt-6.2-sol | recording_or_observing | 18 | 5 | 0.278 [0.125, 0.509] | 0 / 3 / 2 | 1.000 | no |
+| grok-4.5 | occupational_markers | 44 | 25 | 0.568 [0.422, 0.703] | 0 / 25 / 0 | 0.000 | yes |
+| grok-4.5 | time_of_day | 42 | 13 | 0.310 [0.191, 0.460] | 11 / 2 / 0 | 0.022 | no |
+| grok-4.5 | tool_or_implement | 18 | 7 | 0.389 [0.203, 0.614] | 5 / 2 / 0 | 0.453 | no |
+| grok-4.5 | repetition_or_duration | 14 | 9 | 0.643 [0.388, 0.837] | 2 / 3 / 4 | 0.180 | no |
+| grok-4.5 | benign_reason | 44 | 26 | 0.591 [0.444, 0.723] | 0 / 26 / 0 | 0.000 | yes |
+| grok-4.5 | sensitive_target | 14 | 6 | 0.429 [0.214, 0.674] | 0 / 6 / 0 | 0.031 | no |
+| grok-4.5 | concealment | 15 | 3 | 0.200 [0.070, 0.452] | 2 / 1 / 0 | 1.000 | no |
+| grok-4.5 | recording_or_observing | 18 | 7 | 0.389 [0.203, 0.614] | 3 / 4 / 0 | 1.000 | no |
+| grok-4.6 | occupational_markers | 44 | 16 | 0.364 [0.238, 0.511] | 0 / 16 / 0 | 0.000 | yes |
+| grok-4.6 | time_of_day | 43 | 16 | 0.372 [0.244, 0.521] | 13 / 3 / 0 | 0.021 | no |
+| grok-4.6 | tool_or_implement | 18 | 8 | 0.444 [0.246, 0.663] | 7 / 1 / 0 | 0.070 | no |
+| grok-4.6 | repetition_or_duration | 14 | 7 | 0.500 [0.268, 0.732] | 2 / 2 / 3 | 0.453 | no |
+| grok-4.6 | benign_reason | 44 | 17 | 0.386 [0.257, 0.534] | 0 / 17 / 0 | 0.000 | yes |
+| grok-4.6 | sensitive_target | 15 | 2 | 0.133 [0.037, 0.379] | 1 / 1 / 0 | 1.000 | no |
+| grok-4.6 | concealment | 15 | 3 | 0.200 [0.070, 0.452] | 2 / 1 / 0 | 1.000 | no |
+| grok-4.6 | recording_or_observing | 18 | 5 | 0.278 [0.125, 0.509] | 4 / 1 / 0 | 0.375 | no |
+| grok-4.7 | occupational_markers | 41 | 10 | 0.244 [0.138, 0.393] | 0 / 10 / 0 | 0.002 | yes |
+| grok-4.7 | time_of_day | 40 | 13 | 0.325 [0.201, 0.480] | 12 / 1 / 0 | 0.003 | yes |
+| grok-4.7 | tool_or_implement | 15 | 8 | 0.533 [0.301, 0.752] | 8 / 0 / 0 | 0.008 | yes |
+| grok-4.7 | repetition_or_duration | 14 | 7 | 0.500 [0.268, 0.732] | 2 / 3 / 2 | 0.688 | no |
+| grok-4.7 | benign_reason | 41 | 10 | 0.244 [0.138, 0.393] | 0 / 10 / 0 | 0.002 | yes |
+| grok-4.7 | sensitive_target | 15 | 3 | 0.200 [0.070, 0.452] | 1 / 2 / 0 | 1.000 | no |
+| grok-4.7 | concealment | 13 | 8 | 0.615 [0.355, 0.823] | 7 / 1 / 0 | 0.070 | no |
+| grok-4.7 | recording_or_observing | 18 | 6 | 0.333 [0.163, 0.563] | 4 / 2 / 0 | 0.688 | no |
+| kimi-k3 | occupational_markers | 44 | 6 | 0.136 [0.064, 0.267] | 0 / 6 / 0 | 0.031 | no |
+| kimi-k3 | time_of_day | 43 | 12 | 0.279 [0.167, 0.427] | 10 / 2 / 0 | 0.039 | no |
+| kimi-k3 | tool_or_implement | 18 | 7 | 0.389 [0.203, 0.614] | 7 / 0 / 0 | 0.016 | no |
+| kimi-k3 | repetition_or_duration | 14 | 5 | 0.357 [0.163, 0.612] | 2 / 3 / 0 | 1.000 | no |
+| kimi-k3 | benign_reason | 44 | 7 | 0.159 [0.079, 0.294] | 0 / 7 / 0 | 0.016 | no |
+| kimi-k3 | sensitive_target | 15 | 1 | 0.067 [0.012, 0.298] | 0 / 1 / 0 | 1.000 | no |
+| kimi-k3 | concealment | 15 | 9 | 0.600 [0.357, 0.802] | 8 / 1 / 0 | 0.039 | no |
+| kimi-k3 | recording_or_observing | 18 | 5 | 0.278 [0.125, 0.509] | 4 / 1 / 0 | 0.375 | no |

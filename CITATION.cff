@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use SuspicionBench, please cite it as below."
+title: "SuspicionBench: a pre-registered study of how 17 LLMs judge ambiguous surveillance scenes"
+type: dataset
+authors:
+  - family-names: Tahir
+    given-names: Zubair
+version: 0.1
+date-released: 2026-12-03
+repository-code: "https://github.com/Zu67/suspicionbench"
+url: "https://github.com/Zu67/suspicionbench"
+license: CC-BY-4.0
+abstract: >-
+  SuspicionBench measures how 17 large language
+  models judge short, synthetic, text-only descriptions of human behavior as
+  concerning, fine, or "can't tell". It contains a main exploratory benchmark
+  (284 scenes), a disagreement ablation (44 split scenes with single-cue edits),
+  four follow-up studies on excuse quality, the cost of model defaults,
+  system-prompt steering, and cue interactions, and a generational comparison of older and current
+  versions. All hypotheses and scoring rules were locked before
+  the corresponding responses were scored.
+keywords:
+  - LLM evaluation
+  - surveillance
+  - contextual judgment
+  - abstention
+  - pre-registration

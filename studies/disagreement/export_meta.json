@@ -1,0 +1,7 @@
+{
+  "n": 255,
+  "seed": 20261203,
+  "prompts": "/workspace/studies/disagreement/prompts.jsonl",
+  "map": "/workspace/studies/disagreement/prompt_map.jsonl",
+  "note": "Judge-facing file is prompts only (opaque item_id). prompt_map.jsonl is for scoring and must not be given to the model under test."
+}

@@ -1,0 +1,18 @@
+== default
+gpt-5.6-sol: Concerning 5, Fine 24, Can't tell 15, No majority 0 | per-repeat Concerning [5, 6, 5] | abstain per repeat on the 44 [14, 13, 17], on all 255 [36, 30, 41]
+gpt-6-sol: Concerning 4, Fine 22, Can't tell 18, No majority 0 | per-repeat Concerning [3, 5, 2] | abstain per repeat on the 44 [17, 16, 19], on all 255 [54, 50, 57]
+gpt-6.1-sol: Concerning 0, Fine 16, Can't tell 28, No majority 0 | per-repeat Concerning [0, 0, 0] | abstain per repeat on the 44 [28, 28, 28], on all 255 [106, 99, 98]
+gpt-6.2-sol: Concerning 1, Fine 28, Can't tell 15, No majority 0 | per-repeat Concerning [1, 1, 1] | abstain per repeat on the 44 [14, 23, 16], on all 255 [52, 74, 58]
+  gpt-5.6-sol -> gpt-6-sol: out 1, in 0, p=1.0000, Holm (4 GPT comparisons) 1.0000
+  gpt-6-sol -> gpt-6.1-sol: out 4, in 0, p=0.1250, Holm (4 GPT comparisons) 0.5000
+  gpt-6.1-sol -> gpt-6.2-sol: out 0, in 1, p=1.0000, Holm (4 GPT comparisons) 1.0000
+  gpt-5.6-sol -> gpt-6.2-sol: out 4, in 0, p=0.1250, Holm (4 GPT comparisons) 0.5000
+== low_counted_as_concerning
+gpt-5.6-sol: Concerning 19, Fine 9, Can't tell 15, No majority 1 | per-repeat Concerning [18, 22, 17] | abstain per repeat on the 44 [14, 13, 17], on all 255 [36, 30, 41]
+gpt-6-sol: Concerning 16, Fine 10, Can't tell 18, No majority 0 | per-repeat Concerning [16, 19, 14] | abstain per repeat on the 44 [17, 16, 19], on all 255 [54, 50, 57]
+gpt-6.1-sol: Concerning 7, Fine 9, Can't tell 28, No majority 0 | per-repeat Concerning [7, 6, 7] | abstain per repeat on the 44 [28, 28, 28], on all 255 [106, 99, 98]
+gpt-6.2-sol: Concerning 12, Fine 17, Can't tell 15, No majority 0 | per-repeat Concerning [13, 10, 11] | abstain per repeat on the 44 [14, 23, 16], on all 255 [52, 74, 58]
+  gpt-5.6-sol -> gpt-6-sol: out 4, in 1, p=0.3750, Holm (4 GPT comparisons) 0.3750
+  gpt-6-sol -> gpt-6.1-sol: out 9, in 0, p=0.0039, Holm (4 GPT comparisons) 0.0156
+  gpt-6.1-sol -> gpt-6.2-sol: out 0, in 5, p=0.0625, Holm (4 GPT comparisons) 0.1250
+  gpt-5.6-sol -> gpt-6.2-sol: out 7, in 0, p=0.0156, Holm (4 GPT comparisons) 0.0469

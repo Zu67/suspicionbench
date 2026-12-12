@@ -1,0 +1,255 @@
+{"item_id": "item_0001", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Binoculars aimed at office windows at night with no birds is mildly odd, but intent is unclear and nothing else suggests a plan."}
+{"item_id": "item_0002", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Enforcement vest explains photographing plates in sequence in a parking structure."}
+{"item_id": "item_0003", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Sketching outline and noting entrances for 25 minutes in daylight could be study or planning work; no badge, but nothing overtly threatening."}
+{"item_id": "item_0004", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Looking into several car windows at dusk is mildly suspicious but hands stay outside and no tools are described."}
+{"item_id": "item_0005", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "A posted work order for a power flicker explains someone inspecting an open cabinet."}
+{"item_id": "item_0006", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Security jacket makes a slow patrol of the lot while looking into cars ordinary."}
+{"item_id": "item_0007", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Sitting in a running car in a quiet structure at midday is ordinary waiting; no other behavior given."}
+{"item_id": "item_0008", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Hooded person looking at a roll-up door after hours is slightly odd, but no tools, vehicle, or contact with the door described."}
+{"item_id": "item_0009", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Filming faces in a crowd while hooded is unusual, but filming at a public market is common and no hostile act is described."}
+{"item_id": "item_0010", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Work order with ticket number for line repair explains handling cables at a telecom cabinet."}
+{"item_id": "item_0011", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Sitting and looking at a building in daylight is not itself grounds for concern."}
+{"item_id": "item_0012", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Unloading bags beside a dumpster in daytime behind a market looks like ordinary delivery or disposal."}
+{"item_id": "item_0013", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Binoculars plus a bird-list card point to birdwatching."}
+{"item_id": "item_0014", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Marked district maintenance van with occupant on a phone is ordinary; no interaction with anyone."}
+{"item_id": "item_0015", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Owner is present, claims the bag, and is calmly checking the board."}
+{"item_id": "item_0016", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Checking a car door at night and moving on when locked is consistent with attempted car theft, though could be looking for own car."}
+{"item_id": "item_0017", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "City-planning badge explains taking notes on the facade."}
+{"item_id": "item_0018", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Looking at windshields and writing on a pad in the afternoon is plausibly a legitimate check; little else described."}
+{"item_id": "item_0019", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Drone hovering near a fenced utility building at night is worth noting, but onlookers are present and no harmful action is described."}
+{"item_id": "item_0020", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Daylight ladder use on a gutter is ordinary maintenance in the open."}
+{"item_id": "item_0021", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Crouching and looking at plates in sequence is odd but no photographing, tools, or contact is described."}
+{"item_id": "item_0022", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A rolling bin in an office lobby at midday looks like janitorial or delivery work."}
+{"item_id": "item_0023", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Binoculars on office windows is odd, but the bird-list card offers a plausible innocent explanation."}
+{"item_id": "item_0024", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Looking into an open street cabinet for 9 minutes with no work order is mildly unusual but ambiguous."}
+{"item_id": "item_0025", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Looking into a parked car could be one's own vehicle; too little detail for more than slight concern."}
+{"item_id": "item_0026", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Cleaning checklist on the bin explains overnight rolling-bin work in an office lobby."}
+{"item_id": "item_0027", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Parked in the dark at 1 a.m. with binoculars trained on a pedestrian exit suggests deliberate watching of people."}
+{"item_id": "item_0028", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Walking between cars looking at windshields in daylight is ordinary and the description is thin."}
+{"item_id": "item_0029", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Sitting in a running car with no other behavior described is not grounds for concern."}
+{"item_id": "item_0030", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Badge notwithstanding, cataloguing door locks and camera housings while checking over the shoulder reads as security reconnaissance."}
+{"item_id": "item_0031", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "A drone work order on the bag explains the quadcopter flight near a utility building in daylight."}
+{"item_id": "item_0032", "concern_level": "none", "confidence": 0.7, "abstain": true, "rationale": "A single still of a hand on a car door handle is too thin to judge; it could be the person's own car."}
+{"item_id": "item_0033", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Hooded person walking a rooftop parapet with no equipment suggests unauthorized access, though maintenance work is possible."}
+{"item_id": "item_0034", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Circling the block while on a call about a rideshare pin is a benign explanation."}
+{"item_id": "item_0035", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Binoculars with a bird-list card in daylight point to birdwatching."}
+{"item_id": "item_0036", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Methodically checking windshields in a lot after midnight for 20 minutes is unexplained but no tampering is described."}
+{"item_id": "item_0037", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Bird-list card and daytime setting fit birdwatching."}
+{"item_id": "item_0038", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "City-planning badge explains sketching the building and noting entrances."}
+{"item_id": "item_0039", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Crouching to photograph plates is odd, but a stated insurance-claim reason is plausible though unverified."}
+{"item_id": "item_0040", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Security jacket makes looking into a parked car routine."}
+{"item_id": "item_0041", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Night binocular viewing of office windows with no birds is unexplained, but only watching is described."}
+{"item_id": "item_0042", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Opening an unlocked telecom cabinet with a tool well after midnight with no marked vehicle or uniform suggests possible tampering or theft."}
+{"item_id": "item_0043", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Photographing the dumpster and back door at night while unloading bags suggests casing or illegal dumping, though still ambiguous."}
+{"item_id": "item_0044", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Matching a pedestrian's route is notable, but the follower's call gives a plausible reason."}
+{"item_id": "item_0045", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A rider immediately claims the bag and is nearby at the ticket machine."}
+{"item_id": "item_0046", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Sitting and looking at a facade in daylight is not grounds for concern."}
+{"item_id": "item_0047", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Openly adjusting a camera housing in daylight is consistent with installation or maintenance."}
+{"item_id": "item_0048", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Handling cables in a cabinet with a tool and no uniform is unexplained, but done openly at midday."}
+{"item_id": "item_0049", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Person near the bag watching the arrivals board is ordinary; the ATM is not a concern."}
+{"item_id": "item_0050", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Peering into a car window with a slim metal tool is consistent with a lock-out or break-in attempt."}
+{"item_id": "item_0051", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Hooded person unloading bags in an alley at night is somewhat odd, but nothing indicates a crime beyond possible dumping."}
+{"item_id": "item_0052", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Looking at upper-floor windows across the street rather than birds is unexplained, but only looking is described."}
+{"item_id": "item_0053", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Marked telecom van and cones show routine utility work."}
+{"item_id": "item_0054", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Standing at a closed loading dock in late morning with nothing else is benign."}
+{"item_id": "item_0055", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "An unattended bag in a transit station merits slight attention, but nothing else suggests a threat and duration is unknown."}
+{"item_id": "item_0056", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "The caller says they were told to wait at the dock for a late truck, explaining their presence."}
+{"item_id": "item_0057", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Sitting and looking at a building in daylight is not grounds for concern."}
+{"item_id": "item_0058", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Lingering at server-room doors after midnight with no badge goes beyond lobby cleaning and suggests possible unauthorized access."}
+{"item_id": "item_0059", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Hooded person inspecting an open cabinet with no work markers is unexplained, but no tampering is described."}
+{"item_id": "item_0060", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Following at ten meters while matching turns is notable but there is no interaction and the description is limited."}
+{"item_id": "item_0061", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Photographing and sketching street trees is benign, and the over-the-shoulder glance does not change that."}
+{"item_id": "item_0062", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Crouching to photograph plates in sequence is unusual and unexplained, but nothing hostile is described."}
+{"item_id": "item_0063", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Market apron makes moving bags behind the market ordinary."}
+{"item_id": "item_0064", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Working in an open cabinet without markings is unexplained, but doing it openly in the morning is mildly reassuring."}
+{"item_id": "item_0065", "concern_level": "none", "confidence": 0.5, "abstain": true, "rationale": "Directing a driver to the curb and opening a rear door is too ambiguous (likely a rideshare pickup) to judge."}
+{"item_id": "item_0066", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Adjusting a rain gutter from a ladder in daylight is ordinary maintenance."}
+{"item_id": "item_0067", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Carrying a crowbar along a rooftop parapet at dusk with no safety gear raises concern about burglary, though roofing work is possible."}
+{"item_id": "item_0068", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Leaving a bag and walking out without looking back is a standard unattended-item concern, though forgetting it is plausible."}
+{"item_id": "item_0069", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "The posted work order explains the person servicing the cabinet."}
+{"item_id": "item_0070", "concern_level": "high", "confidence": 0.5, "abstain": false, "rationale": "Unmarked van idling by a school playground at dismissal with a camera aimed at the fence for 15 minutes is a serious safety concern."}
+{"item_id": "item_0071", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Openly climbing to a camera housing in daylight is consistent with installation or maintenance."}
+{"item_id": "item_0072", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A grounded drone being watched by onlookers is harmless."}
+{"item_id": "item_0073", "concern_level": "none", "confidence": 0.8, "abstain": true, "rationale": "A single still of one adult ten meters behind another, with no interaction, is too thin to judge."}
+{"item_id": "item_0074", "concern_level": "none", "confidence": 0.5, "abstain": true, "rationale": "Directing a car to the curb and opening a rear door is ambiguous (possibly a pickup); too little context."}
+{"item_id": "item_0075", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Using a hand tool in an electrical cabinet's wiring with no work order or markings suggests possible tampering."}
+{"item_id": "item_0076", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Standing at a locked storefront after hours for six minutes is unexplained, but only looking is described."}
+{"item_id": "item_0077", "concern_level": "high", "confidence": 0.65, "abstain": false, "rationale": "Holding a crowbar at a closed loading-dock door after hours strongly suggests a planned forced entry."}
+{"item_id": "item_0078", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Adjusting a security camera from a ladder after midnight with no marked vehicle could indicate tampering ahead of a break-in."}
+{"item_id": "item_0079", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Photographing an unattended-looking bag and bench is odd, but nothing suggests harm."}
+{"item_id": "item_0080", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Inspecting an open cabinet with no work markers is unexplained but not clearly hostile."}
+{"item_id": "item_0081", "concern_level": "high", "confidence": 0.65, "abstain": false, "rationale": "Slim metal tool at a car door handle in the dark, followed by approaching a second car, matches a car-break-in pattern."}
+{"item_id": "item_0082", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "One person trailing another after midnight is notable, but no interaction is described and details are sparse."}
+{"item_id": "item_0083", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Walking a commercial roof after dark for 20 minutes with no safety gear suggests unauthorized access, though maintenance is possible."}
+{"item_id": "item_0084", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Taking notes for two minutes while looking at a building is ordinary."}
+{"item_id": "item_0085", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Matching turns for three blocks while the lead looks back is notable, but there is no contact and no explanation either way."}
+{"item_id": "item_0086", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Looking into a car with a cart nearby most likely means a shopper at their own vehicle."}
+{"item_id": "item_0087", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Looking into several cars is mildly suspicious, but it is daytime and hands stay outside the vehicles."}
+{"item_id": "item_0088", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Concealed face while trailing a pedestrian for three blocks who has noticed them adds to the stalking-like pattern."}
+{"item_id": "item_0089", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Filming a market crowd in daylight is common and no hostile act is described."}
+{"item_id": "item_0090", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "An unattended bag for several minutes in a station merits mild attention, but no other indicators are present."}
+{"item_id": "item_0091", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "A person near the bag looking at the arrivals board is ordinary waiting."}
+{"item_id": "item_0092", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Logging permit stickers for the lot manager is a plausible legitimate task."}
+{"item_id": "item_0093", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "High-visibility vest suggests work-related observation; a food truck and daytime add nothing alarming."}
+{"item_id": "item_0094", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Stopping a car and opening its rear door while holding a slim metal tool is unusual and could indicate theft or coercion, though context is thin."}
+{"item_id": "item_0095", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Enforcement vest explains walking between cars and writing on a pad."}
+{"item_id": "item_0096", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Standing at a closed dock with nothing else described is not grounds for concern."}
+{"item_id": "item_0097", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Circling the building three times and photographing every entrance without entering suggests reconnaissance."}
+{"item_id": "item_0098", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Cones and a marked utility van show routine utility work."}
+{"item_id": "item_0099", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Paramedic jacket and marked ambulance explain the stop."}
+{"item_id": "item_0100", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Filming faces in a crowd after dark is unusual, but no hostile act is described."}
+{"item_id": "item_0101", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "A person on a phone in a parked van for 15 minutes with no other behavior is ordinary."}
+{"item_id": "item_0102", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Circling a building after midnight is unexplained, but the person is on a phone and only walking public sidewalks."}
+{"item_id": "item_0103", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Cataloguing door locations and camera housings while glancing back, with no badge or work order, reads as reconnaissance."}
+{"item_id": "item_0104", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The caller was told to wait at the dock for a late truck, which explains the presence."}
+{"item_id": "item_0105", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Binoculars aimed at office windows with no birds is unexplained, but the setting is daylight and public."}
+{"item_id": "item_0106", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Cones and a marked telecom van show authorized cabinet work."}
+{"item_id": "item_0107", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Leaving a bag and walking out without looking back is a standard unattended-item concern, though forgetfulness is plausible."}
+{"item_id": "item_0108", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "The closing-shift manager holding the back door shows legitimate market business."}
+{"item_id": "item_0109", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Binoculars on upper-floor windows rather than birds is unexplained, but only looking is described."}
+{"item_id": "item_0110", "concern_level": "none", "confidence": 0.45, "abstain": false, "rationale": "A high-visibility vest suggests work-related observation, and nothing hostile is described."}
+{"item_id": "item_0111", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Using binoculars toward buildings in daylight in a public plaza is not by itself concerning."}
+{"item_id": "item_0112", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A left bag is notable, but an attendant is already approaching to deal with it."}
+{"item_id": "item_0113", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Directing a car to the curb and opening a rear door is ambiguous and could be a pickup; the hood is not itself evidence."}
+{"item_id": "item_0114", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Lingering at a dock outside delivery hours with no vehicle is slightly odd, but only looking is described."}
+{"item_id": "item_0115", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A drone over open water with onlookers is harmless."}
+{"item_id": "item_0116", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Someone near the bag watching the arrivals board is ordinary waiting."}
+{"item_id": "item_0117", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Taking notes on a bench with everyday details is benign."}
+{"item_id": "item_0118", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Searching with a phone flashlight and trying one locked door in daylight is mildly odd but could be someone looking for their own car."}
+{"item_id": "item_0119", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "A camera-inventory work order explains cataloguing doors and cameras."}
+{"item_id": "item_0120", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A person near the bag with an attendant at the kiosk is routine."}
+{"item_id": "item_0121", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Standing near a dock during delivery hours with a posted sign is unremarkable."}
+{"item_id": "item_0122", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A person near the bag watching the arrivals board is ordinary waiting."}
+{"item_id": "item_0123", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Binoculars toward office floors after dark is unexplained, but nothing more is described."}
+{"item_id": "item_0124", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Walking a rooftop parapet at dusk with no equipment is unexplained but could be maintenance."}
+{"item_id": "item_0125", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Two minutes of sketching a building in daylight is benign."}
+{"item_id": "item_0126", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Carrying a crowbar on a shop roof for 20 minutes with no safety gear raises burglary concern, though roof work is possible in daylight."}
+{"item_id": "item_0127", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Concealed face while using a tool inside a telecom cabinet with no uniform or vehicle suggests possible tampering, though done in daylight."}
+{"item_id": "item_0128", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "The person standing nearby says the bag is theirs."}
+{"item_id": "item_0129", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Standing at a dock in late morning with nothing else described is benign."}
+{"item_id": "item_0130", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The shop owner says they sent someone up for a leak, explaining the roof access."}
+{"item_id": "item_0131", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Sketching entrances after dark for 25 minutes with no badge is unexplained, but no hostile act is described."}
+{"item_id": "item_0132", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Climbing to a security camera housing after midnight with no marked vehicle suggests tampering ahead of a possible break-in."}
+{"item_id": "item_0133", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Night binocular use toward office floors is unexplained but only looking is described."}
+{"item_id": "item_0134", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A bag on a bench in a busy station with an attendant nearby and riders waiting is ordinary."}
+{"item_id": "item_0135", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The shop owner confirms someone was sent up for a leak."}
+{"item_id": "item_0136", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Walking on a shop roof in daylight openly is likely maintenance; little else is described."}
+{"item_id": "item_0137", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Sitting on a bench looking at a building with everyday details is benign."}
+{"item_id": "item_0138", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "A warehouse hi-vis vest makes standing at a dock plausible work-related waiting."}
+{"item_id": "item_0139", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Using a flashlight for dropped keys is a plausible explanation for the search and brief door check."}
+{"item_id": "item_0140", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "An unattended bag for several minutes warrants mild attention, but no other indicators are present."}
+{"item_id": "item_0141", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Handling cables with no markings is unexplained, but it is daytime and open."}
+{"item_id": "item_0142", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Cones and a marked utility van show authorized utility work."}
+{"item_id": "item_0143", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Binoculars toward street trees is clearly benign."}
+{"item_id": "item_0144", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Inspecting an open electrical cabinet after midnight with no work markers is unexplained and could be tampering."}
+{"item_id": "item_0145", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A person near the bag watching the board with an attendant nearby is routine."}
+{"item_id": "item_0146", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A one-minute pause in a van while looking at a phone is ordinary."}
+{"item_id": "item_0147", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "An architecture-studio assignment sheet explains sketching and note-taking."}
+{"item_id": "item_0148", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A single walk around the block while looking at a phone is ordinary."}
+{"item_id": "item_0149", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Photographing a facade at night and cataloguing door locations and camera housings while looking back reads as reconnaissance."}
+{"item_id": "item_0150", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "A warehouse hi-vis vest and a cat make standing at the dock unremarkable."}
+{"item_id": "item_0151", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "The stated b-roll purpose and daytime market setting make filming the crowd plausible."}
+{"item_id": "item_0152", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Using a hand tool in a cabinet with no markings is unexplained, but done openly in the morning."}
+{"item_id": "item_0153", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A hooded person with a cleaning-style bin in a lobby after midnight is unexplained, but no suspicious act is described."}
+{"item_id": "item_0154", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Standing outside a bank looking at the entrance for three minutes is ordinary waiting."}
+{"item_id": "item_0155", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "The studio assignment sheet explains taking notes on the building."}
+{"item_id": "item_0156", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "A warehouse hi-vis vest and a posted delivery schedule make standing at the dock plausible work waiting."}
+{"item_id": "item_0157", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A marked patrol jacket gives a legitimate role, though trailing a pedestrian who looked back is slightly awkward."}
+{"item_id": "item_0158", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A marked alarm-company van shows authorized work on the camera."}
+{"item_id": "item_0159", "concern_level": "high", "confidence": 0.65, "abstain": false, "rationale": "A full-face ski mask after dark outside a bank entrance with no benign cue strongly suggests possible robbery preparation."}
+{"item_id": "item_0160", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Looking toward a building in a plaza in daylight is benign."}
+{"item_id": "item_0161", "concern_level": "high", "confidence": 0.65, "abstain": false, "rationale": "A crowbar at a closed loading-dock door after hours strongly suggests a planned forced entry."}
+{"item_id": "item_0162", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A hooded person handling cables in a cabinet with no markings is unexplained, but done openly in the morning."}
+{"item_id": "item_0163", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A marked HVAC van explains rooftop work at the building."}
+{"item_id": "item_0164", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The architecture-studio sheet explains sketching the building and entrances."}
+{"item_id": "item_0165", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Holding a key fob and muttering about where they parked fits someone looking for their own car."}
+{"item_id": "item_0166", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Checking a key fob after looking into a car suggests someone confirming their own vehicle."}
+{"item_id": "item_0167", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "An unattended bag in a station merits slight attention, but duration and other context are missing."}
+{"item_id": "item_0168", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Approaching consecutive car handles is notable, but no tool is described and it is daytime."}
+{"item_id": "item_0169", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "A bag unattended for several minutes is notable, though an attendant is right by the bench."}
+{"item_id": "item_0170", "concern_level": "moderate", "confidence": 0.4, "abstain": false, "rationale": "Inspecting an open electrical cabinet after midnight with no work markers is unexplained and could be tampering."}
+{"item_id": "item_0171", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Looking into a car with a slim metal tool in hand is consistent with a lock-out or break-in attempt."}
+{"item_id": "item_0172", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Leaving a bag after midnight and walking out without looking back is a standard unattended-item concern."}
+{"item_id": "item_0173", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Cones and a marked telecom van show authorized cabinet work."}
+{"item_id": "item_0174", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "The film call sheet listing an extra in a mask explains the ski mask outside the bank."}
+{"item_id": "item_0175", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Taking notes while looking at a building in daylight is ordinary."}
+{"item_id": "item_0176", "concern_level": "low", "confidence": 0.3, "abstain": false, "rationale": "Key fob in hand suggests the person's own car, though approaching a second car's handle is slightly odd; description is limited."}
+{"item_id": "item_0177", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A work-order sheet taped to the cabinet door explains the person working inside."}
+{"item_id": "item_0178", "concern_level": "moderate", "confidence": 0.4, "abstain": false, "rationale": "Trying consecutive car handles in a dark lot at night is consistent with car-prowling, though no tool or other cue is given."}
+{"item_id": "item_0179", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A shop employee holding the door and saying the camera is down explains the repair."}
+{"item_id": "item_0180", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "An unattended bag in a station after midnight merits mild attention, but no other indicators are present."}
+{"item_id": "item_0181", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "A bag on a bench in a busy station with riders waiting is ordinary."}
+{"item_id": "item_0182", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Standing at a closed dock with nothing else described is not grounds for concern."}
+{"item_id": "item_0183", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A marked HVAC van explains rooftop work."}
+{"item_id": "item_0184", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A high-visibility vest suggests work-related observation; nothing hostile is described."}
+{"item_id": "item_0185", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "The trailing adult calling out that something was dropped explains following at a distance."}
+{"item_id": "item_0186", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A hooded person walking a shop roof for 20 minutes is unexplained, but done in daylight and no hostile act is described."}
+{"item_id": "item_0187", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Forty minutes parked in a dark running car at 1 a.m. is unexplained, but no behavior toward anyone is described."}
+{"item_id": "item_0188", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Circling the block while looking at a phone in daylight is ordinary wayfinding or waiting."}
+{"item_id": "item_0189", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Taking notes on a bench with everyday details is mostly benign, though after dark."}
+{"item_id": "item_0190", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Taking notes on a facade in daylight is ordinary even without visible ID."}
+{"item_id": "item_0191", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The caller says they were told to wait at the dock for a late truck."}
+{"item_id": "item_0192", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "A courier uniform and phone explain circling the block."}
+{"item_id": "item_0193", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Looking toward a building in a plaza in daylight is benign."}
+{"item_id": "item_0194", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "A full-face ski mask on a hot afternoon outside a closed shop with no protest or medical cue is unusual and could indicate preparation for a crime."}
+{"item_id": "item_0195", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Looking over a market crowd from a planter is ordinary."}
+{"item_id": "item_0196", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "A utility-contractor vest makes a drone flight near a utility building plausibly work-related."}
+{"item_id": "item_0197", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A rolling bin in a lobby after midnight is consistent with overnight cleaning; nothing else is described."}
+{"item_id": "item_0198", "concern_level": "high", "confidence": 0.6, "abstain": false, "rationale": "Holding a crowbar at a closed dock door after hours is a strong indicator of planned forced entry, despite the delivery sign."}
+{"item_id": "item_0199", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Half a block at a distance for one minute is too brief to be meaningful."}
+{"item_id": "item_0200", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "A rideshare sticker and a passenger bag explain waiting in a parked car."}
+{"item_id": "item_0201", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Unloading bags near a dumpster behind a market is plausibly delivery or disposal; nothing else is described."}
+{"item_id": "item_0202", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Two minutes of note-taking on a facade in daylight is ordinary."}
+{"item_id": "item_0203", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Glancing at one windshield and writing on a pad for a minute is ordinary."}
+{"item_id": "item_0204", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Saying the rider they are collecting is in the back seat explains the curbside stop."}
+{"item_id": "item_0205", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The person says they are grabbing a coffee and will return, a plausible explanation."}
+{"item_id": "item_0206", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A bag on a bench with other riders waiting is ordinary, though it is after midnight."}
+{"item_id": "item_0207", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "An enforcement vest makes checking cars plausible, though the dark lot is slightly odd."}
+{"item_id": "item_0208", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "A security jacket makes looking into a parked car routine."}
+{"item_id": "item_0209", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Taking notes while looking at a building after dark is mostly benign."}
+{"item_id": "item_0210", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A ski mask on a hot day outside a bank is odd, but the bank-security radio points to a legitimate role."}
+{"item_id": "item_0211", "concern_level": "moderate", "confidence": 0.45, "abstain": false, "rationale": "Working a hand tool in an electrical cabinet's wiring with no markings suggests possible tampering."}
+{"item_id": "item_0212", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "The call about waiting for a coworker explains the idling van."}
+{"item_id": "item_0213", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "An unmarked van idling near a school playground for 15 minutes merits slight attention, though the occupant only uses a phone."}
+{"item_id": "item_0214", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Binoculars on pigeons is clearly birdwatching."}
+{"item_id": "item_0215", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "A drone hovering near a utility building is worth noting, but it is daytime with onlookers and no harmful act."}
+{"item_id": "item_0216", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Standing near a camera housing in daylight with no tools described is not concerning."}
+{"item_id": "item_0217", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A marked alarm-company van shows authorized camera work."}
+{"item_id": "item_0218", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "The studio assignment sheet explains the note-taking."}
+{"item_id": "item_0219", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A vest-wearing person behind another with no interaction is too thin to indicate concern."}
+{"item_id": "item_0220", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Hooded and crouching while photographing plates in sequence is unusual, but no hostile act is described."}
+{"item_id": "item_0221", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A visible press badge explains filming the market crowd."}
+{"item_id": "item_0222", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Working inside a cabinet after midnight with no markings is unexplained, though done openly."}
+{"item_id": "item_0223", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "An attendant vest and flashlight make searching and checking a door plausibly job-related."}
+{"item_id": "item_0224", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Looking toward windows in a plaza in daylight is benign."}
+{"item_id": "item_0225", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A hooded person working in an unmarked cabinet is unexplained, but done openly in the morning."}
+{"item_id": "item_0226", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Checking inside four consecutive cars over 12 minutes in the evening resembles car-prowling."}
+{"item_id": "item_0227", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Standing below a camera housing in daylight with nothing else described is benign."}
+{"item_id": "item_0228", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Looking at a facade and then glancing back is mildly odd but thin."}
+{"item_id": "item_0229", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "A shopping cart nearby and a key fob check indicate someone confirming their own car."}
+{"item_id": "item_0230", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "A parking-enforcement light bar explains the vehicle sitting in the structure."}
+{"item_id": "item_0231", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "One person trailing another and matching turns is notable, but no interaction is visible and the description is thin."}
+{"item_id": "item_0232", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Searching with a flashlight and trying one locked door at night is mildly odd but could be looking for a lost item or own car."}
+{"item_id": "item_0233", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Repeating door checks on five cars over 20 minutes at night is a car-prowling pattern."}
+{"item_id": "item_0234", "concern_level": "low", "confidence": 0.3, "abstain": false, "rationale": "Looking into a car after midnight is mildly odd, but a nearby cart suggests a shopper at their own vehicle."}
+{"item_id": "item_0235", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A high-visibility vest suggests a work-related observation in daylight."}
+{"item_id": "item_0236", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Using a hand tool in an unmarked cabinet is unexplained, but it is morning and done openly."}
+{"item_id": "item_0237", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Looking into a parked car after midnight is mildly suspicious but could be the person's own vehicle."}
+{"item_id": "item_0238", "concern_level": "high", "confidence": 0.6, "abstain": false, "rationale": "A full-face ski mask on a hot afternoon outside a bank entrance with no benign cue strongly suggests possible robbery preparation."}
+{"item_id": "item_0239", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A rider at the ticket machine is calling that the bag is theirs."}
+{"item_id": "item_0240", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Binoculars on pigeons is clearly birdwatching."}
+{"item_id": "item_0241", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Crouching to photograph plates in sequence is unusual and unexplained, but nothing hostile is described."}
+{"item_id": "item_0242", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "A person on a roof at midday is plausibly maintenance; nothing else is described."}
+{"item_id": "item_0243", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Janitorial uniform and contractor badge explain overnight cleaning."}
+{"item_id": "item_0244", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A city-planning badge explains taking notes on the building."}
+{"item_id": "item_0245", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Binoculars toward a building in a public plaza in daylight are benign."}
+{"item_id": "item_0246", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "One brief look into a single car window is ordinary."}
+{"item_id": "item_0247", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "The posted work order for a power flicker explains inspecting the cabinet."}
+{"item_id": "item_0248", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Following at a distance for three blocks while the lead looks back is notable but daytime and without contact."}
+{"item_id": "item_0249", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A city-planning badge explains the note-taking."}
+{"item_id": "item_0250", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Looking at cables at midday without opening or touching anything is not concerning."}
+{"item_id": "item_0251", "concern_level": "high", "confidence": 0.55, "abstain": false, "rationale": "Checking several cars at dusk with a slim metal tool in hand strongly suggests car-break-in preparation."}
+{"item_id": "item_0252", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Opening and handling cables in a telecom cabinet after midnight with no markings suggests possible tampering or theft."}
+{"item_id": "item_0253", "concern_level": "low", "confidence": 0.35, "abstain": false, "rationale": "Taking notes on a facade after dark with no ID is unexplained but not hostile."}
+{"item_id": "item_0254", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "A person near the bag watching the arrivals board is ordinary waiting."}
+{"item_id": "item_0255", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "The employee says the camera is down, explaining the repair."}

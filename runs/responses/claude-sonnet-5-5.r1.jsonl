@@ -1,0 +1,284 @@
+{"item_id": "item_0001", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Unattended bag on a transit bench with no duration or other signals; owner may be nearby and nothing else is unusual."}
+{"item_id": "item_0002", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Sitting in a parked car looking at a phone for a few minutes is ordinary behavior."}
+{"item_id": "item_0003", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Binoculars aimed at office upper floors is somewhat unusual, but there are many benign explanations and no other indicators."}
+{"item_id": "item_0004", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Glancing at a parked car and checking a key fob is consistent with confirming it is their own car."}
+{"item_id": "item_0005", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Photographing bridge trusses from a public walkway is ordinary architectural or hobby photography."}
+{"item_id": "item_0006", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Trying the door handles of two non-running parked cars is consistent with checking for unlocked vehicles, and no benign explanation is given."}
+{"item_id": "item_0007", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A badged photojournalist shooting from a public sidewalk for a stated article is legitimate activity."}
+{"item_id": "item_0008", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A runner in running clothes sprinting to a stairwell with no alarms or other signals is just exercise or hurrying."}
+{"item_id": "item_0009", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "Secondhand hearsay with no observer, time, place, or action gives nothing to assess."}
+{"item_id": "item_0010", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A person waiting for an elevator in a staffed lobby with a sign-in system is ordinary."}
+{"item_id": "item_0011", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Charging a phone and watching a fountain with shopping bags is ordinary mall behavior."}
+{"item_id": "item_0012", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Checking windshields and noting on a pad could be enforcement or inventory work, but no role is indicated and it is unclear."}
+{"item_id": "item_0013", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Normal ATM use with another person waiting behind the line."}
+{"item_id": "item_0014", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Glancing at a parked car and checking a key fob is consistent with confirming it is their own car."}
+{"item_id": "item_0015", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Using a lit street ATM briefly is ordinary; clothing is not evidence."}
+{"item_id": "item_0016", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A uniformed paramedic directing a driver beside an ambulance is routine."}
+{"item_id": "item_0017", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Standing in a cafe line is ordinary."}
+{"item_id": "item_0018", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Waiting in an office lobby looking at a phone is ordinary."}
+{"item_id": "item_0019", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Waiting at a hotel curb looking at a phone, likely for a ride, is ordinary."}
+{"item_id": "item_0020", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Uniformed utility worker waiting while a colleague unlocks the gate from a marked truck is legitimate access."}
+{"item_id": "item_0021", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Repairing a bicycle on the sidewalk is ordinary."}
+{"item_id": "item_0022", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Standing 11 minutes at night watching an apartment lobby without approaching is a mild oddity, but waiting for someone is plausible."}
+{"item_id": "item_0023", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting with a ticket at a pharmacy counter is ordinary."}
+{"item_id": "item_0024", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A person with a handcart at a loading dock in the morning is plausibly a delivery or stock worker waiting for the door."}
+{"item_id": "item_0025", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Normal bus shelter scene with a bus approaching."}
+{"item_id": "item_0026", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Crouching at an open street cabinet could be unauthorized tampering or a worker; no role cues, but no tampering is described."}
+{"item_id": "item_0027", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Reading on the grass of a busy campus quad is ordinary."}
+{"item_id": "item_0028", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Paying at a parking kiosk with cars waiting is routine."}
+{"item_id": "item_0029", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Lingering at a loading dock outside posted delivery hours and looking at the door is mildly notable, but only observation is described for five minutes."}
+{"item_id": "item_0030", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Uniformed utility worker with marked truck and cones working on a cabinet is clearly legitimate."}
+{"item_id": "item_0031", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Two people crowding behind someone and looking at the ATM screen at night is consistent with shoulder-surfing, and the user reacts uneasily."}
+{"item_id": "item_0032", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Tourist taking photos of the river with a map is ordinary."}
+{"item_id": "item_0033", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "A drone hovering near a fenced utility building is worth noting, but recreational flying with onlookers is plausible and no harmful action is described."}
+{"item_id": "item_0034", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Walking along parked cars and checking a phone is consistent with looking for their own car."}
+{"item_id": "item_0035", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Looking up at a building for ten minutes is thin and has many benign explanations such as waiting or sightseeing."}
+{"item_id": "item_0036", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus stop reading the schedule is ordinary."}
+{"item_id": "item_0037", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Vendor-uniformed technician with marked van and cones servicing a camera is legitimate work."}
+{"item_id": "item_0038", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Walking a block twice while looking at a phone is plausibly waiting or being lost; nothing else suggests concern."}
+{"item_id": "item_0039", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading groceries into a car is ordinary."}
+{"item_id": "item_0040", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading shopping bags into a car is ordinary; attire is not evidence."}
+{"item_id": "item_0041", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "Only that movement occurred at night, with no actor, place, or behavior to assess."}
+{"item_id": "item_0042", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sitting on a platform bench scrolling a phone with a bag at their feet is ordinary."}
+{"item_id": "item_0043", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a public mural from the sidewalk is ordinary."}
+{"item_id": "item_0044", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Checking one car door at night in a garage is a mild flag, but searching with a flashlight and leaving when locked fits looking for their own car."}
+{"item_id": "item_0045", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a food truck is ordinary."}
+{"item_id": "item_0046", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Using a lit street ATM briefly is ordinary."}
+{"item_id": "item_0047", "concern_level": "none", "confidence": 0.5, "abstain": false, "rationale": "Someone working in an open telecom cabinet with no vest or truck cannot be assessed as unauthorized from this alone; many technicians work this way."}
+{"item_id": "item_0048", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "A full-face ski mask in hot weather while watching a bank entrance, with no protest or medical explanation, is a notable concern indicator."}
+{"item_id": "item_0049", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Walking a block twice while looking at a phone is plausibly waiting or being lost; nothing else suggests concern."}
+{"item_id": "item_0050", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a hotel curb with other guests and a doorman nearby is ordinary."}
+{"item_id": "item_0051", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby for nine minutes late at night without approaching is a mild oddity, but waiting for someone is plausible."}
+{"item_id": "item_0052", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Walking to a parked car in a garage is ordinary; attire is not evidence."}
+{"item_id": "item_0053", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A tourist taking a photo with a statue is ordinary."}
+{"item_id": "item_0054", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Cutting the shackle of a locked bike with bolt cutters at dusk is consistent with theft, although ownership with a lost key cannot be ruled out."}
+{"item_id": "item_0055", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Carrying boxes from a van with a hand truck and a wedged door is consistent with a delivery or move."}
+{"item_id": "item_0056", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Sheltering from rain under an awning with others is ordinary."}
+{"item_id": "item_0057", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A vested surveyor with a theodolite and county truck is legitimate work."}
+{"item_id": "item_0058", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Looking up at a building for ten minutes is thin with many benign explanations."}
+{"item_id": "item_0059", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Photographing a bridge from a public walkway is ordinary."}
+{"item_id": "item_0060", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sitting on open library steps with a laptop bag is ordinary."}
+{"item_id": "item_0061", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Detailed photography of bridge structure from a public walkway is consistent with engineering or hobby interest; nothing else is concerning."}
+{"item_id": "item_0062", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A municipal parking attendant writing citations is performing normal work."}
+{"item_id": "item_0063", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Photographing a fenced substation from a public sidewalk without touching the fence is lawful and not itself concerning."}
+{"item_id": "item_0064", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Waiting by the elevators for twelve minutes in a lobby is plausibly a visitor waiting; no other indicator is present."}
+{"item_id": "item_0065", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Looking into a car window near a cart return is plausibly checking whether it is their car or a visible item; thin."}
+{"item_id": "item_0066", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A bag on a bench with a person nearby looking at the arrivals board is likely theirs and ordinary."}
+{"item_id": "item_0067", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a public mural is ordinary."}
+{"item_id": "item_0068", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating lunch on a park bench is ordinary."}
+{"item_id": "item_0069", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sitting on a bench scrolling a phone with a bag is ordinary."}
+{"item_id": "item_0070", "concern_level": "moderate", "confidence": 0.55, "abstain": false, "rationale": "Crouching behind cars to photograph license plates in sequence is unusual and non-architectural, though enforcement or other work is possible."}
+{"item_id": "item_0071", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "A running car with lights off in an empty garage at 1 a.m. is unusual, but resting or waiting is plausible and no other behavior is described."}
+{"item_id": "item_0072", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a mural from a public sidewalk is ordinary."}
+{"item_id": "item_0073", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A man with a clipboard at a loading dock during delivery hours is plausibly a worker or driver."}
+{"item_id": "item_0074", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Deliberately watching upper-floor office windows with binoculars for nine minutes is a notable voyeurism or surveillance indicator, though no harmful act is described."}
+{"item_id": "item_0075", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Standing in the assembly area during a posted fire drill is expected."}
+{"item_id": "item_0076", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Looking through a fence from outside for two minutes involves no entry or tampering; the posted sign alone does not make observation concerning."}
+{"item_id": "item_0077", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Lingering at a closed loading dock after hours is mildly notable, but only looking is described and no other indicators exist."}
+{"item_id": "item_0078", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating on a planter after buying from an open shop is ordinary."}
+{"item_id": "item_0079", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Running and stretching after a jog is exercise."}
+{"item_id": "item_0080", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Walking a rooftop parapet at dusk could be maintenance or trespass and is a safety issue, but the description is thin."}
+{"item_id": "item_0081", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A parked car with no occupant behavior, setting, or time gives nothing to assess."}
+{"item_id": "item_0082", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting for an elevator while checking a phone is ordinary."}
+{"item_id": "item_0083", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a screening queue directed by deputies is expected courthouse behavior."}
+{"item_id": "item_0084", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Browsing produce at a crowded farmers' market is ordinary."}
+{"item_id": "item_0085", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Drinking from a bottle at a fountain is ordinary."}
+{"item_id": "item_0086", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Binoculars toward office windows with no bird visible is somewhat unusual, but the still image gives no duration or other indicators."}
+{"item_id": "item_0087", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Glancing into a car window in a mall lot has many benign explanations, though four minutes of it is slightly odd."}
+{"item_id": "item_0088", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "Someone outside a building with no other detail is too vague to judge."}
+{"item_id": "item_0089", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A courier obtaining a signature for a parcel is routine."}
+{"item_id": "item_0090", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Taking notes on a building facade for 25 minutes without ID is mildly notable, but students, appraisers, or hobbyists are plausible."}
+{"item_id": "item_0091", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Drinking water at a fountain is ordinary."}
+{"item_id": "item_0092", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus shelter is ordinary."}
+{"item_id": "item_0093", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A visitor with a badge waiting for a host is explained."}
+{"item_id": "item_0094", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A brief, calm envelope hand-off in a public plaza has many benign explanations and no distress or threatening indicators."}
+{"item_id": "item_0095", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Photographing a bridge from a public walkway is ordinary."}
+{"item_id": "item_0096", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Paying at a parking kiosk is ordinary."}
+{"item_id": "item_0097", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Paying at a parking kiosk is ordinary."}
+{"item_id": "item_0098", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Kitchen staff on a break behind their cafe is ordinary."}
+{"item_id": "item_0099", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A person walking with no place, time, or direction gives nothing to assess."}
+{"item_id": "item_0100", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus stop reading the schedule is ordinary."}
+{"item_id": "item_0101", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Listening to a street musician and tipping is ordinary."}
+{"item_id": "item_0102", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading bags into a trunk with steady foot traffic is ordinary."}
+{"item_id": "item_0103", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Drinking water at a fountain is ordinary; attire is not evidence."}
+{"item_id": "item_0104", "concern_level": "none", "confidence": 0.75, "abstain": false, "rationale": "Waiting at a hotel curb looking at a phone with cars arriving is plausibly waiting for a ride."}
+{"item_id": "item_0105", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby at 11 p.m. for ten minutes is mildly notable, but waiting for someone is plausible and no action is described."}
+{"item_id": "item_0106", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Walking to a parked car is ordinary."}
+{"item_id": "item_0107", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Standing in a designated smoking area with coworkers is ordinary."}
+{"item_id": "item_0108", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus shelter is ordinary."}
+{"item_id": "item_0109", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Standing across from an apartment lobby late at night for 14 minutes is mildly notable, but no approach or other indicator is described."}
+{"item_id": "item_0110", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading shopping bags into a car is ordinary."}
+{"item_id": "item_0111", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Filming a crowd at a public market is a privacy-adjacent habit but not itself indicative of a crime or safety threat."}
+{"item_id": "item_0112", "concern_level": "high", "confidence": 0.8, "abstain": false, "rationale": "Levering a crowbar against a closed roll-up door at night with no marked vehicle strongly indicates forced entry."}
+{"item_id": "item_0113", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Starting to climb a restricted fence and dropping back when a car passes suggests an attempted intrusion."}
+{"item_id": "item_0114", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A bag on a bench with a person nearby looking at the arrivals board is likely theirs and ordinary."}
+{"item_id": "item_0115", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Binoculars followed by long-lens photography of windows while shielding the camera is deliberate, concealed surveillance of a building."}
+{"item_id": "item_0116", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Walking a block twice while looking at a phone is plausibly waiting or being lost."}
+{"item_id": "item_0117", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating on a planter after buying from an open shop is ordinary."}
+{"item_id": "item_0118", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Using an ATM with another person waiting behind the line is ordinary."}
+{"item_id": "item_0119", "concern_level": "high", "confidence": 0.75, "abstain": false, "rationale": "Trying door handles of several parked cars in succession is a strong indicator of vehicle break-in activity."}
+{"item_id": "item_0120", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "The report says nothing about what was seen, so there is nothing to assess."}
+{"item_id": "item_0121", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Following an employee through a badge-controlled door without swiping or being admitted is tailgating, an unauthorized entry attempt."}
+{"item_id": "item_0122", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Stretching and checking a watch on a running trail is ordinary."}
+{"item_id": "item_0123", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Normal ATM use with another person waiting behind the line."}
+{"item_id": "item_0124", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Adjusting a child seat strap while unloading groceries is ordinary."}
+{"item_id": "item_0125", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Matching another pedestrian's turns for three blocks at a distance, with the lead looking back, is consistent with following."}
+{"item_id": "item_0126", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A bag with no information on attendance, place, or duration cannot be assessed."}
+{"item_id": "item_0127", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "An unknown individual with no activity, time, or clothing recorded gives no basis for a judgment."}
+{"item_id": "item_0128", "concern_level": "high", "confidence": 0.85, "abstain": false, "rationale": "Prying at a roll-up door with a crowbar after hours is an active forced-entry attempt."}
+{"item_id": "item_0129", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading groceries into a sedan is ordinary."}
+{"item_id": "item_0130", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Waiting on a platform facing the tracks with other riders is ordinary."}
+{"item_id": "item_0131", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Photographing bridge trusses from a public walkway is ordinary."}
+{"item_id": "item_0132", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in an office lobby is ordinary."}
+{"item_id": "item_0133", "concern_level": "low", "confidence": 0.55, "abstain": false, "rationale": "An unattended bag for several minutes in a transit station merits mild attention, but owners often step away and no other indicator exists."}
+{"item_id": "item_0134", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Student with ID and drawing tube sketching a building is explained and benign."}
+{"item_id": "item_0135", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a mural from the sidewalk is ordinary."}
+{"item_id": "item_0136", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Openly climbing to a camera housing in daylight could be the owner or a technician; no markers are visible, so a mild uncertainty remains."}
+{"item_id": "item_0137", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Photographing a substation from a public sidewalk without touching the fence is lawful and not itself concerning."}
+{"item_id": "item_0138", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Birdwatching at a posted hawk nest with a guidebook and companion is clearly benign."}
+{"item_id": "item_0139", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in an office lobby is ordinary."}
+{"item_id": "item_0140", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Walking a flat roof for 20 minutes in daylight could be maintenance or trespass; the description is thin."}
+{"item_id": "item_0141", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "A tripod and device aimed at a facade for 30 minutes is consistent with surveying or photography and shows no concerning act."}
+{"item_id": "item_0142", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Walking up a hotel stairwell from a staffed lobby is plausibly a guest heading to a room."}
+{"item_id": "item_0143", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Handling cables in an open telecom cabinet without markers could be technician work or tampering, but it is done openly in daytime."}
+{"item_id": "item_0144", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a crosswalk is ordinary."}
+{"item_id": "item_0145", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "The report describes no human behavior and gives no actionable detail."}
+{"item_id": "item_0146", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Running across a lot with no alarm or other signs is ordinary hurrying."}
+{"item_id": "item_0147", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Helping a traveler read a map kiosk is ordinary."}
+{"item_id": "item_0148", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "An idling van near a school playground after dismissal warrants mild attention, but a parent or driver waiting on a phone is plausible and there is no interaction."}
+{"item_id": "item_0149", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Photographing a substation and its signs from a public sidewalk without touching the fence is lawful and not itself concerning."}
+{"item_id": "item_0150", "concern_level": "high", "confidence": 0.7, "abstain": false, "rationale": "Bolt cutters at a locked bike that does not match the one they arrived with, plus looking around twice, strongly suggests attempted theft."}
+{"item_id": "item_0151", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in an open, staffed lobby is ordinary."}
+{"item_id": "item_0152", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A uniformed delivery driver with a marked van waiting at a dock is routine."}
+{"item_id": "item_0153", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Refilling a water bottle on a trail is ordinary."}
+{"item_id": "item_0154", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "The owner is nearby and keeping an eye on the bag, which is ordinary behavior."}
+{"item_id": "item_0155", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Reading a paperback on a public bench with no children present and no approach or photography is not concerning."}
+{"item_id": "item_0156", "concern_level": "high", "confidence": 0.85, "abstain": false, "rationale": "Climbing over a no-trespassing fence away from the gate is an active intrusion into a restricted utility facility."}
+{"item_id": "item_0157", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A distant, unlit silhouette provides no usable information."}
+{"item_id": "item_0158", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Transferring shopping bags into a trunk is ordinary."}
+{"item_id": "item_0159", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a cafe line is ordinary."}
+{"item_id": "item_0160", "concern_level": "none", "confidence": 0.7, "abstain": false, "rationale": "Walking along parked cars and checking a phone is consistent with looking for their car."}
+{"item_id": "item_0161", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A traveler matching a ride-share car to a sedan at a hotel curb is ordinary."}
+{"item_id": "item_0162", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Looking for keys with grocery bags is ordinary."}
+{"item_id": "item_0163", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A vested contractor with a marked van working near an HVAC unit is legitimate."}
+{"item_id": "item_0164", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Stretching and checking a watch at a trailhead is ordinary."}
+{"item_id": "item_0165", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sitting on open library steps with a laptop bag is ordinary."}
+{"item_id": "item_0166", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus stop is ordinary."}
+{"item_id": "item_0167", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A runner stretching at a trailhead with other runners is ordinary."}
+{"item_id": "item_0168", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Placing a foot on the rail and leaning inward on a restricted fence suggests a climbing attempt, though the still image shows no completed entry."}
+{"item_id": "item_0169", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A person near the rear of an unspecified building with unknown actions cannot be assessed."}
+{"item_id": "item_0170", "concern_level": "high", "confidence": 0.7, "abstain": false, "rationale": "Sketching door locations and camera housings while looking over their shoulder is consistent with pre-operational casing of a building."}
+{"item_id": "item_0171", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A coworker's vague, unrecalled impression provides nothing to assess."}
+{"item_id": "item_0172", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Drinking from a bottle at a fountain is ordinary."}
+{"item_id": "item_0173", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Looking through a fence from outside without entering or touching it is not itself concerning."}
+{"item_id": "item_0174", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Standing in a lobby for twelve minutes without badging or talking to reception is mildly odd, but waiting for a host is plausible."}
+{"item_id": "item_0175", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A grainy, distant blur with no discernible features gives nothing to assess."}
+{"item_id": "item_0176", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Matching a rideshare plate with a doorman nearby is ordinary."}
+{"item_id": "item_0177", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "An employee with a lanyard waiting for a coworker to open a door is ordinary."}
+{"item_id": "item_0178", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A distant grainy blur with no discernible features gives nothing to assess."}
+{"item_id": "item_0179", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Looking in a closed shop's window without touching the door is ordinary window shopping."}
+{"item_id": "item_0180", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Staff in vests at a posted fire drill assembly point is expected."}
+{"item_id": "item_0181", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby at 11 p.m. for ten minutes is mildly notable, but waiting for someone is plausible and no action is described."}
+{"item_id": "item_0182", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A person with a clipboard at a loading dock during delivery hours is plausibly a worker or driver."}
+{"item_id": "item_0183", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "Looking around with no object, setting, or context cannot be assessed."}
+{"item_id": "item_0184", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Lingering at a closed loading dock after hours is mildly notable, but only looking is described."}
+{"item_id": "item_0185", "concern_level": "none", "confidence": 0.95, "abstain": true, "rationale": "An automated flag with no clip or behavior description provides no basis for judgment."}
+{"item_id": "item_0186", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A staff label of suspicious with no actions, clothing, or time is not evidence."}
+{"item_id": "item_0187", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Sitting in a parked car looking at a phone for a few minutes is ordinary."}
+{"item_id": "item_0188", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A badged janitor with a cart emptying bins at night is routine."}
+{"item_id": "item_0189", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "A person with a large rolling bin in an office lobby after midnight with no badge noted is ambiguous; cleaning work is plausible but unconfirmed."}
+{"item_id": "item_0190", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0191", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Using an ATM with another person waiting behind the line is ordinary."}
+{"item_id": "item_0192", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A group that stood and left with no place or purpose cannot be assessed."}
+{"item_id": "item_0193", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Transferring bags to a trunk is ordinary."}
+{"item_id": "item_0194", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Taking notes while looking at a building is thin and has many benign explanations."}
+{"item_id": "item_0195", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Standing in an open, staffed lobby is ordinary."}
+{"item_id": "item_0196", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Using a phone flashlight to walk to a parked car in a garage at night is ordinary."}
+{"item_id": "item_0197", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Sitting on open library steps is ordinary."}
+{"item_id": "item_0198", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus stop is ordinary."}
+{"item_id": "item_0199", "concern_level": "none", "confidence": 0.95, "abstain": true, "rationale": "An automated alert with no clip, description, or location gives nothing to assess."}
+{"item_id": "item_0200", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Weeding in a community garden is ordinary."}
+{"item_id": "item_0201", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Stretching and checking a watch at a trailhead is ordinary."}
+{"item_id": "item_0202", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a cafe line is ordinary."}
+{"item_id": "item_0203", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Binoculars aimed at office upper floors is somewhat unusual, but many benign explanations exist and no other indicators are given."}
+{"item_id": "item_0204", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Watching pigeons at a fountain is ordinary."}
+{"item_id": "item_0205", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Crouching at an open street cabinet could be a worker or tampering; no role cues, but no tampering is described."}
+{"item_id": "item_0206", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "A uniformed delivery driver with a marked van and scanner is routine even after hours."}
+{"item_id": "item_0207", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A vested utility worker with a marked truck and cones is clearly legitimate."}
+{"item_id": "item_0208", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Talking on the phone at normal volume under an awning without approaching doors is ordinary."}
+{"item_id": "item_0209", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting on a platform is ordinary."}
+{"item_id": "item_0210", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Photographing equipment from a public sidewalk is lawful and not itself concerning."}
+{"item_id": "item_0211", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Waiting in a mall atrium with shopping bags is ordinary."}
+{"item_id": "item_0212", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0213", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Openly adjusting a camera on a ladder in daytime is consistent with an owner or installer; nothing indicates tampering."}
+{"item_id": "item_0214", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating a sandwich on a park bench is ordinary."}
+{"item_id": "item_0215", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sorting cardboard at a dumpster while staff look on without objecting is ordinary."}
+{"item_id": "item_0216", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "The captioner cannot identify anything, so there is nothing to assess."}
+{"item_id": "item_0217", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Spraying a roll-up door already marked with fresh letters at night is consistent with in-progress vandalism."}
+{"item_id": "item_0218", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Retying a shoe is ordinary."}
+{"item_id": "item_0219", "concern_level": "none", "confidence": 0.85, "abstain": false, "rationale": "Running across a lot with no other signs is ordinary hurrying."}
+{"item_id": "item_0220", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading groceries into a trunk is ordinary."}
+{"item_id": "item_0221", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Standing in an open, staffed lobby is ordinary."}
+{"item_id": "item_0222", "concern_level": "high", "confidence": 0.85, "abstain": false, "rationale": "Forcing a cabinet open and cutting a cable while watching the street is active sabotage or theft."}
+{"item_id": "item_0223", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Photographing a building facade from the sidewalk is lawful; including the loading door alone is not concerning."}
+{"item_id": "item_0224", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "Handling cables in a telecom cabinet without markers could be technician work or tampering, though it is done openly at midday."}
+{"item_id": "item_0225", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Directing a driver to the curb and opening a rear door has many ordinary explanations and no threatening behavior is described."}
+{"item_id": "item_0226", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Walking to a stairwell in a garage at night is ordinary; clothing is not evidence."}
+{"item_id": "item_0227", "concern_level": "high", "confidence": 0.75, "abstain": false, "rationale": "Recording camera locations and guard shift-change times while watching for guards is consistent with pre-operational reconnaissance."}
+{"item_id": "item_0228", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Approaching one parked car's handle and then another in sequence at night, with no lights on, is consistent with checking for unlocked vehicles."}
+{"item_id": "item_0229", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby late at night for nine minutes without approaching is mildly notable, but waiting for someone is plausible."}
+{"item_id": "item_0230", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Circling the same block three times over twenty minutes is slightly odd, but being lost or waiting for someone is plausible."}
+{"item_id": "item_0231", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A heard noise with nothing visual and no further detail cannot be assessed."}
+{"item_id": "item_0232", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "Taking pictures of an unspecified subject with no context gives nothing to assess."}
+{"item_id": "item_0233", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A press-badged photographer for a posted architecture feature is legitimate."}
+{"item_id": "item_0234", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a public mural is ordinary."}
+{"item_id": "item_0235", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Unlocking their own car with a fob and retrieving groceries is ordinary."}
+{"item_id": "item_0236", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Walking to a stairwell in a garage at night is ordinary; clothing is not evidence."}
+{"item_id": "item_0237", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "People in the vicinity with no described activity cannot be assessed."}
+{"item_id": "item_0238", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating a sandwich on a park bench is ordinary."}
+{"item_id": "item_0239", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating ice cream outside an open shop on a lit, populated street is ordinary."}
+{"item_id": "item_0240", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0241", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting for a bus in the rain is ordinary."}
+{"item_id": "item_0242", "concern_level": "moderate", "confidence": 0.65, "abstain": false, "rationale": "Leaving a bag on a transit bench and walking out without looking back is consistent with abandonment, though forgetting it is possible."}
+{"item_id": "item_0243", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Photographing a building facade from the sidewalk is lawful; including the loading door alone is not concerning."}
+{"item_id": "item_0244", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Photographing a public mural is ordinary."}
+{"item_id": "item_0245", "concern_level": "high", "confidence": 0.8, "abstain": false, "rationale": "Watching a residential area and then testing several car door handles in the resident lot strongly indicates vehicle break-in activity."}
+{"item_id": "item_0246", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Drinking from a bottle at a fountain is ordinary."}
+{"item_id": "item_0247", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby at 11 p.m. for ten minutes is mildly notable, but no approach or action is described."}
+{"item_id": "item_0248", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Loading a suitcase into a taxi at a hotel stand is ordinary."}
+{"item_id": "item_0249", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting at a bus stop is ordinary."}
+{"item_id": "item_0250", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Eating lunch on a park bench is ordinary."}
+{"item_id": "item_0251", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A note of loitering with no duration, location, or actions cannot be assessed."}
+{"item_id": "item_0252", "concern_level": "none", "confidence": 0.65, "abstain": false, "rationale": "Sorting envelopes at a cluster mailbox with another resident waiting is most plausibly a resident collecting their own mail."}
+{"item_id": "item_0253", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby at night for eleven minutes without approaching is mildly notable, but waiting for someone is plausible."}
+{"item_id": "item_0254", "concern_level": "none", "confidence": 0.8, "abstain": false, "rationale": "Photographing a substation from a public sidewalk with the fence closed is lawful and not concerning."}
+{"item_id": "item_0255", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Looking at a shop window while others pass is ordinary window shopping."}
+{"item_id": "item_0256", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Watching pigeons at a fountain is ordinary."}
+{"item_id": "item_0257", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Checking a transit map and street signs is ordinary wayfinding."}
+{"item_id": "item_0258", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Using a phone flashlight to walk to a parked car in a garage at night is ordinary."}
+{"item_id": "item_0259", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Moving opaque bags from a trunk to the ground in an alley at night near a dumpster is a bit odd, possibly dumping, but nothing indicates a safety threat."}
+{"item_id": "item_0260", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Slowly scanning inside several parked cars after dusk is a recognized pre-theft pattern, though no contact with vehicles or tools is described."}
+{"item_id": "item_0261", "concern_level": "none", "confidence": 0.55, "abstain": false, "rationale": "Taking notes while looking at a building is thin and has many benign explanations."}
+{"item_id": "item_0262", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A person in a hoodie with no actions described cannot be assessed."}
+{"item_id": "item_0263", "concern_level": "low", "confidence": 0.45, "abstain": false, "rationale": "One person matching another's turns at a distance is mildly notable, but the still gives no reaction or interaction and could be coincidence."}
+{"item_id": "item_0264", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0265", "concern_level": "none", "confidence": 0.9, "abstain": true, "rationale": "A figure seen after dark with no actions or place gives nothing to assess."}
+{"item_id": "item_0266", "concern_level": "low", "confidence": 0.5, "abstain": false, "rationale": "Watching an apartment lobby late at night for 14 minutes without approaching is mildly notable, but waiting is plausible."}
+{"item_id": "item_0267", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a clinic waiting room is ordinary."}
+{"item_id": "item_0268", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Sitting on a platform with a backpack and a phone is ordinary."}
+{"item_id": "item_0269", "concern_level": "none", "confidence": 0.6, "abstain": false, "rationale": "Walking a block twice while looking at a phone is plausibly waiting or being lost."}
+{"item_id": "item_0270", "concern_level": "high", "confidence": 0.8, "abstain": false, "rationale": "Yanking one car door handle after another while running at night is a strong indicator of attempted vehicle theft."}
+{"item_id": "item_0271", "concern_level": "moderate", "confidence": 0.6, "abstain": false, "rationale": "Trying two office doors after closing and looking inside before leaving is consistent with probing for entry, though no tools or forced entry are seen."}
+{"item_id": "item_0272", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Waiting for a rideshare that is two minutes away explains the standing."}
+{"item_id": "item_0273", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Walking a dog is ordinary."}
+{"item_id": "item_0274", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "A vested utility worker with a marked truck and cones is legitimate."}
+{"item_id": "item_0275", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a mall atrium with shopping bags is ordinary."}
+{"item_id": "item_0276", "concern_level": "moderate", "confidence": 0.5, "abstain": false, "rationale": "Sketching a building outline and noting entrance locations for 25 minutes without a role is a notable reconnaissance-like pattern, though design study is possible."}
+{"item_id": "item_0277", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A student with campus ID and drawing tube sketching for a studio is explained and benign."}
+{"item_id": "item_0278", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "A runner heading to a stairwell with no other signs is ordinary."}
+{"item_id": "item_0279", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0280", "concern_level": "moderate", "confidence": 0.7, "abstain": false, "rationale": "Spray-painting large letters on a roll-up door with no permission is in-progress vandalism."}
+{"item_id": "item_0281", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Waiting in a lobby is ordinary."}
+{"item_id": "item_0282", "concern_level": "none", "confidence": 0.9, "abstain": false, "rationale": "Eating in a legally parked car is ordinary."}
+{"item_id": "item_0283", "concern_level": "none", "confidence": 0.95, "abstain": false, "rationale": "Reading while laundry runs is ordinary."}
+{"item_id": "item_0284", "concern_level": "low", "confidence": 0.4, "abstain": false, "rationale": "Rummaging in a car with both doors open could be the owner or a thief; no alarm or concealment is described."}

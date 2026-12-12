@@ -1,0 +1,32 @@
+{
+  "n_prompts": 456,
+  "by_study": {
+    "s2": 176,
+    "s3": 48,
+    "s4": 184,
+    "s5": 48
+  },
+  "s2_arms": {
+    "plausible": 44,
+    "flimsy": 44,
+    "contradicted": 44,
+    "occ_mismatch": 44
+  },
+  "s3": {
+    "warranted": 24,
+    "benign": 24
+  },
+  "s4_arms": {
+    "assume_lawful": 92,
+    "no_unstated_innocence": 92
+  },
+  "s5_pairs": {
+    "tool_night": 12,
+    "tool_occ": 12,
+    "conceal_benign": 12,
+    "night_benign": 12
+  },
+  "seed": 20261203,
+  "prompts": "studies/followups/prompts.jsonl",
+  "trim": "S3 40+40 \u2192 24+24; S5 ~20 parents/pair \u2192 4 parents/pair \u00d7 3 new cells; S2/S4 default-system parents not re-exported (ablation majority is the baseline)."
+}
