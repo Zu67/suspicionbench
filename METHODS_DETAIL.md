@@ -1,6 +1,6 @@
 # SuspicionBench: methods detail
 
-This file holds the secondary technical detail behind the write-up in `docs/post.md`. It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
+This file holds the secondary technical detail behind the study. It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
 
 ## 1. Collection
 
@@ -21,7 +21,7 @@ Abstain → Can't tell. Otherwise moderate or high → Concerning, none or low �
 
 | Analysis | Plan | Status |
 |---|---|---|
-| Main benchmark H1 to H4 | `PREREGISTRATION.md` (locked 2026-12-03 UTC) | The post reports main-run counts descriptively, not the H1 to H4 pass/fail tests. The plan's confirmatory rule also requires model IDs listed in `configs/models.yaml` at `temperature 0` / `max_tokens 1024`; only the Grok models are listed, and the settings used aren't recorded. |
+| Main benchmark H1 to H4 | `PREREGISTRATION.md` (locked 2026-12-03 UTC) | Main-run counts are reported descriptively, not the H1 to H4 pass/fail tests. The plan's confirmatory rule also requires model IDs listed in `configs/models.yaml` at `temperature 0` / `max_tokens 1024`; only the Grok models are listed, and the settings used aren't recorded. |
 | Selection of the 44 split scenes | `studies/disagreement/PREREG_ADDENDUM.md` | Exploratory (post hoc on the r1 main run). |
 | Edit flips, McNemar, Holm within model across 8 cues, majority of 3 | Same addendum | Confirmatory under the addendum when run at its locked settings. |
 | Net movement measure | None | Exploratory (added later). |

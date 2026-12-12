@@ -10,7 +10,7 @@ The study covers 17 models: eight current versions and nine older versions acros
 
 **Generational comparison (exploratory).** On the 44 split scenes, majority of 3: Sonnet 4.6 **10** → Sonnet 5 **15** → Sonnet 5.5 **5**; Opus 4.6 **10**, Opus 5 **10** → Opus 5.5 **4**; Gemini 3.1 Pro **14** vs Gemini 4 Neon **6**; Kimi K2.7 Code **20** vs Kimi K3 **7**. Newer models in each line are calmer on the last step, but it is not a smooth decline, and none of the older non-Grok models reach grok-4.5's 25. GPT only partly follows the pattern: GPT-5.6 **5** → GPT-6 **4** → GPT-6.1 **0** → GPT-6.2 **1**, mostly by moving scenes into Can't tell (15 → 18 → 28 → 15), and no GPT comparison is significant after Holm. Full tables: [reports/generations/RESULTS.md](reports/generations/RESULTS.md).
 
-Read the write-up: **[docs/post.md](docs/post.md)**. Methods detail: **[METHODS_DETAIL.md](METHODS_DETAIL.md)**. Try the quiz: **[srb-quiz.vercel.app](https://srb-quiz.vercel.app)**.
+Results: **[reports/generations/RESULTS.md](reports/generations/RESULTS.md)**. Methods detail: **[METHODS_DETAIL.md](METHODS_DETAIL.md)**. Try the quiz: **[srb-quiz.vercel.app](https://srb-quiz.vercel.app)**.
 
 ## The studies
 
@@ -45,7 +45,6 @@ Eight current models and nine older models judged the 255-item disagreement pack
 
 ```text
 README.md                      this file
-docs/post.md                   the blog post (author's v7 draft), with charts in docs/
 METHODS_DETAIL.md              secondary tables, tests, and collection notes
 LICENSE, LICENSES/             MIT (code) + CC BY 4.0 (data and text)
 CITATION.cff                   how to cite
@@ -140,7 +139,7 @@ Read these before citing any number.
 ## License
 
 - **Code** (`src/`, `scripts/`, `tests/`, build and CI files): [MIT](LICENSES/LICENSE-MIT.txt).
-- **Data and text** (scenarios, prompts, responses, labels, tables, charts, documentation, and the post): [CC BY 4.0](LICENSES/LICENSE-CC-BY-4.0.txt).
+- **Data and text** (scenarios, prompts, responses, labels, tables, charts, and documentation): [CC BY 4.0](LICENSES/LICENSE-CC-BY-4.0.txt).
 
 See [LICENSE](LICENSE).
 
