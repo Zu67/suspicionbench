@@ -2,7 +2,7 @@
 
 **A pre-registered study of how 17 LLMs from six product lines judge ambiguous surveillance scenes: where they agree, where they split, and why.**
 
-**Published article:** [Are AI models getting less suspicious of user behavior?](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious) (Substack, 13 December 2026). Markdown copy in the repo: [docs/post.md](docs/post.md).
+**Published article:** [Are AI models getting less suspicious of user behavior?](https://zubair6262.substack.com/p/are-ai-models-getting-less-suspicious) (Substack, 13 December 2026). Markdown copy in the repo: [docs/post.md](docs/post.md).
 
 SuspicionBench asks a narrow question: when a language model reads a short written description of someone in public and is asked whether a reasonable observer would have grounds for concern, how reliable and consistent is that judgment? Every scene is synthetic text. There is no video, no real person, and nothing here identifies or tracks anyone.
 
@@ -149,7 +149,7 @@ See [LICENSE](LICENSE).
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). The preferred citation is the Substack article, [Are AI models getting less suspicious of user behavior?](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious).
+See [CITATION.cff](CITATION.cff). The preferred citation is the Substack article, [Are AI models getting less suspicious of user behavior?](https://zubair6262.substack.com/p/are-ai-models-getting-less-suspicious).
 
 ## Tests
 

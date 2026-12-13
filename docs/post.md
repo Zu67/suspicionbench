@@ -2,7 +2,7 @@
 
 *I had 17 models judge the same behavior. Newer generations are flagging fewer situations than older generations*
 
-Published 13 December 2026: [https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious)
+Published 13 December 2026: [https://zubair6262.substack.com/p/are-ai-models-getting-less-suspicious](https://zubair6262.substack.com/p/are-ai-models-getting-less-suspicious)
 
 **How much evidence does an AI model need before it flags ambiguous behavior, and what makes it change its mind?**
 

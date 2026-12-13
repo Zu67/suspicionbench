@@ -1,6 +1,6 @@
 # SuspicionBench: methods detail
 
-This file holds the secondary technical detail behind the write-up in [docs/post.md](docs/post.md) ([published article](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious)). It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
+This file holds the secondary technical detail behind the write-up in [docs/post.md](docs/post.md) ([published article](https://zubair6262.substack.com/p/are-ai-models-getting-less-suspicious)). It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
 
 ## 1. Collection
 
