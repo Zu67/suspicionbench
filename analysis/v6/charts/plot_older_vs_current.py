@@ -6,7 +6,7 @@ Left panel: stacked Concerning / Fine / Can't tell / No majority (majority of 3)
 Right panel: Concerning count with Wilson 95% CI.
 
 Usage (from the repo root):
-    python analysis/v6/charts/plot_v5_02.py [output.png]
+    python analysis/v6/charts/plot_older_vs_current.py [output.png]
 """
 
 from __future__ import annotations

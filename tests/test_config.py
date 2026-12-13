@@ -6,8 +6,7 @@ from srb.config import load_matrix
 def test_shipped_matrix_includes_grok_ids() -> None:
     matrix = load_matrix("configs/models.yaml")
     enabled = [m.id for m in matrix.enabled_models()]
-    assert "mock" in enabled
-    assert {"grok-4.7", "grok-4.6", "grok-4.5", "grok-4.3"} <= set(enabled)
+    assert set(enabled) == {"mock", "grok-4.7", "grok-4.6", "grok-4.5"}
     for spec in matrix.enabled_models():
         if spec.provider == "xai":
             assert spec.temperature == 0.0

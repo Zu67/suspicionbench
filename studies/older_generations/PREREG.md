@@ -1,10 +1,12 @@
-# Older-generation judges on the 44 split scenes: pre-registration (draft)
+> **Editor's note (2026-12-13):** This pre-registration is locked and final; it is not a draft. ConcernBench is the former name of SuspicionBench. Where this file refers to `Zu67/concernbench`, the repository is now [Zu67/suspicionbench](https://github.com/Zu67/suspicionbench). Locked body text below is unchanged except for the title and the Status line. Results: `reports/generations/RESULTS.md`.
+
+# Older-generation judges on the 44 split scenes: pre-registration
 
 > **Erratum (2026-12-12):** collection was via direct API calls, not Cursor cloud agents. Results remain exploratory under this plan's decision rule. Models run differ from the examples listed (Opus 4.6 and Kimi K2.7 Code were run).
 
 **Locked:** 2026-12-04 (ET), **before any older-model response exists**.  
 **Harness:** SuspicionBench (formerly ConcernBench) `0.1.0`  
-**Status:** **EXPLORATORY** (judges run through Cursor cloud agents, not direct API calls at locked settings).  
+**Status:** **EXPLORATORY** (collection was via direct API calls, not Cursor cloud agents; see erratum).  
 **Parent plan:** `PREREGISTRATION.md` v1.0; `studies/disagreement/PREREG_ADDENDUM.md`  
 **Source materials:** `Zu67/concernbench` @ `406e140`.
 

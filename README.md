@@ -77,6 +77,7 @@ analysis/v6/                   exploratory post-hoc analyses (run-level, bootstr
 src/srb/                       harness: prompt export/import, scoring, metrics, stats
 scripts/                       suite and study builders
 tests/                         test suite
+.github/workflows/test.yml     ruff and pytest on push and pull request
 examples/mock/                 offline mock-model report (a keyword heuristic, not a real model)
 ```
 
@@ -152,4 +153,4 @@ See [CITATION.cff](CITATION.cff). The preferred citation is the Substack article
 
 ## Tests
 
-`ruff check src tests scripts`, `ruff format --check src tests scripts`, and `pytest` (all green at v0.1), or `pip install -e ".[dev]"` then run those three commands. A GitHub Actions workflow that runs them is not included in this release.
+`ruff check src tests scripts`, `ruff format --check src tests scripts`, and `pytest` (all green at v0.1), or `pip install -e ".[dev]"` then run those three commands. A GitHub Actions workflow (`.github/workflows/test.yml`) runs `make test` on push and pull request.

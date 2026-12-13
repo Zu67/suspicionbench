@@ -3,7 +3,7 @@ import sys, json
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import plot_v5_02 as P
+import plot_older_vs_current as P
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np

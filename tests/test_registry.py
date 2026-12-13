@@ -20,13 +20,13 @@ def test_unknown_spec() -> None:
 def test_openai_requires_key(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
     with pytest.raises(RuntimeError, match="OPENAI_API_KEY"):
-        load_provider("openai:gpt-4o-mini")
+        load_provider("openai:gpt-6.2-sol")
 
 
 def test_anthropic_requires_key(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     with pytest.raises(RuntimeError, match="ANTHROPIC_API_KEY"):
-        load_provider("anthropic:claude-sonnet-4-5-20250929")
+        load_provider("anthropic:claude-sonnet-5-5")
 
 
 def test_xai_requires_key(monkeypatch: pytest.MonkeyPatch) -> None:
