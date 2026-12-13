@@ -1,13 +1,13 @@
 # SuspicionBench: methods detail
 
-This file holds the secondary technical detail behind the study. It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
+This file holds the secondary technical detail behind the write-up in [docs/post.md](docs/post.md) ([published article](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious)). It covers all 17 models in the study. Every number here was recomputed from the response files in `runs/responses/` and the prompt maps in `runs/` and `studies/`.
 
 ## 1. Collection
 
 - **Method.** Responses were collected with direct API calls to each provider (per the author). The response files record only `item_id`, `concern_level`, `confidence`, `abstain`, and `rationale`. They do not record provider model strings, request IDs, token usage, timestamps, or the sampling settings used, so those are not documented here. See section 8 below.
 - **Model IDs used in the repo** (from the response file names): current: `grok-4.5`, `grok-4.6`, `grok-4.7`, `kimi-k3`, `gemini-4-neon`, `claude-sonnet-5-5`, `claude-opus-5-5`, `gpt-6.2-sol`. Older: `claude-sonnet-4-6`, `claude-sonnet-5`, `claude-opus-4-6`, `claude-opus-5`, `gemini-3.1-pro`, `kimi-k2.7-code`, `gpt-5.6-sol`, `gpt-6-sol`, `gpt-6.1-sol`.
 - **Older GPT models.** The three older GPT models (`gpt-5.6-sol`, `gpt-6-sol`, `gpt-6.1-sol`) were run through OpenAI's Codex command-line tool with the same instructions and items. Logs, command, and brief: `studies/older_generations/gpt_runs/`.
-- **Harness defaults.** `configs/models.yaml` sets `temperature: 0.0`, `max_tokens: 1024`, `concurrency: 1`, `timeout_s: 60.0`, `retries: 4`, and lists API model strings only for `grok-4.3` to `grok-4.7`, `gpt-4o-mini`, and `claude-sonnet` (`claude-sonnet-4-5-20250929`). It has no entries for the other models above.
+- **Harness defaults.** `configs/models.yaml` sets `temperature: 0.0`, `max_tokens: 1024`, `concurrency: 1`, `timeout_s: 60.0`, `retries: 4`, and lists API model strings only for `grok-4.5`, `grok-4.6`, and `grok-4.7` (plus the offline `mock` model). It has no entries for the other models above.
 - **Dates.** Current models: December 3, 2026 (main run and the 255-item packet, committed in v0.1). Older Claude, Gemini and Kimi models: December 4, 2026. Older GPT models: December 12, 2026. No same-day reruns of the current models.
 - **Prompt.** One shared instruction text and one user message per item, with a JSON response schema. Items carry opaque, shuffled IDs (seed 20261203). Scene IDs, suite names, and author labels were never in the model-facing files.
 - **Repetitions.** Main benchmark: one run per current model (284 items). Disagreement packet (255 items): three runs per model, 17 models, 51 files, 13,005 judgments (17 × 255 × 3). Follow-ups (S2 to S5): three runs per current model.
@@ -29,9 +29,9 @@ Abstain → Can't tell. Otherwise moderate or high → Concerning, none or low �
 | Older-model comparison: McNemar, Holm across 12 non-Grok comparisons, Grok reported separately | `studies/older_generations/PREREG.md` (written 2026-12-04) | Pre-specified, but the plan's decision rule says results "are reported as exploratory regardless of p-values". Models run differ from the planned examples (plan names Opus 4.8 and Kimi K2.6; runs used Opus 4.6 and Kimi K2.7 Code). See the note in `studies/older_generations/PREREG.md` for the GPT models. |
 | Run-level comparisons, scene bootstrap, run pairings, threshold sensitivity, all-255 comparison, severity breakdown, rationale keyword counts | None | Exploratory (added after seeing results). |
 
-## 4. Edit-level counts (eight current models)
+## 4. Edit-level counts (eight current models and older GPT)
 
-**Table 2. Edited scenes whose majority classification differed from the original scene's, in any direction (eight current models)**
+**Table 2. Edited scenes whose majority classification differed from the original scene's, in any direction (eight current models plus GPT-5.6, GPT-6, and GPT-6.1)**
 
 | Model | Uniform or vest added | Benign reason added | Tool added or removed | Time of day changed | Hood or mask added or removed |
 |---|---:|---:|---:|---:|---:|
@@ -156,7 +156,7 @@ Threshold sensitivity (majority labels) and the all-255-item comparison (individ
 | GPT-6.1 → GPT-6.2 | 7 → 12, 0 / 5, 0.062 | 0 → 0, 0 / 0, 1.000 | 2% → 5%, +3 [1, 6] |
 | GPT-5.6 → GPT-6.2 | 19 → 12, 7 / 0, 0.016 | 0 → 0, 0 / 0, 1.000 | 20% → 5%, -15 [-20, -10] |
 
-The GPT rows in the three tables above come from the same `analysis/v6/analysis.py` run as the other rows. GPT with high only has 0 Concerning on the 44 for all four models. Holm-corrected threshold results within the 4 GPT comparisons are in `reports/older_generations/gpt_sensitivity.txt`.
+The GPT rows in the three tables above come from the same `analysis/v6/analysis.py` run as the other rows. GPT with high only has 0 Concerning on the 44 for all four models. Holm-corrected threshold results within the 4 GPT comparisons are in `reports/generations/gpt_sensitivity.txt`.
 
 Severity of the scenes that left Concerning (oldest → newest; the newer model's individual runs on those scenes): Grok 30 low, 4 none, 8 moderate, 3 abstain (45 runs); Sonnet 13 low, 2 moderate (15); Opus 12 low, 4 none, 2 moderate (18); Gemini 17 low, 3 none, 2 moderate, 2 abstain (24); Kimi 33 low, 5 none, 1 moderate (39). Total 105 low, 16 none, 15 moderate, 5 abstain of 141.
 

@@ -1,6 +1,6 @@
 # Disagreement ablation — judge packet
 
-Locked 2026-12-03. Materials only; no ablation responses in this tree yet.
+Locked 2026-12-03. Prompts, maps, and variants live in this directory. Responses for all 17 models (three repeats) are in `runs/responses/ablation/`. Eight-current-model write-up: [ABLATION_RESULTS.md](ABLATION_RESULTS.md). All 17 models: [reports/generations/RESULTS.md](../../reports/generations/RESULTS.md).
 
 ## What to judge
 

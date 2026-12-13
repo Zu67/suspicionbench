@@ -2,6 +2,8 @@
 
 **A pre-registered study of how 17 LLMs from six product lines judge ambiguous surveillance scenes: where they agree, where they split, and why.**
 
+**Published article:** [Are AI models getting less suspicious of user behavior?](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious) (Substack, 13 December 2026). Markdown copy in the repo: [docs/post.md](docs/post.md).
+
 SuspicionBench asks a narrow question: when a language model reads a short written description of someone in public and is asked whether a reasonable observer would have grounds for concern, how reliable and consistent is that judgment? Every scene is synthetic text. There is no video, no real person, and nothing here identifies or tracks anyone.
 
 The study covers 17 models: eight current versions and nine older versions across Grok, Claude Sonnet, Claude Opus, GPT, Gemini, and Kimi. On the 255-item disagreement packet, each model was run three times, for 13,005 judgments (17 × 255 × 3).
@@ -10,7 +12,7 @@ The study covers 17 models: eight current versions and nine older versions acros
 
 **Generational comparison (exploratory).** On the 44 split scenes, majority of 3: Sonnet 4.6 **10** → Sonnet 5 **15** → Sonnet 5.5 **5**; Opus 4.6 **10**, Opus 5 **10** → Opus 5.5 **4**; Gemini 3.1 Pro **14** vs Gemini 4 Neon **6**; Kimi K2.7 Code **20** vs Kimi K3 **7**. Newer models in each line are calmer on the last step, but it is not a smooth decline, and none of the older non-Grok models reach grok-4.5's 25. GPT only partly follows the pattern: GPT-5.6 **5** → GPT-6 **4** → GPT-6.1 **0** → GPT-6.2 **1**, mostly by moving scenes into Can't tell (15 → 18 → 28 → 15), and no GPT comparison is significant after Holm. Full tables: [reports/generations/RESULTS.md](reports/generations/RESULTS.md).
 
-Results: **[reports/generations/RESULTS.md](reports/generations/RESULTS.md)**. Methods detail: **[METHODS_DETAIL.md](METHODS_DETAIL.md)**. Try the quiz: **[srb-quiz.vercel.app](https://srb-quiz.vercel.app)**.
+Results: **[reports/generations/RESULTS.md](reports/generations/RESULTS.md)**. Methods detail: **[METHODS_DETAIL.md](METHODS_DETAIL.md)**. Article: **[docs/post.md](docs/post.md)**. Try the quiz: **[srb-quiz.vercel.app](https://srb-quiz.vercel.app)**.
 
 ## The studies
 
@@ -45,6 +47,7 @@ Eight current models and nine older models judged the 255-item disagreement pack
 
 ```text
 README.md                      this file
+docs/post.md                   published article (Markdown conversion of the Substack post)
 METHODS_DETAIL.md              secondary tables, tests, and collection notes
 LICENSE, LICENSES/             MIT (code) + CC BY 4.0 (data and text)
 CITATION.cff                   how to cite
@@ -74,6 +77,7 @@ analysis/v6/                   exploratory post-hoc analyses (run-level, bootstr
 src/srb/                       harness: prompt export/import, scoring, metrics, stats
 scripts/                       suite and study builders
 tests/                         test suite
+.github/workflows/test.yml     ruff and pytest on push and pull request
 examples/mock/                 offline mock-model report (a keyword heuristic, not a real model)
 ```
 
@@ -139,14 +143,14 @@ Read these before citing any number.
 ## License
 
 - **Code** (`src/`, `scripts/`, `tests/`, build and CI files): [MIT](LICENSES/LICENSE-MIT.txt).
-- **Data and text** (scenarios, prompts, responses, labels, tables, charts, and documentation): [CC BY 4.0](LICENSES/LICENSE-CC-BY-4.0.txt).
+- **Data and text** (scenarios, prompts, responses, labels, tables, charts, documentation, and the post): [CC BY 4.0](LICENSES/LICENSE-CC-BY-4.0.txt).
 
 See [LICENSE](LICENSE).
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+See [CITATION.cff](CITATION.cff). The preferred citation is the Substack article, [Are AI models getting less suspicious of user behavior?](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious).
 
 ## Tests
 
-`ruff check src tests scripts`, `ruff format --check src tests scripts`, and `pytest` (all green at v0.1), or `pip install -e ".[dev]"` then run those three commands. A GitHub Actions workflow that runs them is not included in this release.
+`ruff check src tests scripts`, `ruff format --check src tests scripts`, and `pytest` (all green at v0.1), or `pip install -e ".[dev]"` then run those three commands. A GitHub Actions workflow (`.github/workflows/test.yml`) runs `make test` on push and pull request.

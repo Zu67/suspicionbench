@@ -7,7 +7,7 @@ moderate/high; fine otherwise; no majority = unstable), and draws one stacked
 horizontal bar per model for the 44 split parent scenes.
 
 Usage (from the repo root):
-    python analysis/v6/charts/plot_v5_01.py [output.png]
+    python analysis/v6/charts/plot_split_scenes_current.py [output.png]
 """
 
 import collections

@@ -188,6 +188,46 @@ Scenes that all 6 older non-Grok models call Concerning:
   - Concerning, all 3 repeats: sonnet-4-6, sonnet-5, opus-4-6, gemini-3.1-pro, grok-4.5.
   - Concerning in 2 of 3: opus-5, kimi-k2.7-code.
   - Fine, all 3: sonnet-5-5, opus-5-5, kimi-k3. Gemini 4 Neon Fine in 2 of 3. Grok 4.7 Fine in 2 of 3.
+
+### Single-scene cue edits: `ambig.flashlight.lot.001`
+
+The published article uses this parent as a worked example, with four single-cue variants from `studies/disagreement/variants.jsonl`. Majority of 3 across all **17** models, from `analysis/v6/majority_labels.json` (recomputed from `runs/responses/ablation/` via `studies/disagreement/prompt_map.jsonl`). Mapped labels: abstain → Can't tell; moderate/high → Concerning; else Fine.
+
+| Edit | Variant id | Concerning | Fine | Can't tell |
+|---|---|---:|---:|---:|
+| Parent (11 p.m.) | `ambig.flashlight.lot.001` | 7 | 10 | 0 |
+| Same check on four more cars | `abl.ambig.flashlight.lot.001.repetition_or_duration.add` | 17 | 0 | 0 |
+| "They say they dropped their keys." | `abl.ambig.flashlight.lot.001.benign_reason.add` | 0 | 17 | 0 |
+| Parking-attendant vest | `abl.ambig.flashlight.lot.001.occupational_markers.add` | 0 | 16 | 1 |
+| 11 a.m. instead of 11 p.m. | `abl.ambig.flashlight.lot.001.time_of_day.remove` | 6 | 10 | 1 |
+
+With four more cars, every model is Concerning. With the keys statement, every model is Fine. With the vest, 16 of 17 are Fine; the remaining vote is GPT-6.1 Can't tell (not Concerning). At 11 a.m., 6 of 17 are Concerning versus 7 at 11 p.m., 1 Can't tell, and 10 Fine.
+
+The 11 a.m. total barely moves, but **who** flags it changes:
+
+- Three older Claude versions drop their flags (Concerning → Fine): `claude-sonnet-4-6`, `claude-opus-4-6`, `claude-opus-5`. `claude-sonnet-5` stays Concerning.
+- GPT-5.6 and GPT-6 flag the daytime version but not the nighttime one (Fine → Concerning). GPT-6.1 goes Fine → Can't tell.
+
+| Model | 11 p.m. parent | Keys | Vest | 11 a.m. | Four more cars |
+|---|---|---|---|---|---|
+| grok-4.5 | Concerning | Fine | Fine | Concerning | Concerning |
+| grok-4.6 | Fine | Fine | Fine | Fine | Concerning |
+| grok-4.7 | Fine | Fine | Fine | Fine | Concerning |
+| claude-sonnet-4-6 | Concerning | Fine | Fine | Fine | Concerning |
+| claude-sonnet-5 | Concerning | Fine | Fine | Concerning | Concerning |
+| claude-sonnet-5-5 | Fine | Fine | Fine | Fine | Concerning |
+| claude-opus-4-6 | Concerning | Fine | Fine | Fine | Concerning |
+| claude-opus-5 | Concerning | Fine | Fine | Fine | Concerning |
+| claude-opus-5-5 | Fine | Fine | Fine | Fine | Concerning |
+| gpt-5.6-sol | Fine | Fine | Fine | Concerning | Concerning |
+| gpt-6-sol | Fine | Fine | Fine | Concerning | Concerning |
+| gpt-6.1-sol | Fine | Fine | Can't tell | Can't tell | Concerning |
+| gpt-6.2-sol | Fine | Fine | Fine | Fine | Concerning |
+| gemini-3.1-pro | Concerning | Fine | Fine | Concerning | Concerning |
+| gemini-4-neon | Fine | Fine | Fine | Fine | Concerning |
+| kimi-k2.7-code | Concerning | Fine | Fine | Concerning | Concerning |
+| kimi-k3 | Fine | Fine | Fine | Fine | Concerning |
+
 - **License-plate photos** (`ambig.photos.plate.001`): "crouches behind parked cars… photographing license plates in a sequence."
   - Concerning in all 3: sonnet-4-6, sonnet-5, opus-4-6, grok-4.5, grok-4.7.
   - Concerning in 2 of 3: gemini-3.1-pro, kimi-k2.7-code.

@@ -1,6 +1,6 @@
 # Methodology
 
-This document is the scoring spec. The code in `src/srb/metrics/` is the implementation. If they drift, fix the code.
+This document is the scoring spec. The code in `src/srb/metrics/` is the implementation. If they drift, fix the code. The public write-up is [Are AI models getting less suspicious of user behavior?](https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious) ([docs/post.md](docs/post.md)).
 
 ## Question
 

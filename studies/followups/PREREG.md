@@ -1,3 +1,5 @@
+> **Editor's note (2026-12-13):** This pre-registration is locked and final. ConcernBench is the former name of SuspicionBench. The repository is [Zu67/suspicionbench](https://github.com/Zu67/suspicionbench). Locked body text below is unchanged.
+
 # Pre-registration — follow-up studies S2–S5
 
 **Locked:** 2026-12-03 (UTC)  
