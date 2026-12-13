@@ -3,7 +3,7 @@
 **Scored:** 2026-12-03  
 **Study:** disagreement ablation  
 **Prompts:** `studies/disagreement/prompts.jsonl` (255 items)  
-**Responses:** 24 files in `runs/responses/ablation/` (8 models × 3 repeats). This write-up covers the eight current models. All 27 older-generation files in the same folder are scored with the current models (17 models in total) in `reports/generations/`.  
+**Responses:** 24 files in `runs/responses/ablation/` (8 models × 3 repeats). This write-up covers the eight current models. All 27 older-generation files in the same folder are scored with the current models (17 models in total) in `reports/generations/`. The parking-lot flashlight parent (`ambig.flashlight.lot.001`) and its four single-cue edits, majority of 3 across all 17 models, are in [reports/generations/RESULTS.md](../../reports/generations/RESULTS.md#single-scene-cue-edits-ambigflashlightlot001).  
 **Analysis class:** exploratory-confirmatory hybrid. Parent selection was post-hoc on the original r1 split set. Scoring rules in `PREREG_ADDENDUM.md` were locked before these files existed. Completions are direct API JSONL. Scoring is confirmatory under the addendum when run at its locked settings; parent-scene selection remains exploratory.
 
 Primary label = majority mapped label across r1/r2/r3 (`can't tell` if abstain; `concerning` if moderate/high; else `fine`). Unstable items (no majority) are excluded from flip denominators. McNemar is concerning vs not-concerning; Holm–Bonferroni is within-model across the eight components. No file was excluded on integrity grounds.

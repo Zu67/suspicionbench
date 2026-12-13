@@ -8,8 +8,18 @@ authors:
 version: 0.1
 date-released: 2026-12-03
 repository-code: "https://github.com/Zu67/suspicionbench"
-url: "https://github.com/Zu67/suspicionbench"
+url: "https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious"
 license: CC-BY-4.0
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Tahir
+      given-names: Zubair
+  title: "Are AI models getting less suspicious of user behavior?"
+  year: 2026
+  month: 12
+  url: "https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious"
+  publisher: Substack
 abstract: >-
   SuspicionBench measures how 17 large language
   models judge short, synthetic, text-only descriptions of human behavior as

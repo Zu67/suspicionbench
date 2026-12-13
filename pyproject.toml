@@ -51,6 +51,7 @@ srb = "srb.cli:app"
 [project.urls]
 Homepage = "https://github.com/Zu67/suspicionbench"
 Documentation = "https://github.com/Zu67/suspicionbench#readme"
+Article = "https://zubair295883.substack.com/p/are-ai-models-getting-less-suspicious"
 
 [tool.setuptools.packages.find]
 where = ["src"]
